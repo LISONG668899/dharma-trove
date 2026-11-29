@@ -8,7 +8,11 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { T } from '../saved'
 
-const NAME = '乾隆大藏经'
+const props = withDefaults(defineProps<{ collection?: string }>(), { collection: 'qianlong' })
+const NAME = props.collection === 'jiaxing' ? '嘉兴藏' : '乾隆大藏经'
+const dataPath = `/canon/${props.collection}`
+const source = ref('')
+const header = ref('')
 
 interface Entry { t: string; no: number; title: string; juan: string; by: string; sec: string; parts: string[]; toc?: number }
 type Block = [string, string]
@@ -20,7 +24,7 @@ const loading = ref(true)
 const root = ref<HTMLElement | null>(null)
 
 let catalogP: Promise<Entry[]> | null = null
-const catalog = () => (catalogP ||= fetch(withBase('/canon/qianlong/catalog.json')).then((r) => r.json()))
+const catalog = () => (catalogP ||= fetch(withBase(`${dataPath}/catalog.json`)).then((r) => r.json()))
 const total = computed(() => entry.value?.parts.length || 0)
 
 // 卷目：整部经的每一卷，点了就到那一卷（多册的经读 toc.json，单册的就从本册正文里取）
@@ -40,7 +44,7 @@ async function loadToc(e: Entry) {
   tocFor = e.t
   toc.value = []
   if (!e.toc) return
-  try { toc.value = await (await fetch(withBase(`/canon/qianlong/${encodeURIComponent(e.t)}/toc.json`))).json() } catch {}
+  try { toc.value = await (await fetch(withBase(`${dataPath}/${encodeURIComponent(e.t)}/toc.json`))).json() } catch {}
 }
 
 function readQuery() {
@@ -75,13 +79,15 @@ async function load(push = false, t?: string, p?: number) {
     const e = cat.find((x) => x.t === t)
     if (!e) throw new Error('nf')
     p = Math.min(p, e.parts.length)
-    const r = await fetch(withBase(`/canon/qianlong/${encodeURIComponent(t)}/${p}.json`))
+    const r = await fetch(withBase(`${dataPath}/${encodeURIComponent(t)}/${p}.json`))
     if (!r.ok) throw new Error('nf')
     const d = await r.json()
     entry.value = e
     loadToc(e)
     part.value = p
     blocks.value = d.blocks
+    source.value = d.source || ''
+    header.value = d.header || ''
     if (push) history.pushState(null, '', `${location.pathname}?t=${encodeURIComponent(t)}&p=${p}`)
     document.title = `${e.title} · ${NAME}`
     await nextTick()
@@ -130,7 +136,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
       <a :href="withBase(`/${NAME}/`)">{{ NAME }}</a>
       <template v-if="entry">
         <span> › </span>
-        <a :href="withBase(`/${NAME}/${entry.sec}`)">{{ entry.sec }}</a>
+        <a :href="withBase(props.collection === 'jiaxing' ? `/${NAME}/` : `/${NAME}/${entry.sec}`)">{{ entry.sec }}</a>
       </template>
     </p>
 
@@ -139,7 +145,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
     <template v-else-if="entry">
       <h1 class="dt-ql-title">{{ entry.title }}</h1>
       <div class="dt-reader-meta">
-        <span>第{{ entry.no }}部</span>
+        <span>{{ props.collection === 'jiaxing' ? entry.t : `第${entry.no}部` }}</span>
         <span v-if="entry.juan">{{ entry.juan }}</span>
         <span v-if="entry.by">{{ entry.by }}</span>
       </div>
@@ -165,6 +171,10 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
         </ol>
       </div>
 
+      <div v-if="source" class="dt-reader-meta">
+        <span>原文：CBETA 嘉興大藏經（新文豐版），非商業使用 · <a :href="source">原始 XML</a> · <a href="https://cbeta.org/copyright">授權與版本資訊</a></span>
+        <details><summary>原始資料標頭（TEI）</summary><pre>{{ header }}</pre></details>
+      </div>
       <div class="dt-ql-body" :class="{ dim: loading }">
         <template v-for="(b, i) in blocks" :key="part + '-' + i">
           <h2 v-if="b[0] === 'j'" :id="`ql-${i}`" class="dt-ql-juan">{{ b[1] }}</h2>

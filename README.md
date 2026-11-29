@@ -87,3 +87,7 @@ npm run collections:prepare -- --source-dir <存放四个ZIP的文件夹>
 
 藏文阅读页支持原有的选段翻译、收藏和全文检索。原资料只有卷次及扫描分页，
 因此目录采用卷次，不臆造逐篇经论题名。OCR 原文尚待校勘。
+
+## 嘉兴藏
+
+构建时按固定提交 `8ebac86d00719479db5777dc6cd77ba111c3067a` 获取 CBETA XML P5 的 J 目录，核对 287 个 XML 文件并生成 `/canon/jiaxing/` 数据，沿用 R2 同步。范围为 CBETA 所收文献，非原刻全藏。正文保留底本繁体；每个分册附源文件及原始 TEI 标头。CBETA 非商业授权及版本说明：https://cbeta.org/copyright 。

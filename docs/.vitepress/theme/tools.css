@@ -592,16 +592,13 @@ html.dark .VPFeature .title .dt-bo { color: inherit; }
    目录页、部类页、阅读页全部由 scripts/qianlong_build.py 自动生成，这里只管排版
    ============================================================ */
 
-/* 乾隆大藏经保留整行入口，字号与其他中文类目统一 */
-.VPFeature .title .dt-feat-wide { display: block; font-size: inherit; text-align: center; }
-.VPFeatures .container .items .item:has(.dt-feat-wide) { width: 100% !important; max-width: none !important; flex: 0 0 100% !important; }
-.VPFeatures .item:has(.dt-feat-wide) .VPFeature .box { padding: 18px 24px; justify-content: center; }
+/* 两部汉文大藏经并排显示。 */
 /* 主题类目四列（窄屏两列），藏文原典始终双列配对。 */
-.VPFeatures .container .items .item:not(:has(.dt-feat-wide)) {
+.VPFeatures .container .items .item {
   width: 50% !important; max-width: none !important; flex: 0 0 50% !important;
 }
 @media (min-width: 960px) {
-  .VPFeatures .container .items .item:not(:has(.dt-bo, .dt-feat-wide)) {
+  .VPFeatures .container .items .item:not(:has(.dt-bo, .dt-feat-han)) {
     width: 25% !important; flex: 0 0 25% !important;
   }
 }
@@ -655,14 +652,14 @@ html.dark .dt-ql-tocj { color: #a8d3ed; }
 .vp-doc .dt-ql-body > h2.dt-ql-juan:first-child { margin-top: 8px; border-top: 0; padding-top: 0; }
 .vp-doc h3.dt-ql-h { margin: 22px 0 8px; font-size: 17.5px; line-height: 1.7; text-align: center; text-wrap: pretty; }
 .vp-doc p.dt-ql-by { margin: 0 0 18px; font-size: 14px; text-align: center; color: var(--vp-c-text-2); }
-.vp-doc p.dt-ql-p { margin: 0 0 12px; font-size: 17px; line-height: 2; text-indent: 2em; text-align: justify; }
-.vp-doc p.dt-ql-k { margin: 18px 0 10px; padding-left: 12px; border-left: 3px solid var(--dt-gold-line); font-size: 17px; line-height: 2; font-weight: 600; text-align: justify; }
+.vp-doc p.dt-ql-p { margin: 0 0 12px; font-size: inherit; line-height: 2; text-indent: 0; text-align: justify; }
+.vp-doc p.dt-ql-k { margin: 18px 0 10px; padding-left: 12px; border-left: 3px solid var(--dt-gold-line); font-size: inherit; line-height: 2; font-weight: 600; text-align: justify; }
 /* 偈颂：保留分行，整块居中、块内左对齐 */
-.vp-doc p.dt-ql-v { display: table; margin: 6px auto 16px; font-size: 17px; line-height: 2; white-space: pre-line; text-align: left; }
+.vp-doc p.dt-ql-v { display: table; margin: 6px auto 16px; font-size: inherit; line-height: 2; white-space: pre-line; text-align: left; }
 html.dark .vp-doc h2.dt-ql-juan, html.dark .dt-ql-no { color: #a8d3ed; }
 @media (max-width: 639px) {
   .vp-doc h1.dt-ql-title { font-size: 22px; }
-  .vp-doc p.dt-ql-p, .vp-doc p.dt-ql-k, .vp-doc p.dt-ql-v { font-size: 16px; }
+
   .vp-doc p.dt-ql-v { display: block; }
   .vp-doc h2.dt-ql-juan { font-size: 19px; }
 }

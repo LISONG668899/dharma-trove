@@ -7,6 +7,7 @@ import SavedList from './components/SavedList.vue'
 import SavedNavButton from './components/SavedNavButton.vue'
 import CanonReader from './components/CanonReader.vue'
 import QianlongReader from './components/QianlongReader.vue'
+import JiaxingCatalog from './components/JiaxingCatalog.vue'
 import './custom.css'
 import './tools.css'
 import type { Theme } from 'vitepress'
@@ -36,5 +37,6 @@ export default {
     app.component('SavedList', SavedList)
     app.component('CanonReader', CanonReader)
     app.component('QianlongReader', QianlongReader)
+    app.component('JiaxingCatalog', JiaxingCatalog)
   }
 } satisfies Theme

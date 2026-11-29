@@ -9,3 +9,6 @@ docs/public/canon/dam-ngag-dzod/
 docs/public/canon/jigme-lingpa/
 docs/public/canon/mipham/
 **/__pycache__/
+
+.cache/jiaxing/
+docs/public/canon/jiaxing/
