@@ -1,0 +1,149 @@
+# -*- coding: utf-8 -*-
+"""Build the four pinned OpenPecha collections into the existing canon format.
+
+Optional local archives: python scripts/collections_build.py --source-dir <folder>
+Otherwise download the exact source commit once to a Git-ignored cache.
+"""
+import argparse
+import hashlib
+import json
+import re
+import shutil
+import tempfile
+import urllib.request
+import zipfile
+from pathlib import Path
+
+from canon_build import build_index
+
+ROOT = Path(__file__).resolve().parent.parent
+MANIFEST = Path(__file__).with_name("collections_sources.json")
+CACHE = ROOT / ".cache" / "collections"
+CANON = ROOT / "docs" / "public" / "canon"
+TARGET = 20000
+TIBETAN = re.compile(r"[\u0f40-\u0fbc]")
+PAGE = re.compile(
+    r"(?m)^\s+start:\s*(\d+)\s*\n\s+end:\s*(\d+)\s*\n\s+imgnum:\s*(\d+)\s*$"
+)
+DIGITS = str.maketrans("0123456789", "༠༡༢༣༤༥༦༧༨༩")
+
+
+def dump(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def archive_for(collection, directory):
+    identifier = collection["id"]
+    commit = collection["commit"]
+    if directory:
+        for filename in (f"{identifier}-master.zip", f"{identifier}-{commit}.zip"):
+            candidate = directory / filename
+            if candidate.is_file():
+                return candidate
+        raise FileNotFoundError(f"Missing source archive: {identifier}")
+    CACHE.mkdir(parents=True, exist_ok=True)
+    destination = CACHE / f"{identifier}-{commit}.zip"
+    if destination.is_file():
+        return destination
+    url = f"https://codeload.github.com/OpenPecha-Data/{identifier}/zip/{commit}"
+    print(f"Downloading pinned OpenPecha source {identifier} ({commit})", flush=True)
+    partial = destination.with_suffix(".part")
+    try:
+        request = urllib.request.Request(url, headers={"User-Agent": "DharmaTrove-collections"})
+        with urllib.request.urlopen(request, timeout=120) as response, partial.open("wb") as output:
+            shutil.copyfileobj(response, output)
+        with zipfile.ZipFile(partial) as archive:
+            if archive.comment.decode("ascii") != commit:
+                raise ValueError(f"Unexpected source commit: {identifier}")
+        partial.replace(destination)
+    finally:
+        partial.unlink(missing_ok=True)
+    return destination
+
+
+def verified(archive, path, expected):
+    raw = archive.read(path)
+    if hashlib.sha256(raw).hexdigest() != expected:
+        raise ValueError(f"Source hash mismatch: {path}")
+    return raw.decode("utf-8")
+
+
+def build_collection(collection, archive_path, output):
+    catalog = []
+    count = 0
+    omitted = 0
+    with zipfile.ZipFile(archive_path) as archive:
+        if archive.comment.decode("ascii") != collection["commit"]:
+            raise ValueError(f"Source commit mismatch: {archive_path}")
+        prefix = next(n.rsplit("/", 1)[0] + "/" for n in archive.namelist()
+                      if n.endswith(f'/{collection["id"]}.opf/meta.yml'))
+        for volume in collection["volumes"]:
+            base = volume["base"]
+            n = volume["number"]
+            text = verified(archive, prefix + f"base/{base}.txt", volume["text_sha256"])
+            pagination = verified(archive, prefix + f"layers/{base}/Pagination.yml", volume["pages_sha256"])
+            pages = sorted((int(a), int(b), int(i)) for a,b,i in PAGE.findall(pagination))
+            if not pages or pages[0][0] != 0 or pages[-1][1] != len(text)-1:
+                raise ValueError(f"Pagination boundaries do not cover {base}")
+            if any(a > b or next_a != b+1 for (a,b,_),(next_a,_,_) in zip(pages,pages[1:])):
+                raise ValueError(f"Pagination gaps or overlap in {base}")
+            paras = []
+            for start, end, number in pages:
+                body = text[start:end+1].strip()
+                if number <= volume["intro"] or not TIBETAN.search(body):
+                    omitted += 1
+                    continue
+                label = f"པོད་{str(n).translate(DIGITS)}། {number}"
+                paras.append([label, body])
+            if not paras:
+                raise ValueError(f"No Tibetan pages in {base}")
+            chunks, chunk, size = [], [], 0
+            for para in paras:
+                if chunk and size >= TARGET:
+                    chunks.append(chunk)
+                    chunk, size = [], 0
+                chunk.append(para)
+                size += len(para[1])
+            if chunk:
+                chunks.append(chunk)
+            folder = output / base
+            folder.mkdir()
+            parts = []
+            for i, chunk in enumerate(chunks, 1):
+                dump(folder / f"{i}.json", {"t":base,"p":i,"paras":chunk})
+                parts.append([str(n), chunk[0][0]])
+            volume_title = f"པོད་{str(n).translate(DIGITS)}།"
+            catalog.append({"t": base, "toh": "", "title": f'{collection["bo"]} {volume_title}',
+                            "sec":volume_title,"parts":parts,"volume":n})
+            count += len(paras)
+    dump(output / "catalog.json", catalog)
+    build_index(str(output), catalog)
+    print(f'{collection["zh"]}: {len(catalog)} volumes, {count} Tibetan pages, '
+          f'{sum(len(e["parts"]) for e in catalog)} reader sections; skipped {omitted} scan-intro/non-Tibetan pages', flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--source-dir", type=Path)
+    args = parser.parse_args()
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    CANON.mkdir(parents=True, exist_ok=True)
+    for collection in manifest:
+        archive = archive_for(collection, args.source_dir)
+        with tempfile.TemporaryDirectory(prefix="collection-", dir=CANON.parent) as temporary:
+            output = Path(temporary) / collection["key"]
+            output.mkdir()
+            build_collection(collection, archive, output)
+            if args.source_dir:
+                CACHE.mkdir(parents=True, exist_ok=True)
+                cached = CACHE / f'{collection["id"]}-{collection["commit"]}.zip'
+                if archive.resolve() != cached.resolve():
+                    shutil.copy2(archive, cached)
+            target = CANON / collection["key"]
+            if target.exists():
+                shutil.rmtree(target)
+            output.replace(target)
+
+
+if __name__ == "__main__":
+    main()

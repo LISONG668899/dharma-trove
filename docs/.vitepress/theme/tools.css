@@ -501,9 +501,9 @@ html.dark .dt-secbtn .dt-bo { color: #a8d3ed; }
 
 /* 首页类目里的《甘珠尔》《丹珠尔》两个卡片：藏文在上、中文在下；最后一行居中 */
 .VPFeatures .items { justify-content: center; }
-.VPFeature .title .dt-bo { display: block; font-size: 22px; line-height: 1.8; font-weight: 400; color: var(--dt-gold); }
+.VPFeature .title .dt-bo { display: block; font-size: 22px; line-height: 1.8; font-weight: 400; color: inherit; }
 .VPFeature .title .dt-feat-zh { display: block; }
-html.dark .VPFeature .title .dt-bo { color: #a8d3ed; }
+html.dark .VPFeature .title .dt-bo { color: inherit; }
 @media (max-width: 639px) { .VPFeature .title .dt-bo { font-size: 19px; } }
 
 /* 翻译失败时的“再试一次” */
@@ -585,14 +585,23 @@ html.dark .VPFeature .title .dt-bo { color: #a8d3ed; }
    目录页、部类页、阅读页全部由 scripts/qianlong_build.py 自动生成，这里只管排版
    ============================================================ */
 
-/* 首页：甘珠尔、丹珠尔两个豆腐块下面的长条，宽度等于两个豆腐块，单独一行居中 */
-.VPFeature .title .dt-feat-wide { display: block; font-size: 20px; letter-spacing: 0.3em; text-indent: 0.3em; text-align: center; }
+/* 乾隆大藏经保留整行入口，字号与其他中文类目统一 */
+.VPFeature .title .dt-feat-wide { display: block; font-size: inherit; text-align: center; }
 .VPFeatures .container .items .item:has(.dt-feat-wide) { width: 100% !important; max-width: none !important; flex: 0 0 100% !important; }
 .VPFeatures .item:has(.dt-feat-wide) .VPFeature .box { padding: 18px 24px; justify-content: center; }
-/* 电脑上：上两行是八个类目（一行四个）；甘珠尔、丹珠尔各占半行，并排成一行；
-   乾隆大藏经占满一整行。三行原典和上面的类目左右对齐，不再中间悬空 */
+/* 主题类目四列（窄屏两列），藏文原典始终双列配对。 */
+.VPFeatures .container .items .item:not(:has(.dt-feat-wide)) {
+  width: 50% !important; max-width: none !important; flex: 0 0 50% !important;
+}
 @media (min-width: 960px) {
-  .VPFeatures .container .items .item:has(.dt-bo) { width: 50% !important; flex: 0 0 50% !important; }
+  .VPFeatures .container .items .item:not(:has(.dt-bo, .dt-feat-wide)) {
+    width: 25% !important; flex: 0 0 25% !important;
+  }
+}
+.VPFeature .title .dt-bo { overflow-wrap: anywhere; }
+.VPFeatures .item:has(.dt-bo) .VPFeature .box { min-height: 112px; }
+@media (max-width: 639px) {
+  .VPFeatures .item:has(.dt-bo) .VPFeature .box { min-height: 98px; }
 }
 
 /* 二级目录：一行两个豆腐块（只有中文） */

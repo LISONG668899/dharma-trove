@@ -14,10 +14,10 @@ import {
 
 const route = useRoute()
 const { page, frontmatter } = useData()
-const CATS = ['唯识', '中观', '华严', '禅宗', '净土', '大手印', '大圆满', '综合', '甘珠尔', '丹珠尔', '乾隆大藏经']
+const CATS = ['唯识', '中观', '华严', '禅宗', '净土', '大手印', '大圆满', '综合', '甘珠尔', '丹珠尔', '乾隆大藏经', '大宝伏藏', '珍宝教授藏', '晋美林巴全集', '麦彭仁波切全集']
 const rel = computed(() => page.value.relativePath || '')
 const cat = computed(() => rel.value.split('/')[0])
-const CANON = ['甘珠尔', '丹珠尔']
+const CANON = ['甘珠尔', '丹珠尔', '大宝伏藏', '珍宝教授藏', '晋美林巴全集', '麦彭仁波切全集']
 // 藏文原典连目录页也可以划线、翻译
 const isArticle = computed(() => (CATS.includes(cat.value) && !rel.value.endsWith('index.md')) || CANON.includes(cat.value))
 // 阅读页（/甘珠尔/read?t=..&p=..）由 CanonReader 告诉我们当前是哪部经、哪一段

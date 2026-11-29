@@ -71,3 +71,19 @@ Cloudflare 后台配置（只需一次）：
 5. 保持构建命令 `npm run docs:build`，构建输出 `docs/.vitepress/dist`，重新部署。日志出现 `Canon R2 verified ... files` 表示同步和文件数量校验成功。
 
 每份数据快照以内容摘要命名，新的部署仅在完整上传并校验后才移除构建产物中的 `canon/` 副本。经文内容未变时后续构建只需列目录校验，不用再次上传。旧快照保留供上一版及回滚读取，不要直接清理仍在使用的快照。关闭 `CANON_R2_ENABLED` 后构建保留本地静态文件（仍受 Pages 文件数量限制）。
+
+## 四大藏文文集
+
+四份 OpenPecha 源档案的提交号、卷次、分页层和正文的 SHA-256 均固定在
+`scripts/collections_sources.json` 中。构建时自动获取该版本的 CC0 原始资料，核验后生成
+`docs/public/canon/` 下的正文、卷目及藏文全文索引。生成文件与下载缓存由 Git 忽略，
+云端构建沿用 CANON_R2 的版本化迁移和绑定。
+
+已有本地原始 ZIP 时，可先运行：
+
+```bash
+npm run collections:prepare -- --source-dir <存放四个ZIP的文件夹>
+```
+
+藏文阅读页支持原有的选段翻译、收藏和全文检索。原资料只有卷次及扫描分页，
+因此目录采用卷次，不臆造逐篇经论题名。OCR 原文尚待校勘。

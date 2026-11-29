@@ -15,16 +15,24 @@ features:
     link: /禅宗/
   - title: 净土
     link: /净土/
-  - title: 综合
-    link: /综合/
   - title: 大手印
     link: /大手印/
   - title: 大圆满
     link: /大圆满/
+  - title: 综合
+    link: /综合/
+  - title: <span class="dt-feat-wide">乾隆大藏经</span>
+    link: /乾隆大藏经/
   - title: <span class="dt-bo">བཀའ་འགྱུར།</span><span class="dt-feat-zh">甘珠尔</span>
     link: /甘珠尔/
   - title: <span class="dt-bo">བསྟན་འགྱུར།</span><span class="dt-feat-zh">丹珠尔</span>
     link: /丹珠尔/
-  - title: <span class="dt-feat-wide">乾隆大藏经</span>
-    link: /乾隆大藏经/
+  - title: <span class="dt-bo">རིན་ཆེན་གཏེར་མཛོད་ཆེན་མོ།</span><span class="dt-feat-zh">大宝伏藏</span>
+    link: /大宝伏藏/
+  - title: <span class="dt-bo">གདམས་ངག་མཛོད།</span><span class="dt-feat-zh">珍宝教授藏</span>
+    link: /珍宝教授藏/
+  - title: <span class="dt-bo">འཇིགས་མེད་གླིང་པའི་གསུང་འབུམ།</span><span class="dt-feat-zh">晋美林巴全集</span>
+    link: /晋美林巴全集/
+  - title: <span class="dt-bo">མི་ཕམ་རིན་པོ་ཆེའི་གསུང་འབུམ།</span><span class="dt-feat-zh">麦彭仁波切全集</span>
+    link: /麦彭仁波切全集/
 ---

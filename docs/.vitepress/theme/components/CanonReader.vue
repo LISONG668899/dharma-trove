@@ -7,8 +7,15 @@
 import { computed, onBeforeUnmount, onMounted, ref, nextTick } from 'vue'
 import { withBase } from 'vitepress'
 
-const props = defineProps<{ coll: 'kangyur' | 'tengyur' }>()
-const NAME = { kangyur: { zh: '甘珠尔', bo: 'བཀའ་འགྱུར།' }, tengyur: { zh: '丹珠尔', bo: 'བསྟན་འགྱུར།' } }
+const NAME = {
+  kangyur: { zh: '甘珠尔', bo: 'བཀའ་འགྱུར།', volume: false },
+  tengyur: { zh: '丹珠尔', bo: 'བསྟན་འགྱུར།', volume: false },
+  'rinchen-terdzod': { zh: '大宝伏藏', bo: 'རིན་ཆེན་གཏེར་མཛོད་ཆེན་མོ།', volume: true },
+  'dam-ngag-dzod': { zh: '珍宝教授藏', bo: 'གདམས་ངག་མཛོད།', volume: true },
+  'jigme-lingpa': { zh: '晋美林巴全集', bo: 'འཇིགས་མེད་གླིང་པའི་གསུང་འབུམ།', volume: true },
+  'mipham': { zh: '麦彭仁波切全集', bo: 'མི་ཕམ་རིན་པོ་ཆེའི་གསུང་འབུམ།', volume: true },
+}
+const props = defineProps<{ coll: keyof typeof NAME }>()
 const name = computed(() => NAME[props.coll])
 
 interface Entry { t: string; toh: string; title: string; sec: string; parts: [string, string][] }
@@ -113,7 +120,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
   <div class="dt-reader notranslate" translate="no">
     <p class="dt-crumb">
       <a :href="withBase(`/${name.zh}/`)">{{ name.zh }}</a>
-      <template v-if="entry">
+      <template v-if="entry && !name.volume">
         <span> › </span>
         <a :href="withBase(`/${name.zh}/${secSlug(entry.sec)}`)" class="dt-bo">{{ entry.sec }}</a>
       </template>

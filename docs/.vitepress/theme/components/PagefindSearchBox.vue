@@ -328,14 +328,14 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
             {{ T('搜索暂时不可用，请稍后再试', '搜尋暫時不可用，請稍後再試') }}
           </div>
           <div v-else-if="!total && canonMode" class="pf-msg">
-            {{ T('德格版《甘珠尔》《丹珠尔》里没有找到', '德格版《甘珠爾》《丹珠爾》裡沒有找到') }}“<strong class="cs-bo">{{ query.trim() }}</strong>”
+            {{ T('藏文原典里没有找到', '藏文原典裡沒有找到') }}“<strong class="cs-bo">{{ query.trim() }}</strong>”
           </div>
           <div v-else-if="!total" class="pf-msg">
             {{ T('没有找到包含', '沒有找到包含') }}“<strong>{{ query.trim() }}</strong>”{{ T('的文章', '的文章') }}
           </div>
           <template v-else>
             <div v-if="canonMode" class="pf-count">
-              {{ T('德格版藏文原典', '德格版藏文原典') }}：{{ T('经名相符', '經名相符') }} {{ canonTitles }} {{ T('部', '部') }}，{{ T('正文已找到', '正文已找到') }} {{ total - canonTitles }} {{ T('处', '處') }}{{ canonDone ? '' : T('（还可以继续找）', '（還可以繼續找）') }}
+              {{ T('藏文原典', '藏文原典') }}：{{ T('题名相符', '題名相符') }} {{ canonTitles }} {{ T('部', '部') }}，{{ T('正文已找到', '正文已找到') }} {{ total - canonTitles }} {{ T('处', '處') }}{{ canonDone ? '' : T('（还可以继续找）', '（還可以繼續找）') }}
             </div>
             <div v-else class="pf-count">{{ T('共找到', '共找到') }} {{ total }} {{ T('篇', '篇') }}</div>
             <ul class="pf-list">
