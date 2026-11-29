@@ -473,8 +473,15 @@ html.dark .dt-secbtn .dt-bo { color: #a8d3ed; }
   margin: 0 0 14px;
   font-size: 18px;
   line-height: 2.2;
-  text-align: justify;
-  overflow-wrap: anywhere;
+  /* Tibetan uses tsheg, rather than spaces, as its syllable boundary.
+     Justifying by expanding the few actual spaces creates enormous gaps. */
+  text-align: start;
+  text-justify: none;
+  word-spacing: normal;
+  letter-spacing: normal;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
 }
 .dt-bo-p::before {
   content: attr(data-f);
@@ -535,7 +542,7 @@ html.dark .VPFeature .title .dt-bo { color: inherit; }
 .vp-doc .dt-bo, .vp-doc .dt-bo-title, .vp-doc p.dt-bo-p, .dt-reader-title {
   font-family: "Noto Serif Tibetan Web", "Microsoft Himalaya", "Jomolhari", serif;
 }
-.vp-doc p:lang(bo) { line-height: 2; overflow-wrap: anywhere; }
+.vp-doc p:lang(bo):not(.dt-bo-p) { line-height: 2; overflow-wrap: break-word; }
 
 /* 偈颂：整块居中，块内左对齐 */
 .vp-doc .dt-verse {

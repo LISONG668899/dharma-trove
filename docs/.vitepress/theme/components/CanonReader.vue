@@ -52,7 +52,11 @@ async function load(push = false, t?: string, p?: number) {
     const d = await r.json()
     entry.value = e
     part.value = p
-    paras.value = d.paras
+    // Keep paired shad together in the older canon datasets as well.
+    // Only whitespace changes in the display; source verification ignores it.
+    paras.value = (d.paras as [string, string][]).map(([label, text]): [string, string] => [
+      label, text.replace(/([།༎༏༐༑༔])\s+(?=[།༎༏༐༑༔])/g, '$1\u00a0')
+    ])
     const url = `${location.pathname}?t=${encodeURIComponent(t)}&p=${p}`
     if (push) history.pushState(null, '', url)   // 翻到别的分段时不再带搜索词
     document.title = `${e.title} · ${name.value.zh}`
@@ -143,7 +147,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
 
       <div class="dt-reader-body" :class="{ dim: loading }">
         <!-- 函与叶码用 CSS ::before 显示，不进入选中的文字，翻译和收藏只取经文本身 -->
-        <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" :data-f="pa[0]">{{ pa[1] }}</p>
+        <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" lang="bo" :data-f="pa[0]">{{ pa[1] }}</p>
       </div>
 
       <nav v-if="total > 1" class="dt-reader-nav">

@@ -70,6 +70,32 @@ def clean_ocr(text):
     return cleaned.strip()
 
 
+def normalize_tibetan_layout(text):
+    """Normalise spacing only, without changing the source Tibetan glyphs.
+
+    Each stored paragraph already represents one source scan page. Its OCR
+    line wraps should not create additional blank lines in the flowing text.
+    Keep paired shad marks and counters together with a non-breaking space.
+    """
+    text = re.sub(r"\s+", " ", text).strip()
+    # Separate OCR boxes sometimes split the opening headmark cluster.
+    text = re.sub(r"(?<=[༄༅༆༇]) +(?=[༄༅༆༇།༎])", "", text)
+    # A space between two shads is traditional. Keep it a fixed width and
+    # prevent an isolated shad at the beginning of the following line.
+    text = re.sub(r"(?<=[།༎༏༐༑༔]) +(?=[།༎༏༐༑༔])", "\u00a0", text)
+    text = re.sub(r"(?<=[༈༉༊]) +(?=[།༎])", "\u00a0", text)
+    text = re.sub(r"(?<=[༠-༩]) +(?=[༄༅༆༇༈༉༊])", "\u00a0", text)
+    # Tsheg itself is the syllable delimiter; extra ASCII space beside it
+    # is unnecessary. Keep every original tsheg, including repeated ones.
+    text = re.sub(r"(?<=[་༌]) +(?=[་༌\u0f40-\u0f6c])", "", text)
+    text = re.sub(r"(?<=[\u0f40-\u0f6c\u0f71-\u0f84\u0f90-\u0fbc]) +(?=[་༌])", "", text)
+    # A clear base/subjoined consonant followed by a vowel or subjoined
+    # character forms one glyph cluster. Never attach isolated marks to
+    # punctuation or invent a missing consonant.
+    text = re.sub(r"(?<=[\u0f40-\u0f6c\u0f90-\u0fbc]) +(?=[\u0f71-\u0f84\u0f90-\u0fbc])", "", text)
+    return text
+
+
 def dump(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
@@ -154,7 +180,7 @@ def build_collection(collection, archive_path, output):
             for i, chunk in enumerate(chunks, 1):
                 # Partition using the original text lengths so published URLs and
                 # page/section boundaries remain stable after cleanup.
-                cleaned = [[label, clean_ocr(body)] for label, body in chunk]
+                cleaned = [[label, normalize_tibetan_layout(clean_ocr(body))] for label, body in chunk]
                 dump(folder / f"{i}.json", {"t":base,"p":i,"paras":cleaned})
                 parts.append([str(n), chunk[0][0]])
             volume_title = f"པོད་{str(n).translate(DIGITS)}།"
