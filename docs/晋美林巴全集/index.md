@@ -8,7 +8,9 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">འཇིགས་མེད་གླིང་པའི་གསུང་འབུམ།</p>
 
-全书 9 卷。依底本卷次及扫描页码阅读藏文原文。选中藏文可使用在线翻译与划线收藏。原文为 OCR 转录，尚待校勘。
+晋美林巴（1730—1798）是宁玛派大圆满的重要传承祖师。德格版全集收录《功德宝藏》及其注释、宁玛密续史、龙钦心髓伏藏与相关修法，以及自传等著作。本站收录 9 卷藏文原典。
+
+选中文本可在线翻译与收藏。OCR 转录本尚待校勘。
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/晋美林巴全集/read?t=I4436&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
@@ -22,4 +24,10 @@ sidebar: false
 <a class="dt-secbtn" href="/晋美林巴全集/read?t=I4444&amp;p=1"><span class="dt-bo">པོད་༩།</span><span class="dt-sec-zh">第 9 卷</span></a>
 </div>
 
-底本及转录来源：[BDRC W27300](https://library.bdrc.io/show/bdr:W27300) · [OpenPecha CC0](https://github.com/OpenPecha-Data/I51353DE3/tree/0923c7e2d7dbbfd740303528c2c7ae626527f820)。
+<div class="dt-collection-source">
+  <span>文献来源</span>
+  <span class="dt-source-links">
+    <a href="https://library.bdrc.io/show/bdr:W27300" target="_blank" rel="noopener noreferrer">BDRC · W27300</a>
+    <a href="https://github.com/OpenPecha-Data/I51353DE3/tree/0923c7e2d7dbbfd740303528c2c7ae626527f820" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a>
+  </span>
+</div>

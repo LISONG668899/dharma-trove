@@ -8,7 +8,9 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">མི་ཕམ་རིན་པོ་ཆེའི་གསུང་འབུམ།</p>
 
-全书 32 卷。依底本卷次及扫描页码阅读藏文原文。选中藏文可使用在线翻译与划线收藏。原文为 OCR 转录，尚待校勘。
+麦彭仁波切（1846—1912）是近代宁玛派重要论师。全集涵盖中观、唯识、因明、如来藏、大圆满等显密教理及实修著作，亦涉及声明、历算等传统学问。本站收录 32 卷藏文原典。
+
+选中文本可在线翻译与收藏。OCR 转录本尚待校勘。
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/麦彭仁波切全集/read?t=I3CN27473&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
@@ -45,4 +47,10 @@ sidebar: false
 <a class="dt-secbtn" href="/麦彭仁波切全集/read?t=I3CN27504&amp;p=1"><span class="dt-bo">པོད་༣༢།</span><span class="dt-sec-zh">第 32 卷</span></a>
 </div>
 
-底本及转录来源：[BDRC W3CN27471](https://library.bdrc.io/show/bdr:W3CN27471) · [OpenPecha CC0](https://github.com/OpenPecha-Data/I11B94692/tree/a215136794b34d04843ae530beb938f244ed4589)。
+<div class="dt-collection-source">
+  <span>文献来源</span>
+  <span class="dt-source-links">
+    <a href="https://library.bdrc.io/show/bdr:W3CN27471" target="_blank" rel="noopener noreferrer">BDRC · W3CN27471</a>
+    <a href="https://github.com/OpenPecha-Data/I11B94692/tree/a215136794b34d04843ae530beb938f244ed4589" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a>
+  </span>
+</div>

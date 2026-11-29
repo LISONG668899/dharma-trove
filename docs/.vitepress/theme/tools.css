@@ -598,7 +598,11 @@ html.dark .VPFeature .title .dt-bo { color: inherit; }
     width: 25% !important; flex: 0 0 25% !important;
   }
 }
-.VPFeature .title .dt-bo { overflow-wrap: anywhere; }
+/* 短藏文题名保持单行，窄屏随宽度轻微缩小，字号与卡片宽度匹配。 */
+.VPFeature .title .dt-bo { white-space: nowrap; overflow-wrap: normal; }
+@media (max-width: 639px) {
+  .VPFeature .title .dt-bo { font-size: clamp(14px, 4.2vw, 19px); }
+}
 .VPFeatures .item:has(.dt-bo) .VPFeature .box { min-height: 112px; }
 @media (max-width: 639px) {
   .VPFeatures .item:has(.dt-bo) .VPFeature .box { min-height: 98px; }
@@ -655,3 +659,21 @@ html.dark .vp-doc h2.dt-ql-juan, html.dark .dt-ql-no { color: #a8d3ed; }
   .vp-doc p.dt-ql-v { display: block; }
   .vp-doc h2.dt-ql-juan { font-size: 19px; }
 }
+
+/* 文集目录底部的来源说明：与正文区分，链接随设备宽度自然换行。 */
+.dt-collection-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 6px 14px;
+  border-top: 1px solid var(--vp-c-divider);
+  margin: 30px 0 6px;
+  padding: 14px 6px 0;
+  color: var(--vp-c-text-3);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.dt-collection-source .dt-source-links { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: center; }
+.vp-doc .dt-collection-source a { color: var(--vp-c-text-2); font-weight: 400; text-decoration: none; }
+.vp-doc .dt-collection-source a:hover { color: var(--vp-c-brand-1); text-decoration: underline; }

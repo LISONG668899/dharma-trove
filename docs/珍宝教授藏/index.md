@@ -8,7 +8,9 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">གདམས་ངག་མཛོད།</p>
 
-全书 18 卷。依底本卷次及扫描页码阅读藏文原文。选中藏文可使用在线翻译与划线收藏。原文为 OCR 转录，尚待校勘。
+蒋贡康楚《五大宝藏》之一，汇集藏传佛教八大实修传承的根本教典、修持仪轨及口传教授，保存各传承的修证精要，是利美运动的重要文献。本站收录 18 卷藏文原典。
+
+选中文本可在线翻译与收藏。OCR 转录本尚待校勘。
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/珍宝教授藏/read?t=I0132&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
@@ -31,4 +33,10 @@ sidebar: false
 <a class="dt-secbtn" href="/珍宝教授藏/read?t=I0149&amp;p=1"><span class="dt-bo">པོད་༡༨།</span><span class="dt-sec-zh">第 18 卷</span></a>
 </div>
 
-底本及转录来源：[BDRC W20877](https://library.bdrc.io/show/bdr:W20877) · [OpenPecha CC0](https://github.com/OpenPecha-Data/I44754FAD/tree/d14c21d82a2702c591b3866da2f6677fd01ee742)。
+<div class="dt-collection-source">
+  <span>文献来源</span>
+  <span class="dt-source-links">
+    <a href="https://library.bdrc.io/show/bdr:W20877" target="_blank" rel="noopener noreferrer">BDRC · W20877</a>
+    <a href="https://github.com/OpenPecha-Data/I44754FAD/tree/d14c21d82a2702c591b3866da2f6677fd01ee742" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a>
+  </span>
+</div>

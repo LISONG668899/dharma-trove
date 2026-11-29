@@ -8,7 +8,9 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">རིན་ཆེན་གཏེར་མཛོད་ཆེན་མོ།</p>
 
-全书 61 卷。依底本卷次及扫描页码阅读藏文原文。选中藏文可使用在线翻译与划线收藏。原文为 OCR 转录，尚待校勘。
+十九世纪，蒋贡康楚在蒋扬钦哲旺波襄助下编成《大宝伏藏》，是其《五大宝藏》中规模最大的一部，汇集历代伏藏师所揭示的法藏及相应的灌顶、修法仪轨与窍诀。本站收录 61 卷藏文原典。
+
+选中文本可在线翻译与收藏。OCR 转录本尚待校勘。
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/大宝伏藏/read?t=I8LS31070&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
@@ -74,4 +76,10 @@ sidebar: false
 <a class="dt-secbtn" href="/大宝伏藏/read?t=I8LS31130&amp;p=1"><span class="dt-bo">པོད་༦༡།</span><span class="dt-sec-zh">第 61 卷</span></a>
 </div>
 
-底本及转录来源：[BDRC W8LS31064](https://library.bdrc.io/show/bdr:W8LS31064) · [OpenPecha CC0](https://github.com/OpenPecha-Data/I8CA63A73/tree/9c3947ce15a2661edb7c0afb2df041d3fe0a32ac)。
+<div class="dt-collection-source">
+  <span>文献来源</span>
+  <span class="dt-source-links">
+    <a href="https://library.bdrc.io/show/bdr:W8LS31064" target="_blank" rel="noopener noreferrer">BDRC · W8LS31064</a>
+    <a href="https://github.com/OpenPecha-Data/I8CA63A73/tree/9c3947ce15a2661edb7c0afb2df041d3fe0a32ac" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a>
+  </span>
+</div>

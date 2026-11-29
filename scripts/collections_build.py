@@ -11,6 +11,7 @@ import re
 import shutil
 import tempfile
 import urllib.request
+import unicodedata
 import zipfile
 from pathlib import Path
 
@@ -25,7 +26,48 @@ TIBETAN = re.compile(r"[\u0f40-\u0fbc]")
 PAGE = re.compile(
     r"(?m)^\s+start:\s*(\d+)\s*\n\s+end:\s*(\d+)\s*\n\s+imgnum:\s*(\d+)\s*$"
 )
+FOREIGN = re.compile(r"[^\u0f00-\u0fff\s]+")
 DIGITS = str.maketrans("0123456789", "༠༡༢༣༤༥༦༧༨༩")
+
+
+def clean_ocr(text):
+    """Remove foreign OCR artefacts without changing any original Tibetan character.
+
+    Standalone Arabic numbers can be real printed page/section numbers.
+    Keep their numeric value in Tibetan notation; remove numbers embedded
+    in an unrecognised glyph sequence. Do not guess missing Tibetan letters.
+    """
+    def replace(match):
+        token = match.group()
+        start, end = match.span()
+        left = text[start - 1] if start else ""
+        right = text[end] if end < len(text) else ""
+        # Keep separately delimited decimal numbers. A digit touching a
+        # Tibetan letter (or a foreign word/symbol) is a likely OCR artefact.
+        if token.isascii() and token.isdigit() and (
+            not left or left.isspace() or left in "།༎༏༐༑༔"
+        ) and (
+            not right or right.isspace() or right in "།༎༏༐༑༔"
+        ):
+            previous = text[:start].rstrip()[-1:]
+            following = text[end:].lstrip()[:1]
+            # A number separated by whitespace may still be part of a
+            # multi-token foreign OCR fragment (e.g. abc 123 def).
+            if all(not ch or "\u0f00" <= ch <= "\u0fff"
+                   for ch in (previous, following)):
+                return token.translate(DIGITS)
+        # Keep a visual boundary between two letter clusters, except when
+        # the following character is a Tibetan vowel/subjoined mark.
+        if TIBETAN.fullmatch(left) and TIBETAN.fullmatch(right):
+            if unicodedata.category(right) not in ("Mn", "Mc", "Me"):
+                return " "
+        return ""
+
+    cleaned = FOREIGN.sub(replace, text)
+    cleaned = re.sub(r"[^\S\n]+", " ", cleaned)
+    cleaned = re.sub(r" *\n *", "\n", cleaned)
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned)
+    return cleaned.strip()
 
 
 def dump(path, data):
@@ -110,7 +152,10 @@ def build_collection(collection, archive_path, output):
             folder.mkdir()
             parts = []
             for i, chunk in enumerate(chunks, 1):
-                dump(folder / f"{i}.json", {"t":base,"p":i,"paras":chunk})
+                # Partition using the original text lengths so published URLs and
+                # page/section boundaries remain stable after cleanup.
+                cleaned = [[label, clean_ocr(body)] for label, body in chunk]
+                dump(folder / f"{i}.json", {"t":base,"p":i,"paras":cleaned})
                 parts.append([str(n), chunk[0][0]])
             volume_title = f"པོད་{str(n).translate(DIGITS)}།"
             catalog.append({"t": base, "toh": "", "title": f'{collection["bo"]} {volume_title}',
