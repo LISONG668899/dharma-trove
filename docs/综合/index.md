@@ -264,4 +264,5 @@ title: 综合
   <li><a href="/综合/唯识与中观千年的文献错位">唯识与中观：千年的文献错位</a><span class="dt-article-date">2026-10-21</span></li>
   <li><a href="/综合/菩萨戒中的八十种支分恶作">菩萨戒中的八十种支分恶作</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/综合/《大乘离文字普光明藏经》">《大乘离文字普光明藏经》</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《达摩多罗禅经》卷上（安般念的退、住、升进与决定）">《达摩多罗禅经》卷上（安般念的退、住、升进与决定）</a><span class="dt-article-date">2026-11-29</span></li>
 </ul>
