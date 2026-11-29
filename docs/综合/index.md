@@ -274,4 +274,5 @@ title: 综合
   <li><a href="/综合/《禅法要解》卷上（不净观、四禅与四无量心）">《禅法要解》卷上（不净观、四禅与四无量心）</a><span class="dt-article-date">2026-11-29</span></li>
   <li><a href="/综合/《禅法要解》卷下（四无色定、四谛与五神通）">《禅法要解》卷下（四无色定、四谛与五神通）</a><span class="dt-article-date">2026-11-29</span></li>
   <li><a href="/综合/《大方广如来藏经》">《大方广如来藏经》</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）">《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）</a><span class="dt-article-date">2026-11-29</span></li>
 </ul>
