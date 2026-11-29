@@ -273,4 +273,5 @@ title: 综合
   <li><a href="/综合/《大乘密严经》卷下（我识境界品、阿赖耶即密严品）">《大乘密严经》卷下（我识境界品、阿赖耶即密严品）</a><span class="dt-article-date">2026-11-29</span></li>
   <li><a href="/综合/《禅法要解》卷上（不净观、四禅与四无量心）">《禅法要解》卷上（不净观、四禅与四无量心）</a><span class="dt-article-date">2026-11-29</span></li>
   <li><a href="/综合/《禅法要解》卷下（四无色定、四谛与五神通）">《禅法要解》卷下（四无色定、四谛与五神通）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《大方广如来藏经》">《大方广如来藏经》</a><span class="dt-article-date">2026-11-29</span></li>
 </ul>
