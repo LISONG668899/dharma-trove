@@ -158,14 +158,32 @@ def build_collection(collection, archive_path, output):
             n = volume["number"]
             text = verified(archive, prefix + f"base/{base}.txt", volume.get("text_sha256"), volume.get("text_git_sha1"))
             pagination = verified(archive, prefix + f"layers/{base}/Pagination.yml", volume.get("pages_sha256"), volume.get("pages_git_sha1"))
-            pages = sorted((int(a), int(b), int(i)) for a,b,i in PAGE.findall(pagination))
-            if not pages or pages[0][0] != 0 or pages[-1][1] != len(text)-1:
-                raise ValueError(f"Pagination boundaries do not cover {base}")
-            if any(a > b or next_a != b+1 for (a,b,_),(next_a,_,_) in zip(pages,pages[1:])):
-                raise ValueError(f"Pagination gaps or overlap in {base}")
+            if collection.get("pagination") == "legacy-four-newlines":
+                # Old exports reset positions after 1000 images; the base
+                # itself retains one four-newline separator per recorded page.
+                records = sorted((int(i), int(a), int(b)) for i,a,b in re.findall(
+                    r"(?m)^    imgnum: (\d+)\n    reference: [^\n]+\n    span:\n      start: (\d+)\n      end: (\d+)", pagination))
+                blocks = text.split("\n\n\n\n")
+                if not records or len(records) != len(blocks) or len({i for i,_,_ in records}) != len(records):
+                    raise ValueError(f"Legacy page count mismatch: {base}")
+                for k, ((number, start, end), block) in enumerate(zip(records, blocks)):
+                    # One reset record has an invalid span; all ordinary
+                    # records must match the exact length (final LF excluded).
+                    expected = len(block) - (1 if k == len(blocks)-1 and block.endswith("\n") else 0)
+                    if number % 1000 != 1 or number == 1:
+                        if end-start+1 != expected:
+                            raise ValueError(f"Legacy page length mismatch: {base}/{number}")
+                page_bodies = [(number, block) for (number,_,_),block in zip(records,blocks)]
+            else:
+                pages = sorted((int(a), int(b), int(i)) for a,b,i in PAGE.findall(pagination))
+                if not pages or pages[0][0] != 0 or pages[-1][1] != len(text)-1:
+                    raise ValueError(f"Pagination boundaries do not cover {base}")
+                if any(a > b or next_a != b+1 for (a,b,_),(next_a,_,_) in zip(pages,pages[1:])):
+                    raise ValueError(f"Pagination gaps or overlap in {base}")
+                page_bodies = [(number, text[start:end+1]) for start,end,number in pages]
             paras = []
-            for start, end, number in pages:
-                body = text[start:end+1].strip()
+            for number, raw_body in page_bodies:
+                body = raw_body.strip()
                 if number <= volume["intro"] or not TIBETAN.search(body):
                     omitted += 1
                     continue
