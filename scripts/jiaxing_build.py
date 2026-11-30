@@ -6,6 +6,7 @@ import subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from collections import OrderedDict
+from cbeta_glyphs import prepare_assets, resolve, finish_assets
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / '.cache/jiaxing'
@@ -52,14 +53,16 @@ def parse(path):
         comp = next((p.findtext('t:value', '', NS) for p in ch.findall('t:charProp', NS)
                      if p.findtext('t:localName', '', NS) == 'composition'), '')
         code = mappings.get('unicode')
-        chars[ch.get(XMLID)] = ''.join(chr(int(n, 16)) for n in re.findall(r'U\+([0-9A-Fa-f]+)', code or '')) or comp or '□'
+        chars[ch.get(XMLID)] = (''.join(chr(int(n, 16)) for n in re.findall(r'U\+([0-9A-Fa-f]+)', code or '')), comp)
     skip = {'note', 'mulu', 'anchor', 'lb', 'pb', 'milestone', 'figure', 'graphic', 'space'}
     def inline(e):
         tag = local(e)
         if tag in skip:
             return ''
         if tag == 'g':
-            return chars.get(e.get('ref', '').lstrip('#'), e.text or '□')
+            id = e.get('ref', '').lstrip('#')
+            exact, comp = chars.get(id, ('', ''))
+            return resolve(id, exact, comp, e.text or '')
         if tag in {'app', 'choice'}:
             for wanted in ('lem', 'corr', 'reg', 'orig', 'sic', 'rdg'):
                 found = next((c for c in e if local(c) == wanted), None)
@@ -100,6 +103,7 @@ def parse(path):
     return title, author, extent, blocks, source, ET.tostring(head, encoding='unicode')
 
 def main():
+    prepare_assets()
     prepare()
     files = sorted((CACHE / 'J').glob('*/*.xml'))
     if len(files) != 287:
@@ -165,6 +169,7 @@ def main():
     catalog.sort(key=lambda w: w['t'])
     write(DATA / 'catalog.json', catalog)
     write(DATA.parent / 'qianlong' / 'supplement.json', sorted(qianlong, key=lambda w: w['no']))
+    finish_assets()
     print(f'CBETA Jiaxing {REV}: {len(files)} original XML files, {len(catalog)} works; Qianlong supplements: {len(qianlong)}')
 
 if __name__ == '__main__':

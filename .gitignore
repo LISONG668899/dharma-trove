@@ -15,3 +15,7 @@ docs/public/canon/jiaxing/
 
 docs/public/canon/qianlong/cbeta-*/
 docs/public/canon/qianlong/supplement.json
+
+.cache/cbeta-glyphs/
+docs/public/fonts/CBETASupplement.woff2
+docs/public/gaiji/

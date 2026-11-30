@@ -681,3 +681,27 @@ html.dark .vp-doc h2.dt-ql-juan, html.dark .dt-ql-no { color: #a8d3ed; }
 .dt-collection-source .dt-source-links { display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: center; }
 .vp-doc .dt-collection-source a { color: var(--vp-c-text-2); font-weight: 400; text-decoration: none; }
 .vp-doc .dt-collection-source a:hover { color: var(--vp-c-brand-1); text-decoration: underline; }
+
+/* CBETA official supplementary font for rare Han characters. */
+@font-face {
+  font-family: "CBETA Extended";
+  src: url("/fonts/CBETASupplement.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 100 900;
+  unicode-range: U+3400-4DBF, U+F900-FAFF, U+20000-323AF;
+}
+@font-face {
+  font-family: "CBETA Supplement";
+  src: url("/fonts/CBETASupplement.woff2") format("woff2");
+  font-display: swap;
+}
+.vp-doc, .VPFeature .title, .dt-reader, .dt-passage-text {
+  font-family: "Noto Serif Tibetan Mix", "CBETA Extended", var(--vp-font-family-base), "CBETA Supplement", "BabelStone Han", "HanaMinB", serif;
+}
+.dt-gaiji { display: inline; }
+.vp-doc img.dt-gaiji-image, img.dt-gaiji-image {
+  display: inline-block; width: 1.1em; height: 1.1em;
+  object-fit: contain; vertical-align: -0.15em; margin: 0; padding: 0;
+}
+.dark img.dt-gaiji-image { filter: invert(1); }
+.dt-gaiji-fallback { font-family: "CBETA Extended", "CBETA Supplement", serif; }

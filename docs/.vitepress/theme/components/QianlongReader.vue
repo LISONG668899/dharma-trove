@@ -7,6 +7,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { T, watchScript, isTrad } from '../saved'
+import GaijiText from './GaijiText.vue'
 
 const props = withDefaults(defineProps<{ collection?: string }>(), { collection: 'qianlong' })
 const isJiaxing = props.collection === 'jiaxing'
@@ -204,12 +205,12 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
       </div>
       <div class="dt-ql-body" :class="{ dim: loading }">
         <template v-for="(b, i) in blocks" :key="part + '-' + i">
-          <h2 v-if="b[0] === 'j'" :id="`ql-${i}`" class="dt-ql-juan">{{ display(b[1]) }}</h2>
-          <h3 v-else-if="b[0] === 'h'" class="dt-ql-h">{{ display(b[1]) }}</h3>
-          <p v-else-if="b[0] === 'b'" class="dt-ql-by">{{ display(b[1]) }}</p>
-          <p v-else-if="b[0] === 'v'" class="dt-ql-v">{{ display(b[1]) }}</p>
-          <p v-else-if="b[0] === 'k'" class="dt-ql-k">{{ display(b[1]) }}</p>
-          <p v-else class="dt-ql-p">{{ display(b[1]) }}</p>
+          <h2 v-if="b[0] === 'j'" :id="`ql-${i}`" class="dt-ql-juan"><GaijiText :text="display(b[1])" /></h2>
+          <h3 v-else-if="b[0] === 'h'" class="dt-ql-h"><GaijiText :text="display(b[1])" /></h3>
+          <p v-else-if="b[0] === 'b'" class="dt-ql-by"><GaijiText :text="display(b[1])" /></p>
+          <p v-else-if="b[0] === 'v'" class="dt-ql-v"><GaijiText :text="display(b[1])" /></p>
+          <p v-else-if="b[0] === 'k'" class="dt-ql-k"><GaijiText :text="display(b[1])" /></p>
+          <p v-else class="dt-ql-p"><GaijiText :text="display(b[1])" /></p>
         </template>
       </div>
 
