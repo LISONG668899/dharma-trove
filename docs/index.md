@@ -39,6 +39,8 @@ features:
     link: /珍宝教授藏/
   - title: <span class="dt-bo">རིན་ཆེན་གཏེར་མཛོད།</span><span class="dt-feat-zh">大宝伏藏</span>
     link: /大宝伏藏/
+  - title: <span class="dt-bo">རྒྱ་ཆེན་བཀའ་མཛོད།</span><span class="dt-feat-zh">广大教言藏</span>
+    link: /广大教言藏/
   - title: <span class="dt-bo">མི་ཕམ་གསུང་འབུམ།</span><span class="dt-feat-zh">麦彭仁波切全集</span>
     link: /麦彭仁波切全集/
 ---
