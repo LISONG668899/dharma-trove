@@ -1174,5 +1174,146 @@
         "pages_sha256": "c861763eddfa7a27036af67050e80d21246038d518f9a4d7a3d403ef85080c9c"
       }
     ]
+  },
+  {
+    "key": "tsele-natsok",
+    "zh": "策勒那措让卓全集",
+    "bo": "རྩེ་ལེ་སྣ་ཚོགས་རང་གྲོལ་གྱི་གསུང་འབུམ།",
+    "id": "UT21019",
+    "bdrc": "W21019",
+    "format": "tei",
+    "archive": "PalriParkhang.zip",
+    "archive_sha256": "bc5dca057964a142cee08e2d37c40e8dda3bcc5154784eaad6ba253a0107ddcd",
+    "url": "https://zenodo.org/records/821218/files/PalriParkhang.zip?download=1",
+    "records": 73,
+    "pages": 1920,
+    "volumes": [
+      {
+        "number": 1,
+        "base": "UT21019-001"
+      },
+      {
+        "number": 2,
+        "base": "UT21019-002"
+      },
+      {
+        "number": 3,
+        "base": "UT21019-003"
+      },
+      {
+        "number": 4,
+        "base": "UT21019-004"
+      },
+      {
+        "number": 5,
+        "base": "UT21019-005"
+      },
+      {
+        "number": 6,
+        "base": "UT21019-006"
+      },
+      {
+        "number": 7,
+        "base": "UT21019-007"
+      },
+      {
+        "number": 8,
+        "base": "UT21019-008"
+      }
+    ]
+  },
+  {
+    "key": "khenpo-ngakchung",
+    "zh": "堪布阿琼全集",
+    "bo": "མཁན་པོ་ངག་དབང་དཔལ་བཟང་གི་གསུང་འབུམ།",
+    "id": "UT22946",
+    "bdrc": "W22946",
+    "format": "tei",
+    "archive": "PalriParkhang.zip",
+    "archive_sha256": "bc5dca057964a142cee08e2d37c40e8dda3bcc5154784eaad6ba253a0107ddcd",
+    "url": "https://zenodo.org/records/821218/files/PalriParkhang.zip?download=1",
+    "records": 228,
+    "pages": 3299,
+    "volumes": [
+      {
+        "number": 1,
+        "base": "UT22946-001"
+      },
+      {
+        "number": 2,
+        "base": "UT22946-002"
+      },
+      {
+        "number": 3,
+        "base": "UT22946-003"
+      },
+      {
+        "number": 4,
+        "base": "UT22946-004"
+      },
+      {
+        "number": 5,
+        "base": "UT22946-005"
+      },
+      {
+        "number": 6,
+        "base": "UT22946-006"
+      },
+      {
+        "number": 7,
+        "base": "UT22946-007"
+      },
+      {
+        "number": 8,
+        "base": "UT22946-008"
+      },
+      {
+        "number": 9,
+        "base": "UT22946-009"
+      },
+      {
+        "number": 10,
+        "base": "UT22946-010"
+      }
+    ]
+  },
+  {
+    "key": "penor-second",
+    "zh": "第二世贝诺法王全集",
+    "bo": "ཐུབ་བསྟན་ཆོས་ཀྱི་གླང་པོའི་གསུང་འབུམ།",
+    "id": "UT21825",
+    "bdrc": "W21825",
+    "format": "tei",
+    "archive": "PalriParkhang.zip",
+    "archive_sha256": "bc5dca057964a142cee08e2d37c40e8dda3bcc5154784eaad6ba253a0107ddcd",
+    "url": "https://zenodo.org/records/821218/files/PalriParkhang.zip?download=1",
+    "records": 274,
+    "pages": 2417,
+    "volumes": [
+      {
+        "number": 1,
+        "base": "UT21825-001"
+      },
+      {
+        "number": 2,
+        "base": "UT21825-002"
+      },
+      {
+        "number": 3,
+        "base": "UT21825-003"
+      },
+      {
+        "number": 4,
+        "base": "UT21825-004"
+      },
+      {
+        "number": 5,
+        "base": "UT21825-005"
+      },
+      {
+        "number": 6,
+        "base": "UT21825-006"
+      }
+    ]
   }
 ]
