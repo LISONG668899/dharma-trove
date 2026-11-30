@@ -1072,5 +1072,107 @@
         "pages_git_sha1": "835eba458c5abe0ff94313268395e95c9bdb73d5"
       }
     ]
+  },
+  {
+    "key": "gyachen-kadzod",
+    "zh": "广大教言藏",
+    "bo": "རྒྱ་ཆེན་བཀའ་མཛོད།",
+    "id": "I3B3BF097",
+    "commit": "50d030e66caba3c0d8754ee3ca5b43d4ceb278b3",
+    "bdrc": "W23723",
+    "pagination": "legacy-four-newlines",
+    "volumes": [
+      {
+        "number": 1,
+        "base": "534F",
+        "intro": 2,
+        "text_sha256": "397869d3bb6e32678baf8dba0424d05a2e64705629278ad77878b840fdd980ee",
+        "pages_sha256": "9e35e99b953435151ed225a95c04582d97de2811cc28908c94e854b3a718115e"
+      },
+      {
+        "number": 2,
+        "base": "EB88",
+        "intro": 2,
+        "text_sha256": "044dcff8c137562091aef33ffb28804a4ec4bed1bf55273eb027e4f575ca5e5b",
+        "pages_sha256": "994ad408442bec197cbba7cea94776f282be0a3052188be70a910e92457fb8f1"
+      },
+      {
+        "number": 3,
+        "base": "A71E",
+        "intro": 2,
+        "text_sha256": "a17e899f838063bc31aadd29ad794b6928b552538be858ddd66863b0b764ce1d",
+        "pages_sha256": "2f7e9f3aef630d032bf5ab11614bbeff1d0b56f6a00f19858f7133927a744673"
+      },
+      {
+        "number": 4,
+        "base": "6247",
+        "intro": 2,
+        "text_sha256": "bad0f033b54fcc88b952e1254ebaa645536a8bc80822fedd35b6af8fa0a8b96a",
+        "pages_sha256": "c56fdeefedc671230a691f89ab4806f18b0a493d4c1545d3049ae5a77fa071dd"
+      },
+      {
+        "number": 5,
+        "base": "A2D6",
+        "intro": 2,
+        "text_sha256": "1f67238c19b567e10a01aa0f9eb8b87f3177d9bd23db15a8d917836ec80fab25",
+        "pages_sha256": "ae27539872a80fd6b7f88ad29846601ca38474a4be4608530d803927ca57348e"
+      },
+      {
+        "number": 6,
+        "base": "F325",
+        "intro": 2,
+        "text_sha256": "f9822c50be3b8a81ee27d3692c086ee1da5f1e32452bb82a1d6e28559a62b9e6",
+        "pages_sha256": "2428253d31a3d6e914168e3643f6a15bc1b5ade160465d1b6573862c94dae211"
+      },
+      {
+        "number": 7,
+        "base": "12F4",
+        "intro": 2,
+        "text_sha256": "e52de3b53c340dea52a6c5769210358f0c87d2eab673855977575377a2bd9db7",
+        "pages_sha256": "929513abef863ea4e12b81091fd1bd80ee2fe8df921afc2159f883afe8082d13"
+      },
+      {
+        "number": 8,
+        "base": "20F2",
+        "intro": 2,
+        "text_sha256": "18ff8d5947cd26de0ec814c7e9bbc50157e3e542f78d8a34d418efb54d30af12",
+        "pages_sha256": "fde05a6dae7f17473b93dde0c6795d3b17542aa3f2fff3e44f4815f0cddff645"
+      },
+      {
+        "number": 9,
+        "base": "F371",
+        "intro": 2,
+        "text_sha256": "4ac579806e7f844fada07c98a2a03c8d8c39ee7dfb50e766154a1fbbfcc5e583",
+        "pages_sha256": "667e190ebe3226cb9189711b9123ea3f14bec5ddf2d0795898922fd78e09a7e0"
+      },
+      {
+        "number": 10,
+        "base": "0131",
+        "intro": 2,
+        "text_sha256": "056bda3eed72e620dfaf940aad7ed643a69bdb3c158356ef9d35ec9bdbcc28cb",
+        "pages_sha256": "946519f022c39870e6138fc66e866eb81aae5c2033eb0aab7057bbfff4b054c2"
+      },
+      {
+        "number": 11,
+        "base": "C54F",
+        "intro": 2,
+        "text_sha256": "21dda6931013d5d2c1dd9f0af6f082bd67c90b6a6a0a8f44903f205cfbc182a6",
+        "pages_sha256": "f66780dcde5d5fd5a58911959b7160510d94b8aa6e934f15eed0150967fd1556"
+      },
+      {
+        "number": 12,
+        "base": "4DBC",
+        "intro": 2,
+        "text_sha256": "1900f58ed030ec6689f92c0521aa8c792712da8dbc7307c345c2fa0071f58f85",
+        "pages_sha256": "42d3c3d6d3664a73acd50cb9c601d578143bc423e3754c976ee97edc899b8c5d"
+      },
+      {
+        "number": 13,
+        "base": "6FB6",
+        "intro": 2,
+        "text_sha256": "6a77a31ca6245c06eb2b44295282f5c7f80a461c70407c856d18dd54c52ad841",
+        "pages_sha256": "c861763eddfa7a27036af67050e80d21246038d518f9a4d7a3d403ef85080c9c"
+      }
+    ]
   }
 ]
