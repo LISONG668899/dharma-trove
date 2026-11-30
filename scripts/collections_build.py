@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the four pinned OpenPecha collections into the existing canon format.
+"""Build the pinned OpenPecha collections into the existing canon format.
 
 Optional local archives: python scripts/collections_build.py --source-dir <folder>
 Otherwise download the exact source commit once to a Git-ignored cache.
@@ -129,9 +129,17 @@ def archive_for(collection, directory):
     return destination
 
 
-def verified(archive, path, expected):
+def verified(archive, path, expected=None, git_sha=None):
     raw = archive.read(path)
-    if hashlib.sha256(raw).hexdigest() != expected:
+    if expected:
+        actual = hashlib.sha256(raw).hexdigest()
+        valid = actual == expected
+    elif git_sha:
+        actual = hashlib.sha1(f"blob {len(raw)}\0".encode("ascii") + raw).hexdigest()
+        valid = actual == git_sha
+    else:
+        valid = False
+    if not valid:
         raise ValueError(f"Source hash mismatch: {path}")
     return raw.decode("utf-8")
 
@@ -148,8 +156,8 @@ def build_collection(collection, archive_path, output):
         for volume in collection["volumes"]:
             base = volume["base"]
             n = volume["number"]
-            text = verified(archive, prefix + f"base/{base}.txt", volume["text_sha256"])
-            pagination = verified(archive, prefix + f"layers/{base}/Pagination.yml", volume["pages_sha256"])
+            text = verified(archive, prefix + f"base/{base}.txt", volume.get("text_sha256"), volume.get("text_git_sha1"))
+            pagination = verified(archive, prefix + f"layers/{base}/Pagination.yml", volume.get("pages_sha256"), volume.get("pages_git_sha1"))
             pages = sorted((int(a), int(b), int(i)) for a,b,i in PAGE.findall(pagination))
             if not pages or pages[0][0] != 0 or pages[-1][1] != len(text)-1:
                 raise ValueError(f"Pagination boundaries do not cover {base}")
