@@ -8,7 +8,7 @@ next: false
 
 # 乾隆大藏经
 
-《乾隆大藏经》，又称《龙藏》，清雍正十一年（1733）开雕，乾隆三年（1738）完成，共收经、律、论及中土撰述一千六百六十九部。下列各部类按龙藏原有的编次排列，点进去可以看到所收各经，点经名即可阅读原文。阅读时可以选中文字划线收藏，也可以随时切换简体、繁体。
+《乾隆大藏经》，又称《龙藏》，清雍正十一年（1733）开雕，乾隆三年（1738）完成，共收经、律、论及中土撰述一千六百六十九部。本站现有文字本尚有缺漏；陆续补入 CBETA 乾隆藏电子文本，并以明确标注的异藏对应本供参阅，异本不视为龙藏原刻。下列各部类按龙藏原有的编次排列，点进去可以看到所收各经，点经名即可阅读原文。阅读时可以选中文字划线收藏，也可以随时切换简体、繁体。
 
 <div class="dt-secgrid dt-secgrid-2">
 <a class="dt-secbtn dt-secbtn-zh" href="/乾隆大藏经/大乘般若部"><span class="dt-sec-zh">大乘般若部</span><span class="dt-sec-n">19 部 · 723 卷</span></a>
@@ -27,5 +27,5 @@ next: false
 <a class="dt-secbtn dt-secbtn-zh" href="/乾隆大藏经/小乘论"><span class="dt-sec-zh">小乘论</span><span class="dt-sec-n">36 部 · 726 卷</span></a>
 <a class="dt-secbtn dt-secbtn-zh" href="/乾隆大藏经/宋元续入藏诸论"><span class="dt-sec-zh">宋元续入藏诸论</span><span class="dt-sec-n">23 部 · 104 卷</span></a>
 <a class="dt-secbtn dt-secbtn-zh" href="/乾隆大藏经/西土圣贤撰集"><span class="dt-sec-zh">西土圣贤撰集</span><span class="dt-sec-n">142 部 · 262 卷</span></a>
-<a class="dt-secbtn dt-secbtn-zh" href="/乾隆大藏经/此土著述"><span class="dt-sec-zh">此土著述</span><span class="dt-sec-n">139 部 · 1014 卷</span></a>
+<a class="dt-secbtn dt-secbtn-zh" href="/乾隆大藏经/此土著述"><span class="dt-sec-zh">此土著述</span><span class="dt-sec-n">167 部 · 含补充文本</span></a>
 </div>

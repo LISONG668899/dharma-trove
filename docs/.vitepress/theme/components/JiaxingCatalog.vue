@@ -3,7 +3,7 @@ import { computed, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { T, watchScript, isTrad } from '../saved'
 const props = defineProps<{ group?: string }>()
-type Entry = { t: string; title: string; by: string; juan: string; sec: string }
+type Entry = { t: string; title: string; by: string; juan: string; sec: string; sourceCode?: string }
 const rows = ref<Entry[]>([])
 const query = ref('')
 const error = ref(false)
@@ -43,7 +43,7 @@ onMounted(async () => {
         <li v-for="e in filtered" :key="e.t">
           <a :href="withBase('/嘉兴藏/read?t=' + encodeURIComponent(e.t) + '&p=1')">{{ display(e.title) }}</a>
           <span class="dt-ql-no">{{ e.t }}</span>
-          <span class="dt-ql-meta">{{ display(e.juan) }} {{ display(e.by) }}</span>
+          <span class="dt-ql-meta">{{ display(e.juan) }} {{ display(e.by) }}<template v-if="e.sourceCode"> · CBETA {{ e.sourceCode }}</template></span>
         </li>
       </ol>
     </template>

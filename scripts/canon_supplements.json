@@ -1,0 +1,618 @@
+[
+  {
+    "id": "A037",
+    "title": "宗門統要續集",
+    "code": "P1519",
+    "juan": 22,
+    "collection": "jiaxing",
+    "files": [
+      "P/P154/P154n1519.xml",
+      "P/P155/P155n1519.xml"
+    ],
+    "note": "对应永乐北藏宗门统要正续集，卷次与嘉兴正藏著录不同"
+  },
+  {
+    "id": "A040",
+    "title": "大慧普覺禪師語錄",
+    "code": "T1998A",
+    "juan": 30,
+    "collection": "jiaxing",
+    "files": [
+      "T/T47/T47n1998A.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A041",
+    "title": "大慧普覺禪師宗門武庫",
+    "code": "T1998B",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T47/T47n1998B.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A048",
+    "title": "止觀輔行傳弘決",
+    "code": "T1912",
+    "juan": 40,
+    "collection": "jiaxing",
+    "files": [
+      "T/T46/T46n1912.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A050",
+    "title": "止觀義例",
+    "code": "T1913",
+    "juan": 2,
+    "collection": "jiaxing",
+    "files": [
+      "T/T46/T46n1913.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A070",
+    "title": "天台智者大師禪門口訣",
+    "code": "T1919",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T46/T46n1919.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A072",
+    "title": "請觀音經疏闡義鈔",
+    "code": "T1801",
+    "juan": 4,
+    "collection": "jiaxing",
+    "files": [
+      "T/T39/T39n1801.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A079",
+    "title": "國清百錄",
+    "code": "T1934",
+    "juan": 4,
+    "collection": "jiaxing",
+    "files": [
+      "T/T46/T46n1934.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A082",
+    "title": "方等三昧行法",
+    "code": "T1940",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T46/T46n1940.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A085",
+    "title": "南嶽思大禪師立誓願文",
+    "code": "T1933",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T46/T46n1933.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A095",
+    "title": "淨土境觀要門",
+    "code": "T1971",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T47/T47n1971.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A110",
+    "title": "金師子章雲間類解",
+    "code": "T1880",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T45/T45n1880.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A126",
+    "title": "肇論新疏游刃",
+    "code": "X0872",
+    "juan": 3,
+    "collection": "jiaxing",
+    "files": [
+      "X/X54/X54n0872.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A139",
+    "title": "禪宗正脈",
+    "code": "X1593",
+    "juan": 20,
+    "collection": "jiaxing",
+    "files": [
+      "X/X85/X85n1593.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A141",
+    "title": "三教平心論",
+    "code": "T2117",
+    "juan": 2,
+    "collection": "jiaxing",
+    "files": [
+      "T/T52/T52n2117.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A143",
+    "title": "鐔津文集",
+    "code": "T2115",
+    "juan": 19,
+    "collection": "jiaxing",
+    "files": [
+      "T/T52/T52n2115.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A151",
+    "title": "永明智覺禪師唯心訣",
+    "code": "T2018",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T48/T48n2018.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A152",
+    "title": "禪宗決疑集",
+    "code": "T2021",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T48/T48n2021.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A157",
+    "title": "續傳燈錄",
+    "code": "T2077",
+    "juan": 36,
+    "collection": "jiaxing",
+    "files": [
+      "T/T51/T51n2077.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A159",
+    "title": "古尊宿語錄",
+    "code": "X1315",
+    "juan": 48,
+    "collection": "jiaxing",
+    "files": [
+      "X/X68/X68n1315.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A160",
+    "title": "禪宗頌古聯珠通集",
+    "code": "X1295",
+    "juan": 40,
+    "collection": "jiaxing",
+    "files": [
+      "X/X65/X65n1295.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A161",
+    "title": "佛祖統紀",
+    "code": "T2035",
+    "juan": 54,
+    "collection": "jiaxing",
+    "files": [
+      "T/T49/T49n2035.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A006",
+    "title": "番大悲神咒",
+    "code": "T1063",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T20/T20n1063.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A015",
+    "title": "勝救度佛母二十一種禮讚經",
+    "code": "T1108A",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T20/T20n1108A.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A076",
+    "title": "佛說仁王護國般若波羅蜜經疏神寶記",
+    "code": "T1706",
+    "juan": 4,
+    "collection": "jiaxing",
+    "files": [
+      "T/T33/T33n1706.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A103",
+    "title": "原人論",
+    "code": "T1886",
+    "juan": 1,
+    "collection": "jiaxing",
+    "files": [
+      "T/T45/T45n1886.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A108",
+    "title": "般若心經略疏連珠記",
+    "code": "T1713",
+    "juan": 2,
+    "collection": "jiaxing",
+    "files": [
+      "T/T33/T33n1713.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "A117",
+    "title": "諸佛世尊如來菩薩尊者名稱歌曲",
+    "code": "P1612",
+    "juan": 51,
+    "collection": "jiaxing",
+    "files": [
+      "P/P179/P179n1612.xml",
+      "P/P180/P180n1612.xml",
+      "P/P181/P181n1612.xml"
+    ],
+    "note": "永乐北藏对应本"
+  },
+  {
+    "id": "A155",
+    "title": "華嚴七字經題法界觀三十門頌",
+    "code": "T1885",
+    "juan": 2,
+    "collection": "jiaxing",
+    "files": [
+      "T/T45/T45n1885.xml"
+    ],
+    "note": "异藏对应文本，未经嘉兴原刻逐字对校"
+  },
+  {
+    "id": "1489",
+    "code": "P1629",
+    "title": "天台四教仪集注",
+    "collection": "qianlong",
+    "files": [
+      "P/P189/P189n1629.xml"
+    ],
+    "note": "永乐北藏选录集注本文"
+  },
+  {
+    "id": "1490",
+    "code": "L1490",
+    "title": "妙法莲华经玄义释签",
+    "collection": "qianlong",
+    "files": [
+      "L/L115/L115n1490.xml",
+      "L/L116/L116n1490.xml"
+    ]
+  },
+  {
+    "id": "1555",
+    "code": "X0232",
+    "title": "大方广佛华严经悬谈疏钞会本",
+    "collection": "qianlong",
+    "files": [
+      "X/X05/X05n0232.xml"
+    ],
+    "note": "卍续藏玄谈九卷本；龙藏原刻为二十九卷会本，暂供对读"
+  },
+  {
+    "id": "1556",
+    "code": "X0236",
+    "title": "华严会本悬谈会玄记",
+    "collection": "qianlong",
+    "files": [
+      "X/X08/X08n0236.xml"
+    ],
+    "note": "异藏对应文本，未经龙藏原刻逐字对校"
+  },
+  {
+    "id": "1557",
+    "code": "L1557",
+    "title": "大方广佛华严经疏钞会本",
+    "collection": "qianlong",
+    "files": [
+      "L/L130/L130n1557.xml",
+      "L/L131/L131n1557.xml",
+      "L/L132/L132n1557.xml",
+      "L/L133/L133n1557.xml"
+    ]
+  },
+  {
+    "id": "1560",
+    "code": "X1032",
+    "title": "华严原人论解",
+    "collection": "qianlong",
+    "files": [
+      "X/X58/X58n1032.xml"
+    ],
+    "note": "卍续藏对应本，卷次与龙藏原刻不同"
+  },
+  {
+    "id": "1562",
+    "code": "X0248",
+    "title": "圆觉经略疏之钞",
+    "collection": "qianlong",
+    "files": [
+      "X/X09/X09n0248.xml"
+    ],
+    "note": "卍续藏对应本，卷次与龙藏原刻不同"
+  },
+  {
+    "id": "1581",
+    "code": "P1573",
+    "title": "修忏要旨",
+    "collection": "qianlong",
+    "files": [
+      "P/P167/P167n1573.xml"
+    ],
+    "note": "异藏对应文本，未经龙藏原刻逐字对校"
+  },
+  {
+    "id": "1587",
+    "code": "P1581",
+    "title": "首楞严经义海",
+    "collection": "qianlong",
+    "files": [
+      "P/P168/P168n1581.xml"
+    ],
+    "note": "异藏对应文本，未经龙藏原刻逐字对校"
+  },
+  {
+    "id": "1608",
+    "code": "L1608",
+    "title": "大藏圣教法宝标目",
+    "collection": "qianlong",
+    "files": [
+      "L/L143/L143n1608.xml"
+    ]
+  },
+  {
+    "id": "1610",
+    "code": "P1618",
+    "title": "大佛顶首楞严经会解",
+    "collection": "qianlong",
+    "files": [
+      "P/P185/P185n1618.xml"
+    ],
+    "note": "异藏对应文本，未经龙藏原刻逐字对校"
+  },
+  {
+    "id": "1620",
+    "code": "X0010",
+    "title": "大明仁孝皇后梦感佛说第一希有大功德经",
+    "collection": "qianlong",
+    "files": [
+      "X/X01/X01n0010.xml"
+    ],
+    "note": "卍续藏二卷本；龙藏目录著录一卷"
+  },
+  {
+    "id": "1621",
+    "code": "P1615",
+    "title": "大明三藏法数",
+    "collection": "qianlong",
+    "files": [
+      "P/P181/P181n1615.xml",
+      "P/P182/P182n1615.xml",
+      "P/P183/P183n1615.xml"
+    ],
+    "note": "永乐北藏三十八卷本；卷次与龙藏版本可能不同"
+  },
+  {
+    "id": "1622",
+    "code": "P1611",
+    "title": "诸佛世尊如来菩萨尊者神僧名经",
+    "collection": "qianlong",
+    "files": [
+      "P/P178/P178n1611.xml",
+      "P/P179/P179n1611.xml"
+    ],
+    "note": "永乐北藏四十卷本；龙藏目录著录二十卷"
+  },
+  {
+    "id": "1623",
+    "code": "P1610",
+    "title": "大明太宗文皇帝御制序赞文",
+    "collection": "qianlong",
+    "files": [
+      "P/P178/P178n1610.xml"
+    ],
+    "note": "异藏对应文本，未经龙藏原刻逐字对校"
+  },
+  {
+    "id": "1636",
+    "code": "L1636",
+    "title": "莊子內篇註",
+    "collection": "qianlong",
+    "files": [
+      "L/L153/L153n1636.xml"
+    ]
+  },
+  {
+    "id": "1637",
+    "code": "L1637",
+    "title": "幻有傳禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L153/L153n1637.xml"
+    ]
+  },
+  {
+    "id": "1638",
+    "code": "L1638",
+    "title": "雪嶠信禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L153/L153n1638.xml",
+      "L/L154/L154n1638.xml"
+    ]
+  },
+  {
+    "id": "1639",
+    "code": "L1639",
+    "title": "天隱修禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L154/L154n1639.xml"
+    ]
+  },
+  {
+    "id": "1640",
+    "code": "L1640",
+    "title": "密雲悟禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L154/L154n1640.xml"
+    ]
+  },
+  {
+    "id": "1641",
+    "code": "L1641",
+    "title": "大覺普濟能仁琇國師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L154/L154n1641.xml"
+    ]
+  },
+  {
+    "id": "1642",
+    "code": "L1642",
+    "title": "明道正覺森禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L155/L155n1642.xml"
+    ]
+  },
+  {
+    "id": "1643",
+    "code": "L1643",
+    "title": "弘覺忞禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L155/L155n1643.xml"
+    ]
+  },
+  {
+    "id": "1649",
+    "code": "L1649",
+    "title": "山茨際禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L157/L157n1649.xml"
+    ]
+  },
+  {
+    "id": "1651",
+    "code": "L1651",
+    "title": "五百羅漢尊號",
+    "collection": "qianlong",
+    "files": [
+      "L/L157/L157n1651.xml"
+    ]
+  },
+  {
+    "id": "1652",
+    "code": "L1652",
+    "title": "明覺聰禪師語錄",
+    "collection": "qianlong",
+    "files": [
+      "L/L158/L158n1652.xml"
+    ]
+  },
+  {
+    "id": "1668",
+    "code": "L1668",
+    "title": "御錄宗鏡大綱",
+    "collection": "qianlong",
+    "files": [
+      "L/L164/L164n1668.xml"
+    ]
+  },
+  {
+    "id": "1669",
+    "code": "L1669",
+    "title": "御錄經海一滴",
+    "collection": "qianlong",
+    "files": [
+      "L/L164/L164n1669.xml"
+    ]
+  },
+  {
+    "collection": "jiaxing",
+    "id": "A039",
+    "title": "圓悟佛果禪師語錄",
+    "code": "T1997",
+    "juan": 20,
+    "files": [
+      "T/T47/T47n1997.xml"
+    ],
+    "note": "大正藏二十卷本；龙藏另有相关十七卷本"
+  },
+  {
+    "collection": "jiaxing",
+    "id": "A146",
+    "title": "大乘百法明門論解",
+    "code": "T1836",
+    "juan": 2,
+    "files": [
+      "T/T44/T44n1836.xml"
+    ],
+    "note": "大正藏二卷本；龙藏另有一卷本"
+  }
+]

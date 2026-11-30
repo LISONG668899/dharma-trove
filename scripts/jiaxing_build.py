@@ -14,6 +14,7 @@ REV = '8ebac86d00719479db5777dc6cd77ba111c3067a'
 REPO = 'https://github.com/cbeta-org/xml-p5.git'
 NS = {'t': 'http://www.tei-c.org/ns/1.0'}
 XMLID = '{http://www.w3.org/XML/1998/namespace}id'
+SUPPLEMENTS = json.loads((ROOT / 'scripts/canon_supplements.json').read_text(encoding='utf-8'))
 
 def git(*args):
     subprocess.run(['git', '-C', str(CACHE), *args], check=True)
@@ -23,8 +24,9 @@ def prepare():
         CACHE.mkdir(parents=True, exist_ok=True)
         git('init')
         git('remote', 'add', 'origin', REPO)
-        git('sparse-checkout', 'init', '--cone')
-        git('sparse-checkout', 'set', 'J')
+    git('sparse-checkout', 'init', '--no-cone')
+    patterns = ['/J/'] + ['/' + f for f in sorted({f for row in SUPPLEMENTS for f in row['files']})]
+    subprocess.run(['git', '-C', str(CACHE), 'sparse-checkout', 'set', '--no-cone', '--stdin'], input='\n'.join(patterns) + '\n', text=True, check=True)
     git('fetch', '--depth=1', '--filter=blob:none', 'origin', REV)
     git('checkout', '--detach', 'FETCH_HEAD')
 
@@ -94,7 +96,7 @@ def parse(path):
                   if t.get('level') == 'm' and t.text), path.stem)
     author = clean(head.findtext('.//t:titleStmt/t:author', '', NS))
     extent = clean(head.findtext('.//t:extent', '', NS))
-    source = f'https://github.com/cbeta-org/xml-p5/blob/{REV}/J/{path.parent.name}/{path.name}'
+    source = f'https://github.com/cbeta-org/xml-p5/blob/{REV}/{path.relative_to(CACHE).as_posix()}'
     return title, author, extent, blocks, source, ET.tostring(head, encoding='unicode')
 
 def main():
@@ -129,8 +131,41 @@ def main():
     catalog = sorted(works.values(), key=lambda w: w['t'])
     if len(catalog) != 285:
         raise ValueError(f'Unexpected CBETA J work count: {len(catalog)} (expected 285)')
+    qianlong = []
+    for row in SUPPLEMENTS:
+        target = DATA if row['collection'] == 'jiaxing' else DATA.parent / 'qianlong'
+        key = row['id'] if row['collection'] == 'jiaxing' else 'cbeta-' + row['id']
+        number = int(re.search(r'\d+', row['id'])[0])
+        if row['collection'] == 'jiaxing' and key in works:
+            raise ValueError(f'Duplicate Jiaxing supplement: {key}')
+        w = {'t': key, 'no': number, 'title': row['title'], 'juan': '', 'by': '',
+             'sec': '正藏' if row['collection'] == 'jiaxing' else '此土著述',
+             'parts': [], 'toc': 0, 'sourceCode': row['code'], 'sourceNote': row.get('note', '')}
+        for file in row['files']:
+            path = CACHE / file
+            title, author, extent, blocks, source, header = parse(path)
+            if not w['by']: w['by'] = author
+            if not w['juan']: w['juan'] = f"{row['juan']}卷（目录著录）" if row.get('juan') else extent
+            chunks, current, size = [], [], 0
+            for block in blocks:
+                if size >= 150000 and current:
+                    chunks.append(current)
+                    current, size = [], 0
+                current.append(block)
+                size += len(block[1])
+            if current: chunks.append(current)
+            for i, chunk in enumerate(chunks, 1):
+                w['parts'].append(path.parent.name + (f' · {i}/{len(chunks)}' if len(chunks) > 1 else ''))
+                write(target / key / f"{len(w['parts'])}.json", {'t': key, 'p': len(w['parts']),
+                      'blocks': chunk, 'source': source, 'header': header, 'sourceCode': row['code'],
+                      'sourceTitle': title, 'sourceNote': row.get('note', '')})
+        if not w['parts']: raise ValueError(f'Empty supplement {key}')
+        if row['collection'] == 'jiaxing': catalog.append(w)
+        else: qianlong.append(w)
+    catalog.sort(key=lambda w: w['t'])
     write(DATA / 'catalog.json', catalog)
-    print(f'CBETA Jiaxing {REV}: {len(files)} XML files, {len(catalog)} works')
+    write(DATA.parent / 'qianlong' / 'supplement.json', sorted(qianlong, key=lambda w: w['no']))
+    print(f'CBETA Jiaxing {REV}: {len(files)} original XML files, {len(catalog)} works; Qianlong supplements: {len(qianlong)}')
 
 if __name__ == '__main__':
     main()

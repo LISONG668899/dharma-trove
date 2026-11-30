@@ -13,8 +13,16 @@ const isJiaxing = props.collection === 'jiaxing'
 const NAME = isJiaxing ? '嘉兴大藏经' : '乾隆大藏经'
 const routeName = isJiaxing ? '嘉兴藏' : NAME
 let toSimple = (s: string) => s
-const display = (s: string) => isJiaxing && !isTrad.value ? toSimple(s || '') : s
-const displayName = () => isJiaxing ? T(NAME, '嘉興大藏經') : NAME
+const sourceCode = ref('')
+const sourceTitle = ref('')
+const sourceNote = ref('')
+const managed = computed(() => isJiaxing || !!sourceCode.value)
+const display = (s: string) => managed.value && !isTrad.value ? toSimple(s || '') : s
+const displayName = () => managed.value ? (isJiaxing ? T(NAME, '嘉興大藏經') : T(NAME, '乾隆大藏經')) : NAME
+const sourceLabel = computed(() => {
+  const c = sourceCode.value[0]
+  return c === 'L' ? T('乾隆藏', '乾隆藏') : c === 'T' ? T('大正藏', '大正藏') : c === 'X' ? T('卍续藏', '卍續藏') : c === 'P' ? T('永乐北藏', '永樂北藏') : ''
+})
 const sectionPath = (sec: string) => isJiaxing ? (sec === '正藏' ? '正藏' : '续藏') : sec
 const dataPath = `/canon/${props.collection}`
 const source = ref('')
@@ -30,7 +38,12 @@ const loading = ref(true)
 const root = ref<HTMLElement | null>(null)
 
 let catalogP: Promise<Entry[]> | null = null
-const catalog = () => (catalogP ||= fetch(withBase(`${dataPath}/catalog.json`)).then((r) => r.json()))
+const catalog = () => (catalogP ||= (async () => {
+  const raw: Entry[] = await fetch(withBase(`${dataPath}/catalog.json`)).then(r => r.json())
+  if (isJiaxing) return raw
+  const extra: Entry[] = await fetch(withBase(`${dataPath}/supplement.json`)).then(r => r.ok ? r.json() : [])
+  return [...raw.map(e => e.t === '1490' && e.title === '妙法莲华经文句' ? { ...e, no: 1491 } : e), ...extra]
+})())
 const total = computed(() => entry.value?.parts.length || 0)
 
 // 卷目：整部经的每一卷，点了就到那一卷（多册的经读 toc.json，单册的就从本册正文里取）
@@ -88,7 +101,10 @@ async function load(push = false, t?: string, p?: number) {
     const r = await fetch(withBase(`${dataPath}/${encodeURIComponent(t)}/${p}.json`))
     if (!r.ok) throw new Error('nf')
     const d = await r.json()
-    if (isJiaxing) {
+    sourceCode.value = d.sourceCode || ''
+    sourceTitle.value = d.sourceTitle || ''
+    sourceNote.value = d.sourceNote || ''
+    if (managed.value) {
       const OpenCC = await import('opencc-js')
       toSimple = OpenCC.Converter({ from: 'tw', to: 'cn' })
     }
@@ -101,7 +117,7 @@ async function load(push = false, t?: string, p?: number) {
     if (push) history.pushState(null, '', `${location.pathname}?t=${encodeURIComponent(t)}&p=${p}`)
     document.title = `${display(e.title)} · ${displayName()}`
     await nextTick()
-    if (!isJiaxing) await toTradIfNeeded()
+    if (!managed.value) await toTradIfNeeded()
     window.dispatchEvent(new CustomEvent('dt-reader', {
       detail: {
         path: decodeURIComponent(location.pathname).replace(/\.html$/, '') + `?t=${t}&p=${p}`,
@@ -141,7 +157,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
 </script>
 
 <template>
-  <div ref="root" class="dt-reader dt-ql-reader" :data-script-managed="isJiaxing ? '' : null">
+  <div ref="root" class="dt-reader dt-ql-reader" :data-script-managed="managed ? '' : null">
     <p class="dt-crumb">
       <a :href="withBase(`/${routeName}/`)">{{ displayName() }}</a>
       <template v-if="entry">
@@ -182,7 +198,8 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
       </div>
 
       <div v-if="source" class="dt-reader-meta">
-        <span>{{ T('原文：CBETA 嘉兴大藏经（新文丰版），非商业使用', '原文：CBETA 嘉興大藏經（新文豐版），非商業使用') }} · <a :href="source">{{ T('原始 XML', '原始 XML') }}</a> · <a href="https://cbeta.org/copyright">{{ T('授权与版本信息', '授權與版本資訊') }}</a></span>
+        <span>{{ sourceCode ? T('文字来源：CBETA ', '文字來源：CBETA ') + sourceLabel + ' ' + sourceCode + ' · ' + display(sourceTitle) : T('原文：CBETA 嘉兴大藏经（新文丰版）', '原文：CBETA 嘉興大藏經（新文豐版）') }} · <a :href="source">{{ T('原始 XML', '原始 XML') }}</a> · <a href="https://cbeta.org/copyright">{{ T('授权与版本信息', '授權與版本資訊') }}</a></span>
+        <span v-if="sourceNote" class="dt-ql-meta">{{ display(sourceNote) }}</span>
         <details><summary>{{ T('原始资料标头（TEI）', '原始資料標頭（TEI）') }}</summary><pre>{{ header }}</pre></details>
       </div>
       <div class="dt-ql-body" :class="{ dim: loading }">
