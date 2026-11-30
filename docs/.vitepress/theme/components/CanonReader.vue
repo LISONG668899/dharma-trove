@@ -16,6 +16,9 @@ const NAME = {
   'dam-ngag-dzod': { zh: '珍宝教授藏', bo: 'གདམས་ངག་མཛོད།', volume: true },
   'jigme-lingpa': { zh: '晋美林巴全集', bo: 'འཇིགས་མེད་གླིང་པའི་གསུང་འབུམ།', volume: true },
   'gyachen-kadzod': { zh: '广大教言藏', bo: 'རྒྱ་ཆེན་བཀའ་མཛོད།', volume: true },
+  'tsele-natsok': { zh: '策勒那措让卓全集', bo: 'རྩེ་ལེ་སྣ་ཚོགས་རང་གྲོལ་གྱི་གསུང་འབུམ།', volume: true },
+  'khenpo-ngakchung': { zh: '堪布阿琼全集', bo: 'མཁན་པོ་ངག་དབང་དཔལ་བཟང་གི་གསུང་འབུམ།', volume: true },
+  'penor-second': { zh: '第二世贝诺法王全集', bo: 'ཐུབ་བསྟན་ཆོས་ཀྱི་གླང་པོའི་གསུང་འབུམ།', volume: true },
   'mipham': { zh: '麦彭仁波切全集', bo: 'མི་ཕམ་རིན་པོ་ཆེའི་གསུང་འབུམ།', volume: true },
 }
 const props = defineProps<{ coll: keyof typeof NAME }>()
