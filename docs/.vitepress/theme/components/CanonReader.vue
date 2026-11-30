@@ -10,6 +10,7 @@ import { withBase } from 'vitepress'
 const NAME = {
   kangyur: { zh: '甘珠尔', bo: 'བཀའ་འགྱུར།', volume: false },
   tengyur: { zh: '丹珠尔', bo: 'བསྟན་འགྱུར།', volume: false },
+  longchenpa: { zh: '龙钦巴大师全集', bo: 'ཀློང་ཆེན་གསུང་འབུམ།', volume: true },
   'kagyu-ngag-dzod': { zh: '噶举密咒藏', bo: 'བཀའ་བརྒྱུད་སྔགས་མཛོད།', volume: true },
   'rinchen-terdzod': { zh: '大宝伏藏', bo: 'རིན་ཆེན་གཏེར་མཛོད་ཆེན་མོ།', volume: true },
   'dam-ngag-dzod': { zh: '珍宝教授藏', bo: 'གདམས་ངག་མཛོད།', volume: true },
