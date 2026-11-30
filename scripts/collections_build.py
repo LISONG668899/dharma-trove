@@ -13,6 +13,7 @@ import tempfile
 import urllib.request
 import unicodedata
 import zipfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from canon_build import build_index
@@ -101,6 +102,8 @@ def dump(path, data):
 
 
 def archive_for(collection, directory):
+    if collection.get("format") == "tei":
+        return tei_archive_for(collection, directory)
     identifier = collection["id"]
     commit = collection["commit"]
     if directory:
@@ -144,7 +147,95 @@ def verified(archive, path, expected=None, git_sha=None):
     return raw.decode("utf-8")
 
 
+def tei_archive_for(collection, directory):
+    filename = collection["archive"]
+    expected = collection["archive_sha256"]
+    if directory:
+        destination = directory / filename
+    else:
+        CACHE.mkdir(parents=True, exist_ok=True)
+        destination = CACHE / filename
+        if not destination.is_file():
+            partial = destination.with_suffix(".part")
+            try:
+                request = urllib.request.Request(collection["url"], headers={"User-Agent": "DharmaTrove-collections"})
+                with urllib.request.urlopen(request, timeout=120) as response, partial.open("wb") as stream:
+                    shutil.copyfileobj(response, stream)
+                if hashlib.sha256(partial.read_bytes()).hexdigest() != expected:
+                    raise ValueError("TEI archive hash mismatch")
+                partial.replace(destination)
+            finally:
+                partial.unlink(missing_ok=True)
+    if hashlib.sha256(destination.read_bytes()).hexdigest() != expected:
+        raise ValueError("TEI archive hash mismatch")
+    return destination
+
+
+def build_tei_collection(collection, archive_path, output):
+    ns = {"t": "http://www.tei-c.org/ns/1.0"}
+    catalog = []
+    total = 0
+    records = 0
+    all_pages = 0
+    with zipfile.ZipFile(archive_path) as archive:
+        for volume in collection["volumes"]:
+            base = volume["base"]
+            n = volume["number"]
+            prefix = f'PalriParkhang/{collection["id"]}/{base}/'
+            files = sorted(name for name in archive.namelist()
+                           if re.fullmatch(re.escape(prefix + base) + r"-\d+\.xml", name))
+            if not files:
+                raise ValueError(f"No TEI records: {base}")
+            paras = []
+            for filename in files:
+                root = ET.fromstring(archive.read(filename))
+                licence = root.find(".//t:licence", ns)
+                if licence is None or licence.get("target") != "http://creativecommons.org/licenses/by/3.0/":
+                    raise ValueError(f"Unexpected TEI license: {filename}")
+                records += 1
+                record = Path(filename).stem
+                for page in root.findall(".//t:body//t:p", ns):
+                    all_pages += 1
+                    body = "".join(page.itertext()).strip()
+                    if not body:
+                        continue
+                    # TEI paragraph numbers restart in each source record,
+                    # so retain both identifiers rather than invent folios.
+                    label = f"པོད་{str(n).translate(DIGITS)}། {record} · {page.get('n', '')}"
+                    paras.append([label, body])
+            if not paras or not any(TIBETAN.search(body) for _,body in paras):
+                raise ValueError(f"No Tibetan text: {base}")
+            chunks, chunk, size = [], [], 0
+            for para in paras:
+                if chunk and size >= TARGET:
+                    chunks.append(chunk)
+                    chunk, size = [], 0
+                chunk.append(para)
+                size += len(para[1])
+            if chunk:
+                chunks.append(chunk)
+            folder = output / base
+            folder.mkdir()
+            parts = []
+            for i, chunk in enumerate(chunks, 1):
+                # The TEI is typed text, not OCR: do not discard punctuation
+                # or non-Tibetan characters that may carry editorial meaning.
+                cleaned = [[label, normalize_tibetan_layout(body)] for label, body in chunk]
+                dump(folder / f"{i}.json", {"t": base, "p": i, "paras": cleaned})
+                parts.append([str(n), chunk[0][0]])
+            volume_title = f"པོད་{str(n).translate(DIGITS)}།"
+            catalog.append({"t": base, "toh": "", "title": f'{collection["bo"]} {volume_title}',
+                            "sec": volume_title, "parts": parts, "volume": n})
+            total += len(paras)
+    if records != collection["records"] or all_pages != collection["pages"]:
+        raise ValueError(f"TEI record/page count mismatch: {collection['id']}")
+    print(f'{collection["zh"]}: {len(catalog)} volumes, {records} TEI records, {total} nonempty page segments', flush=True)
+    return catalog
+
+
 def build_collection(collection, archive_path, output):
+    if collection.get('format') == 'tei':
+        return build_tei_collection(collection, archive_path, output)
     catalog = []
     count = 0
     omitted = 0
@@ -237,7 +328,7 @@ def main():
                 catalog.extend(build_collection(collection, archive, output))
                 if args.source_dir:
                     CACHE.mkdir(parents=True, exist_ok=True)
-                    cached = CACHE / f'{collection["id"]}-{collection["commit"]}.zip'
+                    cached = CACHE / (collection["archive"] if collection.get("format") == "tei" else f'{collection["id"]}-{collection["commit"]}.zip')
                     if archive.resolve() != cached.resolve():
                         shutil.copy2(archive, cached)
             dump(output / "catalog.json", catalog)
