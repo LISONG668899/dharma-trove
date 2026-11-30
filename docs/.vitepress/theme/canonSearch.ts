@@ -13,9 +13,10 @@ export interface Hit { url: string; title: string; excerpt: string }
 const COLLS = [
   { key: 'kangyur', zh: '甘珠尔' },
   { key: 'tengyur', zh: '丹珠尔' },
-  { key: 'rinchen-terdzod', zh: '大宝伏藏' },
-  { key: 'dam-ngag-dzod', zh: '珍宝教授藏' },
   { key: 'jigme-lingpa', zh: '晋美林巴全集' },
+  { key: 'kagyu-ngag-dzod', zh: '噶举密咒藏' },
+  { key: 'dam-ngag-dzod', zh: '珍宝教授藏' },
+  { key: 'rinchen-terdzod', zh: '大宝伏藏' },
   { key: 'mipham', zh: '麦彭仁波切全集' }
 ] as const
 const NSHARD = 256
