@@ -33,16 +33,12 @@ features:
     link: /龙钦巴大师全集/
   - title: <span class="dt-bo">འཇིགས་གླིང་གསུང་འབུམ།</span><span class="dt-feat-zh">晋美林巴全集</span>
     link: /晋美林巴全集/
-  - title: <span class="dt-bo">ཤེས་བྱ་མཛོད།</span><span class="dt-feat-zh">所知藏</span>
-    link: /所知藏/
   - title: <span class="dt-bo">བཀའ་བརྒྱུད་སྔགས་མཛོད།</span><span class="dt-feat-zh">噶举密咒藏</span>
     link: /噶举密咒藏/
   - title: <span class="dt-bo">གདམས་ངག་མཛོད།</span><span class="dt-feat-zh">珍宝教授藏</span>
     link: /珍宝教授藏/
   - title: <span class="dt-bo">རིན་ཆེན་གཏེར་མཛོད།</span><span class="dt-feat-zh">大宝伏藏</span>
     link: /大宝伏藏/
-  - title: <span class="dt-bo">རྒྱ་ཆེན་བཀའ་མཛོད།</span><span class="dt-feat-zh">广大教言藏</span>
-    link: /广大教言藏/
   - title: <span class="dt-bo">མི་ཕམ་གསུང་འབུམ།</span><span class="dt-feat-zh">麦彭仁波切全集</span>
     link: /麦彭仁波切全集/
 ---
