@@ -44,8 +44,7 @@ onMounted(load)
       <p class="rtz-caption">底本题名／首句 · 第 {{ volume }} 卷 · {{ entries.length }} 条文献记录</p>
       <ol class="rtz-records">
         <li v-for="entry in entries" :key="entry.t">
-          <a :href="withBase('/大宝伏藏/read?t=' + encodeURIComponent(entry.t) + '&p=1')" class="dt-bo notranslate" lang="bo" translate="no">{{ entry.title }}</a>
-          <small>{{ entry.t }}</small>
+          <a :href="withBase('/大宝伏藏/read?t=' + encodeURIComponent(entry.t) + '&p=1')" class="dt-bo notranslate" lang="bo" translate="no" :title="entry.t">{{ entry.title }}</a>
         </li>
       </ol>
     </template>
@@ -59,5 +58,4 @@ onMounted(load)
 .rtz-records { padding-left: 1.6rem; }
 .rtz-records li { padding: .55rem 0; border-bottom: 1px solid var(--vp-c-divider); }
 .rtz-records a { display: block; overflow-wrap: anywhere; line-height: 1.9; }
-.rtz-records small { display: block; color: var(--vp-c-text-3); font-size: .75rem; }
 </style>

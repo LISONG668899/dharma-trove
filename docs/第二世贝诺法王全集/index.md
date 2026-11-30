@@ -21,7 +21,5 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">Palri Parkhang · BDRC W21825　<a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">电子文本集</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
+  <span class="dt-source-links"><a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">Palri Parkhang</a><a href="https://library.bdrc.io/show/bdr:W21825" target="_blank" rel="noopener noreferrer">BDRC W21825</a><a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
 </div>
-
-藏文正文由原 TEI XML 转为站内阅读格式，仅整理排版，保留原文及文献编号。

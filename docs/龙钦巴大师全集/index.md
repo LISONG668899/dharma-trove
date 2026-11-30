@@ -63,7 +63,7 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">KarmaDelek · BDRC W1KG4884　<a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">电子文本集</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
+  <span class="dt-source-links"><a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">KarmaDelek</a><a href="https://library.bdrc.io/show/bdr:W1KG4884" target="_blank" rel="noopener noreferrer">BDRC W1KG4884</a><a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
 </div>
 
 [原有四种异本](/龙钦巴大师全集/alternate)保留，既有阅读链接及收藏仍可使用；站内全文检索以26卷主底本为准。

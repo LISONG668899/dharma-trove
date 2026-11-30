@@ -44,6 +44,21 @@ const catalog = () => (catalogP ||= fetch(withBase(`/canon/${props.coll}/catalog
 const secSlug = (s: string) => s.replace(/[།༎\s]/g, '')
 const total = computed(() => entry.value?.parts.length || 0)
 
+// The complete original reference stays in the dataset and DOM for citation.
+// Only the visual label is shortened; TEI record/page numbers restart per record.
+function displayRef(label: string) {
+  if (!name.value.volume) return label
+  const tei = label.match(/\bUT[\w-]+-(\d+)\s*·\s*([^·]+)$/)
+  if (tei) {
+    const record = Number(tei[1])
+    const page = tei[2].trim()
+    return entry.value?.t.startsWith('UT') && /-\d{3}-\d{4}$/.test(entry.value.t)
+      ? page : `${record}·${page}`
+  }
+  const page = label.match(/(?:^|\s)(\d+[ab]?)$/)
+  return page ? page[1] : label
+}
+
 function readQuery() {
   const q = new URLSearchParams(location.search)
   return { t: q.get('t') || '', p: Math.max(1, parseInt(q.get('p') || '1', 10) || 1) }
@@ -153,17 +168,17 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
         <span v-if="entry.edition">{{ entry.edition }}</span>
         <span v-if="entry.toh">Toh {{ entry.toh }}</span>
         <span v-if="total > 1" class="dt-reader-pick">
-          第
-          <select :value="part" @change="go(+($event.target as HTMLSelectElement).value)">
-            <option v-for="(pt, i) in entry.parts" :key="i" :value="i + 1">{{ i + 1 }}（{{ pt[1] }}）</option>
+          <span>第</span>
+          <select :value="part" aria-label="阅读分段" @change="go(+($event.target as HTMLSelectElement).value)">
+            <option v-for="(pt, i) in entry.parts" :key="i" :value="i + 1" :title="pt[1]">{{ i + 1 }}</option>
           </select>
-          段，共 {{ total }} 段
+          <span>段 / 共 {{ total }} 段</span>
         </span>
       </div>
 
       <div class="dt-reader-body" :class="{ dim: loading }">
         <!-- 函与叶码用 CSS ::before 显示，不进入选中的文字，翻译和收藏只取经文本身 -->
-        <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" lang="bo" :data-f="pa[0]">{{ pa[1] }}</p>
+        <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" lang="bo" :data-f="pa[0]" :data-display-f="displayRef(pa[0])" :title="pa[0]">{{ pa[1] }}</p>
       </div>
 
       <nav v-if="total > 1" class="dt-reader-nav">

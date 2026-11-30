@@ -23,7 +23,7 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W2PD19078　<a href="https://github.com/OpenPecha-Data/I3873C19F/tree/50d6f1d8e6ad3f6906c6017c6872066f0c279f30" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
+  <span class="dt-source-links"><a href="https://library.bdrc.io/show/bdr:W2PD19078" target="_blank" rel="noopener noreferrer">BDRC W2PD19078</a><a href="https://github.com/OpenPecha-Data/I3873C19F/tree/50d6f1d8e6ad3f6906c6017c6872066f0c279f30" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
 </div>
 
 ## 七宝藏
@@ -44,7 +44,7 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W1AC16　<a href="https://github.com/OpenPecha-Data/IC6AFFAFC/tree/8596378611ed581dadeccf0079cb492263a51ad0" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
+  <span class="dt-source-links"><a href="https://library.bdrc.io/show/bdr:W1AC16" target="_blank" rel="noopener noreferrer">BDRC W1AC16</a><a href="https://github.com/OpenPecha-Data/IC6AFFAFC/tree/8596378611ed581dadeccf0079cb492263a51ad0" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
 </div>
 
 ## 三休息
@@ -58,7 +58,7 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W1KG20707　<a href="https://github.com/OpenPecha-Data/I269B9696/tree/203eb18bd061002b8fa7737b8651c661fdd81650" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
+  <span class="dt-source-links"><a href="https://library.bdrc.io/show/bdr:W1KG20707" target="_blank" rel="noopener noreferrer">BDRC W1KG20707</a><a href="https://github.com/OpenPecha-Data/I269B9696/tree/203eb18bd061002b8fa7737b8651c661fdd81650" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
 </div>
 
 ## 杂著集
@@ -72,6 +72,6 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W12829　<a href="https://github.com/OpenPecha-Data/IDFB347F4/tree/aa3d7d35ca984a5ff1ba83c8451f7fda93287c1b" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
+  <span class="dt-source-links"><a href="https://library.bdrc.io/show/bdr:W12829" target="_blank" rel="noopener noreferrer">BDRC W12829</a><a href="https://github.com/OpenPecha-Data/IDFB347F4/tree/aa3d7d35ca984a5ff1ba83c8451f7fda93287c1b" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
 </div>
 

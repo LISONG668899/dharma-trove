@@ -30,7 +30,7 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W23723　<a href="https://github.com/OpenPecha-Data/I3B3BF097/tree/50d030e66caba3c0d8754ee3ca5b43d4ceb278b3" target="_blank" rel="noopener noreferrer">OpenPecha</a></span>
+  <span class="dt-source-links"><a href="https://library.bdrc.io/show/bdr:W23723" target="_blank" rel="noopener noreferrer">BDRC W23723</a><a href="https://github.com/OpenPecha-Data/I3B3BF097/tree/50d030e66caba3c0d8754ee3ca5b43d4ceb278b3" target="_blank" rel="noopener noreferrer">OpenPecha</a></span>
 </div>
 
 原电子底本缺少六个扫描页码记录，已保留其他原始页码，不推测补写缺页。

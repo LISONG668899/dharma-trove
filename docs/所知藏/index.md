@@ -27,7 +27,5 @@ sidebar: false
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">DharmaDownload · BDRC W5488　<a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">电子文本集</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
+  <span class="dt-source-links"><a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">DharmaDownload</a><a href="https://library.bdrc.io/show/bdr:W5488" target="_blank" rel="noopener noreferrer">BDRC W5488</a><a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
 </div>
-
-依原 TEI XML 电子文本整理排版，移除已确认的文件起始控制符，不改藏文内容。
