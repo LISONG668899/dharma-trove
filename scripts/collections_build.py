@@ -195,10 +195,9 @@ def build_collection(collection, archive_path, output):
             catalog.append({"t": base, "toh": "", "title": f'{collection["bo"]} {volume_title}',
                             "sec":volume_title,"parts":parts,"volume":n})
             count += len(paras)
-    dump(output / "catalog.json", catalog)
-    build_index(str(output), catalog)
     print(f'{collection["zh"]}: {len(catalog)} volumes, {count} Tibetan pages, '
           f'{sum(len(e["parts"]) for e in catalog)} reader sections; skipped {omitted} scan-intro/non-Tibetan pages', flush=True)
+    return catalog
 
 
 def main():
@@ -207,18 +206,25 @@ def main():
     args = parser.parse_args()
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     CANON.mkdir(parents=True, exist_ok=True)
+    groups = {}
     for collection in manifest:
-        archive = archive_for(collection, args.source_dir)
+        groups.setdefault(collection["key"], []).append(collection)
+    for key, collections in groups.items():
         with tempfile.TemporaryDirectory(prefix="collection-", dir=CANON.parent) as temporary:
-            output = Path(temporary) / collection["key"]
+            output = Path(temporary) / key
             output.mkdir()
-            build_collection(collection, archive, output)
-            if args.source_dir:
-                CACHE.mkdir(parents=True, exist_ok=True)
-                cached = CACHE / f'{collection["id"]}-{collection["commit"]}.zip'
-                if archive.resolve() != cached.resolve():
-                    shutil.copy2(archive, cached)
-            target = CANON / collection["key"]
+            catalog = []
+            for collection in collections:
+                archive = archive_for(collection, args.source_dir)
+                catalog.extend(build_collection(collection, archive, output))
+                if args.source_dir:
+                    CACHE.mkdir(parents=True, exist_ok=True)
+                    cached = CACHE / f'{collection["id"]}-{collection["commit"]}.zip'
+                    if archive.resolve() != cached.resolve():
+                        shutil.copy2(archive, cached)
+            dump(output / "catalog.json", catalog)
+            build_index(str(output), catalog)
+            target = CANON / key
             if target.exists():
                 shutil.rmtree(target)
             output.replace(target)
