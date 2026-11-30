@@ -14,7 +14,7 @@ import {
 
 const route = useRoute()
 const { page, frontmatter } = useData()
-const CATS = ['唯识', '中观', '华严', '禅宗', '净土', '大手印', '大圆满', '综合', '甘珠尔', '丹珠尔', '乾隆大藏经', '大宝伏藏', '珍宝教授藏', '晋美林巴全集', '麦彭仁波切全集']
+const CATS = ['唯识', '中观', '华严', '禅宗', '净土', '大手印', '大圆满', '综合', '甘珠尔', '丹珠尔', '乾隆大藏经', '嘉兴藏', '大宝伏藏', '珍宝教授藏', '晋美林巴全集', '麦彭仁波切全集']
 const rel = computed(() => page.value.relativePath || '')
 const cat = computed(() => rel.value.split('/')[0])
 const CANON = ['甘珠尔', '丹珠尔', '大宝伏藏', '珍宝教授藏', '晋美林巴全集', '麦彭仁波切全集']

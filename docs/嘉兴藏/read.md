@@ -1,5 +1,5 @@
 ---
-title: 嘉兴藏
+title: 嘉兴大藏经
 aside: false
 sidebar: false
 prev: false

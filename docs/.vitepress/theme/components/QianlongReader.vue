@@ -6,10 +6,16 @@
 // 每次显示完成后发出 dt-reader 事件，让“划线收藏”知道当前是哪部经、哪一册。
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
-import { T } from '../saved'
+import { T, watchScript, isTrad } from '../saved'
 
 const props = withDefaults(defineProps<{ collection?: string }>(), { collection: 'qianlong' })
-const NAME = props.collection === 'jiaxing' ? '嘉兴藏' : '乾隆大藏经'
+const isJiaxing = props.collection === 'jiaxing'
+const NAME = isJiaxing ? '嘉兴大藏经' : '乾隆大藏经'
+const routeName = isJiaxing ? '嘉兴藏' : NAME
+let toSimple = (s: string) => s
+const display = (s: string) => isJiaxing && !isTrad.value ? toSimple(s || '') : s
+const displayName = () => isJiaxing ? T(NAME, '嘉興大藏經') : NAME
+const sectionPath = (sec: string) => isJiaxing ? (sec === '正藏' ? '正藏' : '续藏') : sec
 const dataPath = `/canon/${props.collection}`
 const source = ref('')
 const header = ref('')
@@ -82,6 +88,10 @@ async function load(push = false, t?: string, p?: number) {
     const r = await fetch(withBase(`${dataPath}/${encodeURIComponent(t)}/${p}.json`))
     if (!r.ok) throw new Error('nf')
     const d = await r.json()
+    if (isJiaxing) {
+      const OpenCC = await import('opencc-js')
+      toSimple = OpenCC.Converter({ from: 'tw', to: 'cn' })
+    }
     entry.value = e
     loadToc(e)
     part.value = p
@@ -89,13 +99,13 @@ async function load(push = false, t?: string, p?: number) {
     source.value = d.source || ''
     header.value = d.header || ''
     if (push) history.pushState(null, '', `${location.pathname}?t=${encodeURIComponent(t)}&p=${p}`)
-    document.title = `${e.title} · ${NAME}`
+    document.title = `${display(e.title)} · ${displayName()}`
     await nextTick()
-    await toTradIfNeeded()
+    if (!isJiaxing) await toTradIfNeeded()
     window.dispatchEvent(new CustomEvent('dt-reader', {
       detail: {
         path: decodeURIComponent(location.pathname).replace(/\.html$/, '') + `?t=${t}&p=${p}`,
-        title: e.title + (e.parts.length > 1 ? `（${e.parts[p - 1]}）` : ''),
+        title: display(e.title) + (e.parts.length > 1 ? `（${e.parts[p - 1]}）` : ''),
         cat: NAME,
         src: ''
       }
@@ -126,34 +136,34 @@ async function jump(p: number, i: number) {
 }
 const onPop = () => load(false)
 
-onMounted(() => { load(false); window.addEventListener('popstate', onPop) })
+onMounted(() => { watchScript(); load(false); window.addEventListener('popstate', onPop) })
 onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
 </script>
 
 <template>
-  <div ref="root" class="dt-reader dt-ql-reader">
+  <div ref="root" class="dt-reader dt-ql-reader" :data-script-managed="isJiaxing ? '' : null">
     <p class="dt-crumb">
-      <a :href="withBase(`/${NAME}/`)">{{ NAME }}</a>
+      <a :href="withBase(`/${routeName}/`)">{{ displayName() }}</a>
       <template v-if="entry">
         <span> › </span>
-        <a :href="withBase(props.collection === 'jiaxing' ? `/${NAME}/` : `/${NAME}/${entry.sec}`)">{{ entry.sec }}</a>
+        <a :href="withBase(`/${routeName}/${sectionPath(entry.sec)}`)">{{ display(entry.sec) }}</a>
       </template>
     </p>
 
     <p v-if="error" class="dt-reader-err">{{ error }}</p>
 
     <template v-else-if="entry">
-      <h1 class="dt-ql-title">{{ entry.title }}</h1>
+      <h1 class="dt-ql-title">{{ display(entry.title) }}</h1>
       <div class="dt-reader-meta">
         <span>{{ props.collection === 'jiaxing' ? entry.t : `第${entry.no}部` }}</span>
-        <span v-if="entry.juan">{{ entry.juan }}</span>
-        <span v-if="entry.by">{{ entry.by }}</span>
+        <span v-if="entry.juan">{{ display(entry.juan) }}</span>
+        <span v-if="entry.by">{{ display(entry.by) }}</span>
       </div>
       <div v-if="total > 1" class="dt-reader-meta dt-ql-pickrow">
         <span class="dt-reader-pick">
           {{ T('分册', '分冊') }}
           <select :value="part" @change="go(+($event.target as HTMLSelectElement).value)">
-            <option v-for="(pt, i) in entry.parts" :key="i" :value="i + 1">{{ i + 1 }}（{{ pt }}）</option>
+            <option v-for="(pt, i) in entry.parts" :key="i" :value="i + 1">{{ i + 1 }}（{{ display(pt) }}）</option>
           </select>
           {{ T('共', '共') }} {{ total }} {{ T('册', '冊') }}
         </span>
@@ -165,24 +175,24 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
         <ol v-if="tocOpen" class="dt-ql-toclist">
           <li v-for="(x, k) in tocItems" :key="k" :class="{ here: x[0] === part }">
             <a href="javascript:void 0" @click.prevent="jump(x[0], x[1])">
-              <span class="dt-ql-tocj">{{ juanShort(x[2]) }}</span><span v-if="x[3]" class="dt-ql-tocp">{{ x[3] }}</span>
+              <span class="dt-ql-tocj">{{ display(juanShort(x[2])) }}</span><span v-if="x[3]" class="dt-ql-tocp">{{ display(x[3]) }}</span>
             </a>
           </li>
         </ol>
       </div>
 
       <div v-if="source" class="dt-reader-meta">
-        <span>原文：CBETA 嘉興大藏經（新文豐版），非商業使用 · <a :href="source">原始 XML</a> · <a href="https://cbeta.org/copyright">授權與版本資訊</a></span>
-        <details><summary>原始資料標頭（TEI）</summary><pre>{{ header }}</pre></details>
+        <span>{{ T('原文：CBETA 嘉兴大藏经（新文丰版），非商业使用', '原文：CBETA 嘉興大藏經（新文豐版），非商業使用') }} · <a :href="source">{{ T('原始 XML', '原始 XML') }}</a> · <a href="https://cbeta.org/copyright">{{ T('授权与版本信息', '授權與版本資訊') }}</a></span>
+        <details><summary>{{ T('原始资料标头（TEI）', '原始資料標頭（TEI）') }}</summary><pre>{{ header }}</pre></details>
       </div>
       <div class="dt-ql-body" :class="{ dim: loading }">
         <template v-for="(b, i) in blocks" :key="part + '-' + i">
-          <h2 v-if="b[0] === 'j'" :id="`ql-${i}`" class="dt-ql-juan">{{ b[1] }}</h2>
-          <h3 v-else-if="b[0] === 'h'" class="dt-ql-h">{{ b[1] }}</h3>
-          <p v-else-if="b[0] === 'b'" class="dt-ql-by">{{ b[1] }}</p>
-          <p v-else-if="b[0] === 'v'" class="dt-ql-v">{{ b[1] }}</p>
-          <p v-else-if="b[0] === 'k'" class="dt-ql-k">{{ b[1] }}</p>
-          <p v-else class="dt-ql-p">{{ b[1] }}</p>
+          <h2 v-if="b[0] === 'j'" :id="`ql-${i}`" class="dt-ql-juan">{{ display(b[1]) }}</h2>
+          <h3 v-else-if="b[0] === 'h'" class="dt-ql-h">{{ display(b[1]) }}</h3>
+          <p v-else-if="b[0] === 'b'" class="dt-ql-by">{{ display(b[1]) }}</p>
+          <p v-else-if="b[0] === 'v'" class="dt-ql-v">{{ display(b[1]) }}</p>
+          <p v-else-if="b[0] === 'k'" class="dt-ql-k">{{ display(b[1]) }}</p>
+          <p v-else class="dt-ql-p">{{ display(b[1]) }}</p>
         </template>
       </div>
 

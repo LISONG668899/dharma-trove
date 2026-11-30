@@ -15,6 +15,7 @@ function collectTextNodes(root) {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode(node) {
       // 跳过代码块、跳过纯空白节点
+      if (node.parentElement?.closest('[data-script-managed]')) return NodeFilter.FILTER_REJECT
       const parentTag = node.parentElement?.tagName
       if (parentTag === 'CODE' || parentTag === 'PRE' || parentTag === 'SCRIPT' || parentTag === 'STYLE') {
         return NodeFilter.FILTER_REJECT

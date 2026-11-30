@@ -15,15 +15,15 @@ features:
     link: /禅宗/
   - title: 净土
     link: /净土/
+  - title: 综合
+    link: /综合/
   - title: 大手印
     link: /大手印/
   - title: 大圆满
     link: /大圆满/
-  - title: 综合
-    link: /综合/
   - title: <span class="dt-feat-han">乾隆大藏经</span>
     link: /乾隆大藏经/
-  - title: <span class="dt-feat-han">嘉兴藏</span>
+  - title: <span class="dt-feat-han">嘉兴大藏经</span>
     link: /嘉兴藏/
   - title: <span class="dt-bo">བཀའ་འགྱུར།</span><span class="dt-feat-zh">甘珠尔</span>
     link: /甘珠尔/
