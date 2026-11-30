@@ -7,25 +7,11 @@
 // 另外先在经目里找经名含有查询的经论，排在最前面。
 // ============================================================
 import { withBase } from 'vitepress'
+import { TIBETAN_COLLECTIONS } from '../../../lib/tibetan-collections.js'
 
 export interface Hit { url: string; title: string; excerpt: string }
 
-const COLLS = [
-  { key: 'kangyur', zh: '甘珠尔' },
-  { key: 'tengyur', zh: '丹珠尔' },
-  { key: 'longchenpa', zh: '龙钦巴大师全集' },
-  { key: 'taranatha', zh: '多罗那他全集' },
-  { key: 'tsele-natsok', zh: '策勒那措让卓全集' },
-  { key: 'jigme-lingpa', zh: '晋美林巴全集' },
-  { key: 'sheja-dzod', zh: '所知藏' },
-  { key: 'kagyu-ngag-dzod', zh: '噶举密咒藏' },
-  { key: 'dam-ngag-dzod', zh: '珍宝教授藏' },
-  { key: 'rinchen-terdzod', zh: '大宝伏藏' },
-  { key: 'gyachen-kadzod', zh: '广大教言藏' },
-  { key: 'mipham', zh: '麦彭仁波切全集' },
-  { key: 'khenpo-ngakchung', zh: '堪布阿琼全集' },
-  { key: 'penor-second', zh: '第二世贝诺法王全集' }
-] as const
+const COLLS = Object.entries(TIBETAN_COLLECTIONS).map(([key, zh]) => ({ key, zh }))
 const NSHARD = 256
 const SPLIT = /[་༌།-༔༁-༊༴༺-༽\s]+/
 const isSyl = (x: string) => /[ཀ-ྼ]/.test(x)
@@ -45,7 +31,12 @@ function shardOf(syl: string) {
 
 const cache = new Map<string, Promise<any>>()
 const getJSON = (u: string) => {
-  if (!cache.has(u)) cache.set(u, fetch(withBase(u)).then((r) => { if (!r.ok) throw new Error(u); return r.json() }))
+  if (!cache.has(u)) {
+    const request = fetch(withBase(u)).then((r) => { if (!r.ok) throw new Error(u); return r.json() })
+      .catch(err => { cache.delete(u); throw err })
+    cache.set(u, request)
+    if (cache.size > 160) cache.delete(cache.keys().next().value!)
+  }
   return cache.get(u)!
 }
 
@@ -83,6 +74,7 @@ export interface CanonSearch {
   candidates: number
   more: (n: number) => Promise<Hit[]>
   done: () => boolean
+  incomplete: () => boolean
 }
 
 export async function canonSearch(raw: string): Promise<CanonSearch> {
@@ -91,7 +83,9 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
   const titleHits: Hit[] = []
   const queue: { coll: (typeof COLLS)[number]; t: string; p: number; title: string; edition?: string }[] = []
 
+  let failures = 0
   for (const coll of COLLS) {
+    try {
     const cat: any[] = await getJSON(`/canon/${coll.key}/catalog.json`)
     const byT = new Map(cat.map((e) => [e.t, e]))
     for (const e of cat) {
@@ -114,6 +108,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
       const [t, p] = parts[pid]
       queue.push({ coll, t, p, title: byT.get(t)?.title || t, edition: byT.get(t)?.edition })
     }
+    } catch { failures++ }
   }
 
   let i = 0
@@ -121,6 +116,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
     titleHits,
     candidates: queue.length,
     done: () => i >= queue.length,
+    incomplete: () => failures > 0,
     async more(n: number) {
       const out: Hit[] = []
       while (out.length < n && i < queue.length) {
@@ -139,7 +135,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
                 } as Hit
               }
             }
-          } catch {}
+          } catch { failures++ }
           return null
         }))
         for (const r of res) if (r) out.push(r)

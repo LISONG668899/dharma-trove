@@ -1,6 +1,7 @@
 ---
 title: 大宝伏藏 · 八蚌对勘本
 aside: false
+outline: false
 sidebar: false
 ---
 
@@ -74,10 +75,10 @@ sidebar: false
 <a class="dt-secbtn" href="/大宝伏藏/read?t=I8LS31130&amp;p=1"><span class="dt-bo">པོད་༦༡།</span><span class="dt-sec-zh">第 61 卷</span></a>
 </div>
 
-<div class="dt-collection-source">
-  <span>文献来源</span>
+<details class="dt-collection-source">
+  <summary>文献来源</summary>
   <span class="dt-source-links">
     <a href="https://library.bdrc.io/show/bdr:W8LS31064" target="_blank" rel="noopener noreferrer">BDRC · W8LS31064</a>
     <a href="https://github.com/OpenPecha-Data/I8CA63A73/tree/9c3947ce15a2661edb7c0afb2df041d3fe0a32ac" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a>
   </span>
-</div>
+</details>

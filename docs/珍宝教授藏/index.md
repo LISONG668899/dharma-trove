@@ -33,10 +33,10 @@ sidebar: false
 <a class="dt-secbtn" href="/珍宝教授藏/read?t=I0149&amp;p=1"><span class="dt-bo">པོད་༡༨།</span><span class="dt-sec-zh">第 18 卷</span></a>
 </div>
 
-<div class="dt-collection-source">
-  <span>文献来源</span>
+<details class="dt-collection-source">
+  <summary>文献来源</summary>
   <span class="dt-source-links">
     <a href="https://library.bdrc.io/show/bdr:W20877" target="_blank" rel="noopener noreferrer">BDRC · W20877</a>
     <a href="https://github.com/OpenPecha-Data/I44754FAD/tree/d14c21d82a2702c591b3866da2f6677fd01ee742" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a>
   </span>
-</div>
+</details>

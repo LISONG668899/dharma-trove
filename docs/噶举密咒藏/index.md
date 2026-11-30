@@ -18,11 +18,11 @@ sidebar: false
 <a class="dt-secbtn" href="/噶举密咒藏/read?t=I3CN3134&amp;p=1"><span class="dt-bo">པོད་༥།</span><span class="dt-sec-zh">第 5 卷</span></a>
 </div>
 
-<div class="dt-collection-source">
-  <span>文献来源</span>
+<details class="dt-collection-source">
+  <summary>文献来源</summary>
   <span class="dt-source-links">
     <a href="https://library.bdrc.io/show/bdr:MW3CN3118" target="_blank" rel="noopener noreferrer">BDRC · W3CN3118</a>
     <a href="https://github.com/OpenPecha-Data/IC4A5A44E/tree/3d50f265da76fc8e92cea4193e4610a368773348" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a>
   </span>
-</div>
+</details>
 

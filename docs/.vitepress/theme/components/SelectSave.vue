@@ -21,7 +21,10 @@ const rel = computed(() => page.value.relativePath || '')
 const cat = computed(() => rel.value.split('/')[0])
 const CANON = Object.values(TIBETAN_COLLECTIONS)
 // All Tibetan collections, including subsequently added ones, are selectable.
-const isArticle = computed(() => (CATS.includes(cat.value) && !rel.value.endsWith('index.md')) || CANON.includes(cat.value))
+const isArticle = computed(() => {
+  if (CANON.includes(cat.value) || ['乾隆大藏经', '嘉兴藏'].includes(cat.value)) return rel.value.endsWith('/read.md')
+  return CATS.includes(cat.value) && !rel.value.endsWith('index.md')
+})
 // 阅读页（/甘珠尔/read?t=..&p=..）由 CanonReader 告诉我们当前是哪部经、哪一段
 const reader = ref<{ path: string; title: string; cat: string; src: string } | null>(null)
 const path = computed(() => reader.value?.path || normPath(route.path))

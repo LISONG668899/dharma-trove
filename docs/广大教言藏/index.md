@@ -28,9 +28,9 @@ sidebar: false
 <a class="dt-secbtn" href="/广大教言藏/read?t=6FB6&amp;p=1"><span class="dt-bo">པོད་༡༣།</span><span class="dt-sec-zh">第 13 卷</span></a>
 </div>
 
-<div class="dt-collection-source">
-  <span>文献来源</span>
+<details class="dt-collection-source">
+  <summary>文献来源</summary>
   <span class="dt-source-links"><a href="https://library.bdrc.io/show/bdr:W23723" target="_blank" rel="noopener noreferrer">BDRC W23723</a><a href="https://github.com/OpenPecha-Data/I3B3BF097/tree/50d030e66caba3c0d8754ee3ca5b43d4ceb278b3" target="_blank" rel="noopener noreferrer">OpenPecha</a></span>
-</div>
+</details>
 
 原电子底本缺少六个扫描页码记录，已保留其他原始页码，不推测补写缺页。

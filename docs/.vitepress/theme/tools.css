@@ -848,3 +848,24 @@ html.dark .VPHome .VPFeatures .item .VPFeature.link:hover {
   .VPHome .VPFeatures .item .VPFeature .box::after { width: 72px; height: 29px; }
   .VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box::after { width: 80px; height: 18px; }
 }
+
+/* Common catalogue detail pages. Titles are links, not underlined text blocks. */
+.vp-doc .dt-catalog-status { margin: 8px 0 16px; font-size: 13px; line-height: 1.65; color: var(--vp-c-text-2); }
+.vp-doc ol.dt-texts.dt-volume-texts { padding-left: 1.5em; }
+.vp-doc ol.dt-texts.dt-volume-texts li { margin: 0; padding: 9px 0; border-bottom: 1px solid var(--vp-c-divider); }
+.vp-doc ol.dt-texts.dt-volume-texts a { display: block; color: var(--vp-c-text-1); text-decoration: none; overflow-wrap: anywhere; }
+.vp-doc ol.dt-texts.dt-volume-texts a:hover { color: var(--dt-gold); }
+.vp-doc .dt-volume-catalog .dt-reader-nav a { text-decoration: none; font-size: 13px; }
+.vp-doc .dt-volume-catalog .dt-reader-nav { gap: 8px; }
+/* Edition information is available on demand, never an interruption to reading. */
+.vp-doc details.dt-ql-source { margin: 4px 0 22px; border: 0; border-bottom: 1px solid var(--vp-c-divider); border-radius: 0; padding: 0 0 8px; background: transparent; font-size: 12px; line-height: 1.65; }
+.vp-doc details.dt-ql-source > summary { cursor: pointer; color: var(--vp-c-text-2); font-weight: 400; }
+.dt-ql-source-code { color: var(--vp-c-text-3); }
+.dt-ql-source-content { padding: 8px 0 0 14px; }
+.vp-doc .dt-ql-source-content p { margin: 3px 0; }
+.dt-ql-source-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.vp-doc .dt-ql-source-details { margin-top: 6px; }
+
+.vp-doc details.dt-collection-source { display: block; border: 0; border-top: 1px solid var(--vp-c-divider); border-radius: 0; margin: 24px 0 8px; padding: 8px 0 0; font-size: 12px; }
+.vp-doc details.dt-collection-source > summary { cursor: pointer; color: var(--vp-c-text-2); font-weight: 400; }
+.vp-doc details.dt-collection-source[open] > .dt-source-links { padding: 8px 0 2px 14px; }

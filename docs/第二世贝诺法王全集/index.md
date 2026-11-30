@@ -19,7 +19,7 @@ sidebar: false
 <a class="dt-secbtn" href="/第二世贝诺法王全集/read?t=UT21825-006&amp;p=1"><span class="dt-bo">པོད་༦།</span><span class="dt-sec-zh">第 6 卷</span></a>
 </div>
 
-<div class="dt-collection-source">
-  <span>文献来源</span>
+<details class="dt-collection-source">
+  <summary>文献来源</summary>
   <span class="dt-source-links"><a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">Palri Parkhang</a><a href="https://library.bdrc.io/show/bdr:W21825" target="_blank" rel="noopener noreferrer">BDRC W21825</a><a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
-</div>
+</details>

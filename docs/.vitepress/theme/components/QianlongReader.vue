@@ -41,11 +41,13 @@ const root = ref<HTMLElement | null>(null)
 
 let catalogP: Promise<Entry[]> | null = null
 const catalog = () => (catalogP ||= (async () => {
-  const raw: Entry[] = await fetch(withBase(`${dataPath}/catalog.json`)).then(r => r.json())
+  const raw: Entry[] = await fetch(withBase(`${dataPath}/catalog.json`)).then(r => { if (!r.ok) throw Error("catalog"); return r.json() })
+  if (!Array.isArray(raw)) throw Error("catalog")
   if (isJiaxing) return raw
-  const extra: Entry[] = await fetch(withBase(`${dataPath}/supplement.json`)).then(r => r.ok ? r.json() : [])
+  const extra: Entry[] = await fetch(withBase(`${dataPath}/supplement.json`)).then(r => { if (r.status === 404) return []; if (!r.ok) throw Error("supplement"); return r.json() })
+  if (!Array.isArray(extra)) throw Error("supplement")
   return [...raw.map(e => e.t === '1490' && e.title === '妙法莲华经文句' ? { ...e, no: 1491 } : e), ...extra]
-})())
+})().catch(err => { catalogP = null; throw err }))
 const total = computed(() => entry.value?.parts.length || 0)
 
 // 卷目：整部经的每一卷，点了就到那一卷（多册的经读 toc.json，单册的就从本册正文里取）
@@ -65,7 +67,13 @@ async function loadToc(e: Entry) {
   tocFor = e.t
   toc.value = []
   if (!e.toc) return
-  try { toc.value = await (await fetch(withBase(`${dataPath}/${encodeURIComponent(e.t)}/toc.json`))).json() } catch {}
+  try {
+    const r = await fetch(withBase(`${dataPath}/${encodeURIComponent(e.t)}/toc.json`))
+    if (!r.ok) throw Error("toc")
+    const data = await r.json()
+    if (!Array.isArray(data)) throw Error("toc")
+    if (tocFor === e.t) toc.value = data
+  } catch { if (tocFor === e.t) tocFor = '' }
 }
 
 function readQuery() {
@@ -170,7 +178,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
       </template>
     </p>
 
-    <p v-if="error" class="dt-reader-err">{{ error }}</p>
+    <p v-if="error" class="dt-reader-err">{{ error }} <button class="dt-tool" type="button" @click="load(false)">{{ T('重试', '重試') }}</button></p>
 
     <template v-else-if="entry">
       <h1 class="dt-ql-title">{{ display(entry.title) }}</h1>
@@ -201,11 +209,16 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
         </ol>
       </div>
 
-      <div class="dt-ql-source">
-        <p class="dt-ql-source-main">{{ sourceCode ? T('文字来源：CBETA ', '文字來源：CBETA ') + sourceLabel + ' ' + sourceCode + ' · ' + display(sourceTitle) : isJiaxing ? T('原文：CBETA 嘉兴大藏经（新文丰版）', '原文：CBETA 嘉興大藏經（新文豐版）') : T('文字来源：本站乾隆大藏经文字本', '文字來源：本站乾隆大藏經文字本') }}<template v-if="source"> · <a :href="source">{{ T('原始 XML', '原始 XML') }}</a> · <a href="https://cbeta.org/copyright">{{ T('授权与版本信息', '授權與版本資訊') }}</a></template></p>
-        <p v-if="sourceNote" class="dt-ql-source-note">{{ display(sourceNote) }}</p>
-        <details v-if="header" class="dt-ql-source-details"><summary>{{ T('原始资料标头（TEI）', '原始資料標頭（TEI）') }}</summary><pre translate="no">{{ header }}</pre></details>
-      </div>
+      <details :key="entry.t + '-' + part" class="dt-ql-source">
+        <summary>{{ T('文献来源', '文獻來源') }}<span v-if="sourceCode" class="dt-ql-source-code"> · {{ sourceCode }}</span></summary>
+        <div class="dt-ql-source-content">
+          <p v-if="sourceCode">{{ 'CBETA ' + sourceLabel + ' ' + sourceCode }}<template v-if="sourceTitle && display(sourceTitle) !== display(entry.title)"> · {{ display(sourceTitle) }}</template></p>
+          <p v-else>{{ isJiaxing ? T('CBETA 嘉兴大藏经（新文丰版）', 'CBETA 嘉興大藏經（新文豐版）') : T('乾隆大藏经文字本', '乾隆大藏經文字本') }}</p>
+          <p v-if="sourceNote" class="dt-ql-source-note">{{ display(sourceNote) }}</p>
+          <p v-if="source" class="dt-ql-source-links"><a :href="source">{{ T('原始 XML', '原始 XML') }}</a><a href="https://cbeta.org/copyright">{{ T('授权说明', '授權說明') }}</a></p>
+          <details v-if="header" class="dt-ql-source-details"><summary>{{ T('原始文献标头', '原始文獻標頭') }}</summary><pre translate="no">{{ header }}</pre></details>
+        </div>
+      </details>
       <div class="dt-ql-body" :class="{ dim: loading }"
         :data-reader-path="readerPath"
         :data-reader-title="display(entry.title) + (entry.parts.length > 1 ? `（${entry.parts[part - 1]}）` : '')"

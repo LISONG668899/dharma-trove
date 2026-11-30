@@ -25,7 +25,7 @@ sidebar: false
 <a class="dt-secbtn" href="/所知藏/read?t=UT5488-001-0010&amp;p=1"><span class="dt-bo">གནས་༡༠།</span><span class="dt-sec-zh">第 10 部 · 究竟果位</span></a>
 </div>
 
-<div class="dt-collection-source">
-  <span>文献来源</span>
+<details class="dt-collection-source">
+  <summary>文献来源</summary>
   <span class="dt-source-links"><a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">DharmaDownload</a><a href="https://library.bdrc.io/show/bdr:W5488" target="_blank" rel="noopener noreferrer">BDRC W5488</a><a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
-</div>
+</details>

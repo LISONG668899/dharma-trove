@@ -28,6 +28,7 @@ let allResults: any[] = []
 const canonMode = ref(false)
 const canonDone = ref(true)
 const canonTitles = ref(0)
+const canonIncomplete = ref(false)
 let canon: CanonSearch | null = null
 let shown = 0
 let seq = 0
@@ -124,11 +125,14 @@ async function doSearch() {
   total.value = 0
   selected.value = -1
   canonMode.value = hasTibetan(raw)
+  canonIncomplete.value = false
   try {
     if (canonMode.value) {
-      canon = await canonSearch(raw)
+      const result = await canonSearch(raw)
       if (my !== seq) return
-      canonTitles.value = canon.titleHits.length
+      canon = result
+      canonIncomplete.value = result.incomplete()
+      canonTitles.value = result.titleHits.length
       items.value = canon.titleHits.slice()
       total.value = items.value.length   // 经名相符的先显示，正文还在后台继续找
       canonDone.value = false
@@ -143,6 +147,7 @@ async function doSearch() {
         if (selected.value < 0 && items.value.length) selected.value = 0
       }
       canonDone.value = canon.done()
+      canonIncomplete.value = canon.incomplete()
       return
     }
     let q = raw
@@ -170,28 +175,32 @@ async function doSearch() {
 }
 
 async function canonMore() {
-  if (!canon) return
+  if (!canon || loading.value) return
+  const active = canon
   const my = seq
   loading.value = true
   try {
     let got = 0
-    while (got < PAGE_SIZE && !canon.done()) {
-      const next = await canon.more(4)
+    while (got < PAGE_SIZE && !active.done()) {
+      const next = await active.more(4)
       if (my !== seq) return
       got += next.length
       items.value = items.value.concat(next)
       total.value = items.value.length
     }
-    canonDone.value = canon.done()
+    canonDone.value = active.done()
+    canonIncomplete.value = active.incomplete()
   } finally {
     if (my === seq) loading.value = false
   }
 }
 
 async function more() {
+  const my = seq
   const slice = allResults.slice(shown, shown + PAGE_SIZE)
   shown += slice.length
   const data = await Promise.all(slice.map((r) => r.data()))
+  if (my !== seq) return
   items.value = items.value.concat(
     data.map((d: any) => ({
       url: d.url,
@@ -323,6 +332,7 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
         </form>
 
         <div v-if="searched" class="pf-results">
+          <p v-if="canonMode && canonIncomplete" class="pf-msg">{{ T('部分文集暂时未能检索，当前结果可能不完整。', '部分文集暫時未能檢索，當前結果可能不完整。') }}</p>
           <div v-if="loading && !items.length" class="pf-msg">{{ canonMode ? T('正在藏文原典里搜索……', '正在藏文原典裡搜尋……') : T('正在搜索……', '正在搜尋……') }}</div>
           <div v-else-if="failed" class="pf-msg">
             {{ T('搜索暂时不可用，请稍后再试', '搜尋暫時不可用，請稍後再試') }}
