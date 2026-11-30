@@ -18,6 +18,7 @@ const COLLS = [
   { key: 'kagyu-ngag-dzod', zh: '噶举密咒藏' },
   { key: 'dam-ngag-dzod', zh: '珍宝教授藏' },
   { key: 'rinchen-terdzod', zh: '大宝伏藏' },
+  { key: 'gyachen-kadzod', zh: '广大教言藏' },
   { key: 'mipham', zh: '麦彭仁波切全集' }
 ] as const
 const NSHARD = 256
