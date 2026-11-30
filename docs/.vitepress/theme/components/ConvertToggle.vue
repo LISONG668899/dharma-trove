@@ -1,4 +1,5 @@
 <script setup>
+import { preserveRareGlyphs } from '../hanScript'
 // 简繁切换按钮
 // 点击后遍历整个页面 DOM 的文本节点，用 opencc-js 转换简体/繁体
 // 用户的选择存在 localStorage，刷新页面后自动记住上次的状态
@@ -36,8 +37,8 @@ async function applyConversion(toTraditional) {
   if (typeof window === 'undefined') return
   if (!converterS2T) {
     const OpenCC = await import('opencc-js')
-    converterS2T = OpenCC.Converter({ from: 'cn', to: 'tw' })
-    converterT2S = OpenCC.Converter({ from: 'tw', to: 'cn' })
+    converterS2T = preserveRareGlyphs(OpenCC.Converter({ from: 'cn', to: 'tw' }))
+    converterT2S = preserveRareGlyphs(OpenCC.Converter({ from: 'tw', to: 'cn' }))
   }
 
   const nodes = collectTextNodes(document.querySelector('#app') || document.body)

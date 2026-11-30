@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { preserveRareGlyphs } from '../hanScript'
 // 乾隆大藏经阅读页：/乾隆大藏经/read?t=部号&p=分册
 // 正文从 /canon/qianlong/<部号>/<分册>.json 读取（由 scripts/qianlong_build.py 自动生成）。
 // 一部经太长时分成几册（如《大般若经》每十卷一册），只载入当前这一册，手机上也不卡。
@@ -78,7 +79,7 @@ async function toTradIfNeeded() {
   if (document.documentElement.getAttribute('data-script') !== 'traditional' || !root.value) return
   if (!s2t) {
     const OpenCC: any = await import('opencc-js')
-    s2t = OpenCC.Converter({ from: 'cn', to: 'tw' })
+    s2t = preserveRareGlyphs(OpenCC.Converter({ from: 'cn', to: 'tw' }))
   }
   const walker = document.createTreeWalker(root.value, NodeFilter.SHOW_TEXT)
   let n: Node | null
@@ -107,7 +108,7 @@ async function load(push = false, t?: string, p?: number) {
     sourceNote.value = d.sourceNote || ''
     if (managed.value) {
       const OpenCC = await import('opencc-js')
-      toSimple = OpenCC.Converter({ from: 'tw', to: 'cn' })
+      toSimple = preserveRareGlyphs(OpenCC.Converter({ from: 'tw', to: 'cn' }))
     }
     entry.value = e
     loadToc(e)

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { preserveRareGlyphs } from '../hanScript'
 import { computed, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { T, watchScript, isTrad } from '../saved'
@@ -18,7 +19,7 @@ onMounted(async () => {
   try {
     const [r, OpenCC] = await Promise.all([fetch(withBase('/canon/jiaxing/catalog.json')), import('opencc-js')])
     if (!r.ok) throw Error('catalog')
-    toSimple = OpenCC.Converter({ from: 'tw', to: 'cn' })
+    toSimple = preserveRareGlyphs(OpenCC.Converter({ from: 'tw', to: 'cn' }))
     rows.value = await r.json()
   } catch { error.value = true }
   finally { ready.value = true }
