@@ -878,5 +878,50 @@
         "pages_sha256": "4bc08ac7caec8b0f94127f3fb90692f009c5eb20d2cb8e9d2c3add65aa1ca02d"
       }
     ]
+  },
+  {
+    "key": "kagyu-ngag-dzod",
+    "zh": "噶举密咒藏",
+    "bo": "བཀའ་བརྒྱུད་སྔགས་མཛོད།",
+    "id": "IC4A5A44E",
+    "commit": "3d50f265da76fc8e92cea4193e4610a368773348",
+    "bdrc": "W3CN3118",
+    "volumes": [
+      {
+        "number": 1,
+        "base": "I3CN3130",
+        "intro": 2,
+        "text_git_sha1": "b5e7fdcfeb4a69648dff954821d9dcb3440f0150",
+        "pages_git_sha1": "6c6e0e8a4c47d33133dfe7ef783dc46cb11ec567"
+      },
+      {
+        "number": 2,
+        "base": "I3CN3131",
+        "intro": 2,
+        "text_git_sha1": "c710bc43623d7eaf9d88ee7a2b39b014a43e9c17",
+        "pages_git_sha1": "10114b453ac6b697bd958f4cece22e27abe17de9"
+      },
+      {
+        "number": 3,
+        "base": "I3CN3132",
+        "intro": 2,
+        "text_git_sha1": "bb3dbd99724cf7aa434fa5b1ac034861248d44a2",
+        "pages_git_sha1": "5ba76a261904911d4872886c4c8f5da0709081d7"
+      },
+      {
+        "number": 4,
+        "base": "I3CN3133",
+        "intro": 2,
+        "text_git_sha1": "ba1242a35f618fa4891ae127a1f1c2896c2762a3",
+        "pages_git_sha1": "717a60238bb71a762a1040ce92dc6c1419d67505"
+      },
+      {
+        "number": 5,
+        "base": "I3CN3134",
+        "intro": 2,
+        "text_git_sha1": "fab4a4296d0f6afc1bd31cf41b5fb078708757f4",
+        "pages_git_sha1": "717998bf59d2e9e5d7d4f034a3113d9bfdb3b462"
+      }
+    ]
   }
 ]
