@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 48" fill="none" stroke="#000" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A fully opened, front-facing side elevation. Both sides are exact mirrors. -->
+  <defs>
+    <g id="left">
+      <!-- Raised rear petal, gently recurved outer edge. -->
+      <path d="M46 21C44 14 37 7 29 6C33 11 29 15 31 22C32 26 35 29 38 31"/>
+      <!-- Outer upright, spreading petal. -->
+      <path d="M37 33C27 31 19 24 16 17C14 14 10 14 7 14C17 8 27 15 31 22"/>
+      <path d="M37 33C26 29 19 20 7 14"/>
+      <!-- Front side petal. -->
+      <path d="M60 43C45 42 34 34 36 25C37 20 39 17 39 15C45 19 50 19 51 25"/>
+      <!-- Low lateral petal, a smooth fold tapering at the tip. -->
+      <path d="M60 43C43 40 28 31 17 29C10 27 4 29 1.5 34C9 31 13 34 19 39C30 48 45 49 60 43Z"/>
+      <path d="M1.5 34C12 32 21 43 34 44C44 45 53 43 60 43"/>
+    </g>
+  </defs>
+  <path d="M46 21C45 13 55 7 60 1.5C65 7 75 13 74 21"/>
+  <use href="#left"/>
+  <use href="#left" transform="translate(120 0) scale(-1 1)"/>
+  <!-- Front central petal. -->
+  <path d="M60 43C51 39 47 33 50 27C52 22 57 19 60 15C63 19 68 22 70 27C73 33 69 39 60 43Z"/>
+</svg>

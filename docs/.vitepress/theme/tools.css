@@ -770,7 +770,7 @@ html.dark .vp-doc h2.dt-ql-juan, html.dark .dt-ql-no { color: #a8d3ed; }
 .vp-doc ol.dt-ql-texts a { color: var(--vp-c-text-1); font-weight: 500; text-decoration: none; }
 .vp-doc ol.dt-ql-texts a:hover { text-decoration: underline; color: var(--vp-c-brand-1); }
 
-/* 首页佛典目录：以展开的汉文经书和藏式经函代替常规卡片外框。
+/* 首页佛典目录：以盛开莲花和藏式经函代替常规卡片外框。
    SVG 使用遮罩随主题换色，目录链接和文字仍由 VitePress 管理。 */
 .VPHome .VPFeatures {
   --dt-home-book: #b58a3b;
@@ -808,11 +808,11 @@ html.dark .VPHome .VPFeatures .item .VPFeature.link:hover {
   content: "";
   display: block;
   flex: 0 0 auto;
-  width: 68px;
-  height: 23px;
+  width: 76px;
+  height: 31px;
   background-color: var(--dt-home-book);
-  -webkit-mask: url("/icons/open-scripture.svg") center / contain no-repeat;
-  mask: url("/icons/open-scripture.svg") center / contain no-repeat;
+  -webkit-mask: url("/icons/lotus-bloom.svg") center / contain no-repeat;
+  mask: url("/icons/lotus-bloom.svg") center / contain no-repeat;
   transition: opacity .18s ease;
 }
 .VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box {
@@ -827,6 +827,9 @@ html.dark .VPHome .VPFeatures .item .VPFeature.link:hover {
 }
 .VPHome .VPFeatures .item .VPFeature .title .dt-bo {
   color: var(--dt-home-book);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
 }
 .VPHome .VPFeatures .item .VPFeature.link:hover .box::after {
   opacity: .72;
@@ -842,6 +845,6 @@ html.dark .VPHome .VPFeatures .item .VPFeature.link:hover {
     gap: 4px;
     padding: 5px 4px;
   }
-  .VPHome .VPFeatures .item .VPFeature .box::after { width: 64px; height: 22px; }
+  .VPHome .VPFeatures .item .VPFeature .box::after { width: 72px; height: 29px; }
   .VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box::after { width: 80px; height: 18px; }
 }
