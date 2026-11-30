@@ -98,6 +98,6 @@ const verified = await listObjects()
 if (files.some(file => verified.get(prefix + file.name) !== file.size)) {
   throw new Error('Canon R2 verification failed; keeping the static files and aborting deployment.')
 }
-await writeFile(join(dist, 'canon-version.json'), JSON.stringify({ version, files: files.length }))
+await writeFile(join(dist, 'canon-version.json'), JSON.stringify({ version, files: files.length, collections: [...new Set(files.map(file => file.name.split('/')[0]))].sort() }))
 await rm(root, { recursive: true })
 console.log(`Canon R2 verified ${files.length} files; removed only the deployment copies.`)

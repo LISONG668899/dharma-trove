@@ -10,6 +10,7 @@ import { withBase } from 'vitepress'
 const NAME = {
   kangyur: { zh: '甘珠尔', bo: 'བཀའ་འགྱུར།', volume: false },
   tengyur: { zh: '丹珠尔', bo: 'བསྟན་འགྱུར།', volume: false },
+  taranatha: { zh: '多罗那他全集', bo: 'ཇོ་ནང་རྗེ་བཙུན་ཏཱ་ར་ནཱ་ཐའི་གསུང་འབུམ།', volume: true },
   longchenpa: { zh: '龙钦巴大师全集', bo: 'ཀློང་ཆེན་གསུང་འབུམ།', volume: true },
   'sheja-dzod': { zh: '所知藏', bo: 'ཤེས་བྱ་ཀུན་ཁྱབ་མཛོད།', volume: true },
   'kagyu-ngag-dzod': { zh: '噶举密咒藏', bo: 'བཀའ་བརྒྱུད་སྔགས་མཛོད།', volume: true },
@@ -33,7 +34,12 @@ const error = ref('')
 const loading = ref(true)
 
 let catalogP: Promise<Entry[]> | null = null
-const catalog = () => (catalogP ||= fetch(withBase(`/canon/${props.coll}/catalog.json`)).then((r) => r.json()))
+const catalog = () => (catalogP ||= fetch(withBase(`/canon/${props.coll}/catalog.json`)).then(async r => {
+  if (!r.ok) throw new Error(`catalog HTTP ${r.status}`)
+  const data = await r.json()
+  if (!Array.isArray(data)) throw new Error('Invalid catalog')
+  return data as Entry[]
+}).catch(err => { catalogP = null; throw err }))
 
 const secSlug = (s: string) => s.replace(/[།༎\s]/g, '')
 const total = computed(() => entry.value?.parts.length || 0)
@@ -52,10 +58,10 @@ async function load(push = false, t?: string, p?: number) {
   try {
     const cat = await catalog()
     const e = cat.find((x) => x.t === t)
-    if (!e) throw new Error('nf')
+    if (!e) throw new Error('entry-not-found')
     p = Math.min(p, e.parts.length)
     const r = await fetch(withBase(`/canon/${props.coll}/${encodeURIComponent(t)}/${p}.json`))
-    if (!r.ok) throw new Error('nf')
+    if (!r.ok) throw new Error(`body HTTP ${r.status}`)
     const d = await r.json()
     entry.value = e
     part.value = p
@@ -77,8 +83,10 @@ async function load(push = false, t?: string, p?: number) {
         src: `/canon/${props.coll}/${t}/${p}.json`
       }
     }))
-  } catch {
-    error.value = '找不到这一部经论，请从目录重新进入'
+  } catch (err) {
+    error.value = err instanceof Error && err.message === 'entry-not-found'
+      ? '找不到这一部经论，请从目录重新进入'
+      : '正文暂时无法加载，请重试'
   } finally {
     loading.value = false
   }
@@ -137,7 +145,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
       </template>
     </p>
 
-    <p v-if="error" class="dt-reader-err">{{ error }}</p>
+    <p v-if="error" class="dt-reader-err">{{ error }} <button class="dt-tool" type="button" @click="load(false)">重试</button></p>
 
     <template v-else-if="entry">
       <h1 class="dt-reader-title dt-bo">{{ entry.title }}</h1>

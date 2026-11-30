@@ -335,14 +335,19 @@ def main():
             catalog = []
             for collection in collections:
                 archive = archive_for(collection, args.source_dir)
-                catalog.extend(build_collection(collection, archive, output))
+                entries = build_collection(collection, archive, output)
+                if collection.get("alternate"):
+                    for entry in entries:
+                        entry["alternate"] = True
+                catalog.extend(entries)
                 if args.source_dir:
                     CACHE.mkdir(parents=True, exist_ok=True)
                     cached = CACHE / (collection["archive"] if collection.get("format") == "tei" else f'{collection["id"]}-{collection["commit"]}.zip')
                     if archive.resolve() != cached.resolve():
                         shutil.copy2(archive, cached)
             dump(output / "catalog.json", catalog)
-            build_index(str(output), catalog)
+            # Preserve older reader URLs without duplicating their text in search.
+            build_index(str(output), [entry for entry in catalog if not entry.get("alternate")])
             target = CANON / key
             if target.exists():
                 shutil.rmtree(target)

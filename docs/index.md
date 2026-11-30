@@ -29,15 +29,17 @@ features:
     link: /甘珠尔/
   - title: <span class="dt-bo">བསྟན་འགྱུར།</span><span class="dt-feat-zh">丹珠尔</span>
     link: /丹珠尔/
-  - title: <span class="dt-bo">ཀློང་ཆེན་གསུང་འབུམ།</span><span class="dt-feat-zh">龙钦巴大师全集</span>
+  - title: <span class="dt-bo">ཀློང་ཆེན་པ།</span><span class="dt-feat-zh">龙钦巴大师全集</span>
     link: /龙钦巴大师全集/
-  - title: <span class="dt-bo">རྩེ་ལེ་གསུང་འབུམ།</span><span class="dt-feat-zh">策勒那措让卓全集</span>
+  - title: <span class="dt-bo">ཏཱ་ར་ནཱ་ཐ།</span><span class="dt-feat-zh">多罗那他全集</span>
+    link: /多罗那他全集/
+  - title: <span class="dt-bo">རྩེ་ལེ།</span><span class="dt-feat-zh">策勒那措让卓全集</span>
     link: /策勒那措让卓全集/
-  - title: <span class="dt-bo">འཇིགས་གླིང་གསུང་འབུམ།</span><span class="dt-feat-zh">晋美林巴全集</span>
+  - title: <span class="dt-bo">འཇིགས་གླིང་།</span><span class="dt-feat-zh">晋美林巴全集</span>
     link: /晋美林巴全集/
   - title: <span class="dt-bo">ཤེས་བྱ་མཛོད།</span><span class="dt-feat-zh">所知藏</span>
     link: /所知藏/
-  - title: <span class="dt-bo">བཀའ་བརྒྱུད་སྔགས་མཛོད།</span><span class="dt-feat-zh">噶举密咒藏</span>
+  - title: <span class="dt-bo">སྔགས་མཛོད།</span><span class="dt-feat-zh">噶举密咒藏</span>
     link: /噶举密咒藏/
   - title: <span class="dt-bo">གདམས་ངག་མཛོད།</span><span class="dt-feat-zh">珍宝教授藏</span>
     link: /珍宝教授藏/
@@ -45,10 +47,10 @@ features:
     link: /大宝伏藏/
   - title: <span class="dt-bo">རྒྱ་ཆེན་བཀའ་མཛོད།</span><span class="dt-feat-zh">广大教言藏</span>
     link: /广大教言藏/
-  - title: <span class="dt-bo">མི་ཕམ་གསུང་འབུམ།</span><span class="dt-feat-zh">麦彭仁波切全集</span>
+  - title: <span class="dt-bo">མི་ཕམ།</span><span class="dt-feat-zh">麦彭仁波切全集</span>
     link: /麦彭仁波切全集/
-  - title: <span class="dt-bo">མཁན་པོ་ངག་ཆུང་གསུང་འབུམ།</span><span class="dt-feat-zh">堪布阿琼全集</span>
+  - title: <span class="dt-bo">མཁན་པོ་ངག་ཆུང་།</span><span class="dt-feat-zh">堪布阿琼全集</span>
     link: /堪布阿琼全集/
-  - title: <span class="dt-bo">པད་ནོར་གསུང་འབུམ།</span><span class="dt-feat-zh">第二世贝诺法王全集</span>
+  - title: <span class="dt-bo">པད་ནོར་གཉིས་པ།</span><span class="dt-feat-zh">二世贝诺法王全集</span>
     link: /第二世贝诺法王全集/
 ---

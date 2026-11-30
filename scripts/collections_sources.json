@@ -927,6 +927,126 @@
   {
     "key": "longchenpa",
     "zh": "龙钦巴大师全集",
+    "bo": "ཀུན་མཁྱེན་ཀློང་ཆེན་རབ་འབྱམས་ཀྱི་གསུང་འབུམ།",
+    "id": "UT1KG4884",
+    "bdrc": "W1KG4884",
+    "format": "tei",
+    "archive": "KarmaDelek.zip",
+    "archive_root": "KarmaDelek",
+    "archive_sha256": "1970b157dce01b1cc2bf3584f21e2c1ed01764665fc2bd07a11f195626ce4f7b",
+    "url": "https://zenodo.org/records/821218/files/KarmaDelek.zip?download=1",
+    "records": 609,
+    "pages": 11237,
+    "volumes": [
+      {
+        "number": 1,
+        "base": "UT1KG4884-001"
+      },
+      {
+        "number": 2,
+        "base": "UT1KG4884-002"
+      },
+      {
+        "number": 3,
+        "base": "UT1KG4884-003"
+      },
+      {
+        "number": 4,
+        "base": "UT1KG4884-004"
+      },
+      {
+        "number": 5,
+        "base": "UT1KG4884-005"
+      },
+      {
+        "number": 6,
+        "base": "UT1KG4884-006"
+      },
+      {
+        "number": 7,
+        "base": "UT1KG4884-007"
+      },
+      {
+        "number": 8,
+        "base": "UT1KG4884-008"
+      },
+      {
+        "number": 9,
+        "base": "UT1KG4884-009"
+      },
+      {
+        "number": 10,
+        "base": "UT1KG4884-010"
+      },
+      {
+        "number": 11,
+        "base": "UT1KG4884-011"
+      },
+      {
+        "number": 12,
+        "base": "UT1KG4884-012"
+      },
+      {
+        "number": 13,
+        "base": "UT1KG4884-013"
+      },
+      {
+        "number": 14,
+        "base": "UT1KG4884-014"
+      },
+      {
+        "number": 15,
+        "base": "UT1KG4884-015"
+      },
+      {
+        "number": 16,
+        "base": "UT1KG4884-016"
+      },
+      {
+        "number": 17,
+        "base": "UT1KG4884-017"
+      },
+      {
+        "number": 18,
+        "base": "UT1KG4884-018"
+      },
+      {
+        "number": 19,
+        "base": "UT1KG4884-019"
+      },
+      {
+        "number": 20,
+        "base": "UT1KG4884-020"
+      },
+      {
+        "number": 21,
+        "base": "UT1KG4884-021"
+      },
+      {
+        "number": 22,
+        "base": "UT1KG4884-022"
+      },
+      {
+        "number": 23,
+        "base": "UT1KG4884-023"
+      },
+      {
+        "number": 24,
+        "base": "UT1KG4884-024"
+      },
+      {
+        "number": 25,
+        "base": "UT1KG4884-025"
+      },
+      {
+        "number": 26,
+        "base": "UT1KG4884-026"
+      }
+    ]
+  },
+  {
+    "key": "longchenpa",
+    "zh": "龙钦巴大师全集",
     "bo": "སྙིང་ཐིག་ཡ་བཞི།",
     "id": "I3873C19F",
     "commit": "50d6f1d8e6ad3f6906c6017c6872066f0c279f30",
@@ -961,7 +1081,8 @@
         "text_git_sha1": "a082e10e9c1fbedeb8d79e2096c1bd50d21709d3",
         "pages_git_sha1": "5c6b0251788e614ee5b4003ddd084d58df78bc47"
       }
-    ]
+    ],
+    "alternate": true
   },
   {
     "key": "longchenpa",
@@ -1021,7 +1142,8 @@
         "text_git_sha1": "62c4282aa471f15d40d19c91731676edffc898ca",
         "pages_git_sha1": "c75f0a179c2e7c3f1812ed723096ea6bb997887d"
       }
-    ]
+    ],
+    "alternate": true
   },
   {
     "key": "longchenpa",
@@ -1046,7 +1168,8 @@
         "text_git_sha1": "8a8e1e1cf3d09bffa1eac185871f974747187b89",
         "pages_git_sha1": "f1ca0cb4dfa8db2d5ef6512799b21f0215879874"
       }
-    ]
+    ],
+    "alternate": true
   },
   {
     "key": "longchenpa",
@@ -1071,7 +1194,8 @@
         "text_git_sha1": "281784c7ae7e4eb9671ccc7ed94408d0abf592d7",
         "pages_git_sha1": "835eba458c5abe0ff94313268395e95c9bdb73d5"
       }
-    ]
+    ],
+    "alternate": true
   },
   {
     "key": "gyachen-kadzod",
@@ -1392,5 +1516,201 @@
       }
     ],
     "strip_tei_control_markers": true
+  },
+  {
+    "key": "taranatha",
+    "zh": "多罗那他全集",
+    "bo": "ཇོ་ནང་རྗེ་བཙུན་ཏཱ་ར་ནཱ་ཐའི་གསུང་འབུམ།",
+    "id": "UT1PD45495",
+    "bdrc": "W1PD45495",
+    "format": "tei",
+    "archive": "KarmaDelek.zip",
+    "archive_root": "KarmaDelek",
+    "archive_sha256": "1970b157dce01b1cc2bf3584f21e2c1ed01764665fc2bd07a11f195626ce4f7b",
+    "url": "https://zenodo.org/records/821218/files/KarmaDelek.zip?download=1",
+    "records": 464,
+    "pages": 16556,
+    "volumes": [
+      {
+        "number": 1,
+        "base": "UT1PD45495-001"
+      },
+      {
+        "number": 2,
+        "base": "UT1PD45495-002"
+      },
+      {
+        "number": 3,
+        "base": "UT1PD45495-003"
+      },
+      {
+        "number": 4,
+        "base": "UT1PD45495-004"
+      },
+      {
+        "number": 5,
+        "base": "UT1PD45495-005"
+      },
+      {
+        "number": 6,
+        "base": "UT1PD45495-006"
+      },
+      {
+        "number": 7,
+        "base": "UT1PD45495-007"
+      },
+      {
+        "number": 8,
+        "base": "UT1PD45495-008"
+      },
+      {
+        "number": 9,
+        "base": "UT1PD45495-009"
+      },
+      {
+        "number": 10,
+        "base": "UT1PD45495-010"
+      },
+      {
+        "number": 11,
+        "base": "UT1PD45495-011"
+      },
+      {
+        "number": 12,
+        "base": "UT1PD45495-012"
+      },
+      {
+        "number": 13,
+        "base": "UT1PD45495-013"
+      },
+      {
+        "number": 14,
+        "base": "UT1PD45495-014"
+      },
+      {
+        "number": 15,
+        "base": "UT1PD45495-015"
+      },
+      {
+        "number": 16,
+        "base": "UT1PD45495-016"
+      },
+      {
+        "number": 17,
+        "base": "UT1PD45495-017"
+      },
+      {
+        "number": 18,
+        "base": "UT1PD45495-018"
+      },
+      {
+        "number": 19,
+        "base": "UT1PD45495-019"
+      },
+      {
+        "number": 20,
+        "base": "UT1PD45495-020"
+      },
+      {
+        "number": 21,
+        "base": "UT1PD45495-021"
+      },
+      {
+        "number": 22,
+        "base": "UT1PD45495-022"
+      },
+      {
+        "number": 23,
+        "base": "UT1PD45495-023"
+      },
+      {
+        "number": 24,
+        "base": "UT1PD45495-024"
+      },
+      {
+        "number": 25,
+        "base": "UT1PD45495-025"
+      },
+      {
+        "number": 26,
+        "base": "UT1PD45495-026"
+      },
+      {
+        "number": 27,
+        "base": "UT1PD45495-027"
+      },
+      {
+        "number": 28,
+        "base": "UT1PD45495-028"
+      },
+      {
+        "number": 29,
+        "base": "UT1PD45495-029"
+      },
+      {
+        "number": 30,
+        "base": "UT1PD45495-030"
+      },
+      {
+        "number": 31,
+        "base": "UT1PD45495-031"
+      },
+      {
+        "number": 32,
+        "base": "UT1PD45495-032"
+      },
+      {
+        "number": 33,
+        "base": "UT1PD45495-033"
+      },
+      {
+        "number": 34,
+        "base": "UT1PD45495-034"
+      },
+      {
+        "number": 35,
+        "base": "UT1PD45495-035"
+      },
+      {
+        "number": 36,
+        "base": "UT1PD45495-036"
+      },
+      {
+        "number": 37,
+        "base": "UT1PD45495-037"
+      },
+      {
+        "number": 38,
+        "base": "UT1PD45495-038"
+      },
+      {
+        "number": 39,
+        "base": "UT1PD45495-039"
+      },
+      {
+        "number": 40,
+        "base": "UT1PD45495-040"
+      },
+      {
+        "number": 41,
+        "base": "UT1PD45495-041"
+      },
+      {
+        "number": 42,
+        "base": "UT1PD45495-042"
+      },
+      {
+        "number": 43,
+        "base": "UT1PD45495-043"
+      },
+      {
+        "number": 44,
+        "base": "UT1PD45495-044"
+      },
+      {
+        "number": 45,
+        "base": "UT1PD45495-045"
+      }
+    ]
   }
 ]

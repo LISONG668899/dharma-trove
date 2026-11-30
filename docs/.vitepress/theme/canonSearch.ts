@@ -14,6 +14,7 @@ const COLLS = [
   { key: 'kangyur', zh: '甘珠尔' },
   { key: 'tengyur', zh: '丹珠尔' },
   { key: 'longchenpa', zh: '龙钦巴大师全集' },
+  { key: 'taranatha', zh: '多罗那他全集' },
   { key: 'tsele-natsok', zh: '策勒那措让卓全集' },
   { key: 'jigme-lingpa', zh: '晋美林巴全集' },
   { key: 'sheja-dzod', zh: '所知藏' },
@@ -94,7 +95,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
     const cat: any[] = await getJSON(`/canon/${coll.key}/catalog.json`)
     const byT = new Map(cat.map((e) => [e.t, e]))
     for (const e of cat) {
-      if (squash(e.title).includes(q)) {
+      if (!e.alternate && squash(e.title).includes(q)) {
         titleHits.push({
           url: withBase(`/${coll.zh}/read?t=${encodeURIComponent(e.t)}&p=1`),
           title: e.title,

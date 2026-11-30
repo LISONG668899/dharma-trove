@@ -8,70 +8,62 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">ཀུན་མཁྱེན་ཀློང་ཆེན་རབ་འབྱམས་ཀྱི་གསུང་འབུམ།</p>
 
-无垢光尊者（1308—1364）著作。本站现收录四部心髓、七宝藏、三休息及杂著集四种开放藏文电子底本，共15卷正文。各集依自身底本卷次排列，尚非2009年北京版26卷全本。OCR 转录尚待校勘；选中文本可在线翻译与收藏。
+无垢光尊者（1308—1364）著作全集。以2009年北京版26卷为主底本，包含四部心髓、七宝藏、三休息、三自解脱、《秘密藏续》及注疏与其他著作。原藏文电子文本保留卷次及文献编号，选中文本可在线翻译与收藏。
 
 ## 四部心髓
 
-<p class="dt-bo-title notranslate" lang="bo" translate="no">སྙིང་ཐིག་ཡ་བཞི།</p>
-
 <div class="dt-secgrid notranslate" translate="no">
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD19082&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD19083&amp;p=1"><span class="dt-bo">པོད་༢།</span><span class="dt-sec-zh">第 2 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD19084&amp;p=1"><span class="dt-bo">པོད་༣།</span><span class="dt-sec-zh">第 3 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD19085&amp;p=1"><span class="dt-bo">པོད་༤།</span><span class="dt-sec-zh">第 4 卷</span></a>
-</div>
-
-<div class="dt-collection-source">
-  <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W2PD19078　<a href="https://github.com/OpenPecha-Data/I3873C19F/tree/50d6f1d8e6ad3f6906c6017c6872066f0c279f30" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-001&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-002&amp;p=1"><span class="dt-bo">པོད་༢།</span><span class="dt-sec-zh">第 2 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-003&amp;p=1"><span class="dt-bo">པོད་༣།</span><span class="dt-sec-zh">第 3 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-004&amp;p=1"><span class="dt-bo">པོད་༤།</span><span class="dt-sec-zh">第 4 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-005&amp;p=1"><span class="dt-bo">པོད་༥།</span><span class="dt-sec-zh">第 5 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-006&amp;p=1"><span class="dt-bo">པོད་༦།</span><span class="dt-sec-zh">第 6 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-007&amp;p=1"><span class="dt-bo">པོད་༧།</span><span class="dt-sec-zh">第 7 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-008&amp;p=1"><span class="dt-bo">པོད་༨།</span><span class="dt-sec-zh">第 8 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-009&amp;p=1"><span class="dt-bo">པོད་༩།</span><span class="dt-sec-zh">第 9 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-010&amp;p=1"><span class="dt-bo">པོད་༡༠།</span><span class="dt-sec-zh">第 10 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-011&amp;p=1"><span class="dt-bo">པོད་༡༡།</span><span class="dt-sec-zh">第 11 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-012&amp;p=1"><span class="dt-bo">པོད་༡༢།</span><span class="dt-sec-zh">第 12 卷</span></a>
 </div>
 
 ## 七宝藏
 
-原底本第1卷的电子文件仅有文献登记页，未收录该页；正文按原卷码第2—8卷排列。
+<div class="dt-secgrid notranslate" translate="no">
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-013&amp;p=1"><span class="dt-bo">པོད་༡༣།</span><span class="dt-sec-zh">第 13 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-014&amp;p=1"><span class="dt-bo">པོད་༡༤།</span><span class="dt-sec-zh">第 14 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-015&amp;p=1"><span class="dt-bo">པོད་༡༥།</span><span class="dt-sec-zh">第 15 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-016&amp;p=1"><span class="dt-bo">པོད་༡༦།</span><span class="dt-sec-zh">第 16 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-017&amp;p=1"><span class="dt-bo">པོད་༡༧།</span><span class="dt-sec-zh">第 17 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-018&amp;p=1"><span class="dt-bo">པོད་༡༨།</span><span class="dt-sec-zh">第 18 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-019&amp;p=1"><span class="dt-bo">པོད་༡༩།</span><span class="dt-sec-zh">第 19 卷</span></a>
+</div>
 
-<p class="dt-bo-title notranslate" lang="bo" translate="no">ཀློང་ཆེན་མཛོད་བདུན།</p>
+## 三休息与三自解脱
 
 <div class="dt-secgrid notranslate" translate="no">
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD18489&amp;p=1"><span class="dt-bo">པོད་༢།</span><span class="dt-sec-zh">第 2 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD18490&amp;p=1"><span class="dt-bo">པོད་༣།</span><span class="dt-sec-zh">第 3 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD18491&amp;p=1"><span class="dt-bo">པོད་༤།</span><span class="dt-sec-zh">第 4 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD18492&amp;p=1"><span class="dt-bo">པོད་༥།</span><span class="dt-sec-zh">第 5 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD18493&amp;p=1"><span class="dt-bo">པོད་༦།</span><span class="dt-sec-zh">第 6 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD18494&amp;p=1"><span class="dt-bo">པོད་༧།</span><span class="dt-sec-zh">第 7 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I2PD18495&amp;p=1"><span class="dt-bo">པོད་༨།</span><span class="dt-sec-zh">第 8 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-020&amp;p=1"><span class="dt-bo">པོད་༢༠།</span><span class="dt-sec-zh">第 20 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-021&amp;p=1"><span class="dt-bo">པོད་༢༡།</span><span class="dt-sec-zh">第 21 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-022&amp;p=1"><span class="dt-bo">པོད་༢༢།</span><span class="dt-sec-zh">第 22 卷</span></a>
+</div>
+
+## 秘密藏续及注疏
+
+<div class="dt-secgrid notranslate" translate="no">
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-023&amp;p=1"><span class="dt-bo">པོད་༢༣།</span><span class="dt-sec-zh">第 23 卷</span></a>
+</div>
+
+## 杂著
+
+<div class="dt-secgrid notranslate" translate="no">
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-024&amp;p=1"><span class="dt-bo">པོད་༢༤།</span><span class="dt-sec-zh">第 24 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-025&amp;p=1"><span class="dt-bo">པོད་༢༥།</span><span class="dt-sec-zh">第 25 卷</span></a>
+<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=UT1KG4884-026&amp;p=1"><span class="dt-bo">པོད་༢༦།</span><span class="dt-sec-zh">第 26 卷</span></a>
 </div>
 
 <div class="dt-collection-source">
   <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W1AC16　<a href="https://github.com/OpenPecha-Data/IC6AFFAFC/tree/8596378611ed581dadeccf0079cb492263a51ad0" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
+  <span class="dt-source-links">KarmaDelek · BDRC W1KG4884　<a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">电子文本集</a> · <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
 </div>
 
-## 三休息
-
-<p class="dt-bo-title notranslate" lang="bo" translate="no">ངལ་གསོ་སྐོར་གསུམ།</p>
-
-<div class="dt-secgrid notranslate" translate="no">
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I1KG20779&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I1KG20780&amp;p=1"><span class="dt-bo">པོད་༢།</span><span class="dt-sec-zh">第 2 卷</span></a>
-</div>
-
-<div class="dt-collection-source">
-  <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W1KG20707　<a href="https://github.com/OpenPecha-Data/I269B9696/tree/203eb18bd061002b8fa7737b8651c661fdd81650" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
-</div>
-
-## 杂著集
-
-<p class="dt-bo-title notranslate" lang="bo" translate="no">གསུང་ཐོར་བུ།</p>
-
-<div class="dt-secgrid notranslate" translate="no">
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I00JW501147&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
-<a class="dt-secbtn" href="/龙钦巴大师全集/read?t=I00JW501148&amp;p=1"><span class="dt-bo">པོད་༢།</span><span class="dt-sec-zh">第 2 卷</span></a>
-</div>
-
-<div class="dt-collection-source">
-  <span>文献来源</span>
-  <span class="dt-source-links">BDRC · W12829　<a href="https://github.com/OpenPecha-Data/IDFB347F4/tree/aa3d7d35ca984a5ff1ba83c8451f7fda93287c1b" target="_blank" rel="noopener noreferrer">OpenPecha · CC0</a></span>
-</div>
-
+[原有四种异本](/龙钦巴大师全集/alternate)保留，既有阅读链接及收藏仍可使用；站内全文检索以26卷主底本为准。
