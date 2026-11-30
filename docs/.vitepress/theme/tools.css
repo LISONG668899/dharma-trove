@@ -761,3 +761,79 @@ html.dark .vp-doc h2.dt-ql-juan, html.dark .dt-ql-no { color: #a8d3ed; }
 .vp-doc ol.dt-ql-texts li { border-bottom: 1px solid var(--vp-c-divider); }
 .vp-doc ol.dt-ql-texts a { color: var(--vp-c-text-1); font-weight: 500; text-decoration: none; }
 .vp-doc ol.dt-ql-texts a:hover { text-decoration: underline; color: var(--vp-c-brand-1); }
+
+/* 首页佛典目录：以展开的汉文经书和藏式经函代替常规卡片外框。
+   SVG 使用遮罩随主题换色，目录链接和文字仍由 VitePress 管理。 */
+.VPHome .VPFeatures {
+  --dt-home-book: #b58a3b;
+}
+html.dark .VPHome .VPFeatures {
+  --dt-home-book: #a8d3ed;
+}
+.VPHome .VPFeatures .item .VPFeature,
+html.dark .VPHome .VPFeatures .item .VPFeature {
+  background: transparent;
+  border: 1px solid transparent;
+  box-shadow: none;
+  margin: 0;
+}
+.VPHome .VPFeatures .item .VPFeature.link:hover,
+html.dark .VPHome .VPFeatures .item .VPFeature.link:hover {
+  background: transparent;
+  border-color: transparent;
+}
+.VPHome .VPFeatures .item .VPFeature:focus-visible {
+  outline: 2px solid var(--dt-home-book);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.VPHome .VPFeatures .item .VPFeature .box {
+  flex-direction: column;
+  gap: 7px;
+  min-height: 66px;
+  padding: 8px 5px;
+}
+.VPHome .VPFeatures .item .VPFeature .title {
+  color: var(--vp-c-text-1);
+}
+.VPHome .VPFeatures .item .VPFeature .box::after {
+  content: "";
+  display: block;
+  flex: 0 0 auto;
+  width: 68px;
+  height: 23px;
+  background-color: var(--dt-home-book);
+  -webkit-mask: url("/icons/open-scripture.svg") center / contain no-repeat;
+  mask: url("/icons/open-scripture.svg") center / contain no-repeat;
+  transition: opacity .18s ease;
+}
+.VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box {
+  min-height: 84px;
+  gap: 6px;
+}
+.VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box::after {
+  width: 86px;
+  height: 19px;
+  -webkit-mask-image: url("/icons/tibetan-pecha.svg");
+  mask-image: url("/icons/tibetan-pecha.svg");
+}
+.VPHome .VPFeatures .item .VPFeature .title .dt-bo {
+  color: var(--dt-home-book);
+}
+.VPHome .VPFeatures .item .VPFeature.link:hover .box::after {
+  opacity: .72;
+}
+@media (max-width: 639px) {
+  .VPHome .VPFeatures .item .VPFeature .box {
+    min-height: 62px;
+    gap: 5px;
+    padding: 4px 5px;
+  }
+  .VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box {
+    min-height: 74px;
+    gap: 4px;
+    padding: 5px 4px;
+  }
+  .VPHome .VPFeatures .item .VPFeature .box::after { width: 64px; height: 22px; }
+  .VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box::after { width: 80px; height: 18px; }
+}

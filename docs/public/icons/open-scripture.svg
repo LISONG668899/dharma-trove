@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 34">
+  <defs>
+    <g id="pages" fill="#000">
+      <path d="M11 2C28 3 42 13 50 26C37 15 22 9 7 8Z"/>
+      <path d="M7 11C25 10 40 17 50 27C36 20 19 17 4 17Z"/>
+      <path d="M4 20C23 17 39 22 50 28C34 25 17 25 1 26Z"/>
+    </g>
+  </defs>
+  <use href="#pages"/>
+  <use href="#pages" transform="translate(100 0) scale(-1 1)"/>
+  <path fill="#000" d="M0 29C21 27 38 27 47 29L50 31L53 29C62 27 79 27 100 29V33H56L54 34H46L44 33H0Z"/>
+</svg>
