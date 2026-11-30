@@ -41,7 +41,7 @@ def write(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
-def parse(path):
+def parse(path, selector=None):
     root = ET.parse(path).getroot()
     head = root.find('t:teiHeader', NS)
     body = root.find('t:text/t:body', NS)
@@ -54,11 +54,15 @@ def parse(path):
                      if p.findtext('t:localName', '', NS) == 'composition'), '')
         code = mappings.get('unicode')
         chars[ch.get(XMLID)] = (''.join(chr(int(n, 16)) for n in re.findall(r'U\+([0-9A-Fa-f]+)', code or '')), comp)
-    skip = {'note', 'mulu', 'anchor', 'lb', 'pb', 'milestone', 'figure', 'graphic', 'space'}
+    skip = {'mulu', 'anchor', 'lb', 'pb', 'milestone', 'figure', 'graphic', 'space', 'docNumber'}
     def inline(e):
         tag = local(e)
         if tag in skip:
             return ''
+        if tag == 'note':
+            if e.get('place') != 'inline': return ''
+            note = clean((e.text or '') + ''.join(inline(c) + (c.tail or '') for c in e))
+            return '⟪' + note + '⟫' if note else ''
         if tag == 'g':
             id = e.get('ref', '').lstrip('#')
             exact, comp = chars.get(id, ('', ''))
@@ -82,6 +86,23 @@ def parse(path):
         tag = local(e)
         if tag in skip:
             return
+        if tag == 'note':
+            if e.get('place') == 'inline': emit('n', inline(e))
+            return
+        if tag == 'juan' and e.get('fun') == 'close':
+            for c in e:
+                if local(c) == 'jhead': emit('e', inline(c))
+            return
+        if tag == 'p' and any(local(c) == 'lg' for c in e):
+            run = e.text or ''
+            for c in e:
+                if local(c) == 'lg':
+                    emit('p', run)
+                    emit('v', inline(c))
+                    run = c.tail or ''
+                else: run += inline(c) + (c.tail or '')
+            emit('p', run)
+            return
         if tag in block_types:
             emit(block_types[tag], inline(e))
             return
@@ -92,7 +113,13 @@ def parse(path):
         for c in e:
             walk(c)
             emit('p', c.tail or '')
-    walk(body)
+    if selector:
+        for name in selector['heads']:
+            selected = [el for el in body.iter() if local(el) == 'div' and any(local(c) == 'head' and clean(inline(c)) == name for c in el)]
+            if len(selected) != 1: raise ValueError(f'Expected one section {name} in {path}; found {len(selected)}')
+            walk(selected[0])
+    else:
+        walk(body)
     if not blocks:
         raise ValueError(f'No body text: {path}')
     title = next((clean(t.text) for t in head.findall('.//t:titleStmt/t:title', NS)
@@ -143,13 +170,15 @@ def main():
         if row['collection'] == 'jiaxing' and key in works:
             raise ValueError(f'Duplicate Jiaxing supplement: {key}')
         w = {'t': key, 'no': number, 'title': row['title'], 'juan': '', 'by': '',
-             'sec': '正藏' if row['collection'] == 'jiaxing' else '此土著述',
+             'sec': ('正藏' if key.startswith('A') else '續藏') if row['collection'] == 'jiaxing' else row.get('sec', '此土著述'),
              'parts': [], 'toc': 0, 'sourceCode': row['code'], 'sourceNote': row.get('note', '')}
         for file in row['files']:
             path = CACHE / file
-            title, author, extent, blocks, source, header = parse(path)
+            title, author, extent, blocks, source, header = parse(path, row.get('selector'))
+            code_match = re.fullmatch(r'([A-Z]+)\d+n([A-Z]?\d+\w*)', path.stem)
+            actual_code = ''.join(code_match.groups()) if code_match else row['code']
             if not w['by']: w['by'] = author
-            if not w['juan']: w['juan'] = f"{row['juan']}卷（目录著录）" if row.get('juan') else extent
+            if not w['juan']: w['juan'] = f"{row['juan']}卷（嘉兴目录著录）" if row.get('juan') else ('' if row.get('selector') or '+' in row['code'] else extent)
             chunks, current, size = [], [], 0
             for block in blocks:
                 if size >= 150000 and current:
@@ -159,13 +188,28 @@ def main():
                 size += len(block[1])
             if current: chunks.append(current)
             for i, chunk in enumerate(chunks, 1):
-                w['parts'].append(path.parent.name + (f' · {i}/{len(chunks)}' if len(chunks) > 1 else ''))
+                label = path.parent.name + (f' · {i}/{len(chunks)}' if len(chunks) > 1 else '')
+                if '+' in row['code']: label = title + ' · ' + label
+                w['parts'].append(label)
                 write(target / key / f"{len(w['parts'])}.json", {'t': key, 'p': len(w['parts']),
-                      'blocks': chunk, 'source': source, 'header': header, 'sourceCode': row['code'],
+                      'blocks': chunk, 'source': source, 'header': header, 'sourceCode': actual_code,
                       'sourceTitle': title, 'sourceNote': row.get('note', '')})
         if not w['parts']: raise ValueError(f'Empty supplement {key}')
         if row['collection'] == 'jiaxing': catalog.append(w)
         else: qianlong.append(w)
+    # Generate whole-work TOCs from actual opening headings only.
+    for work, target in [(w, DATA) for w in catalog] + [(w, DATA.parent / 'qianlong') for w in qianlong]:
+        if len(work['parts']) <= 1: continue
+        toc = []
+        for p in range(1, len(work['parts']) + 1):
+            blocks = json.loads((target / work['t'] / f'{p}.json').read_text(encoding='utf-8'))['blocks']
+            for i, (kind, title) in enumerate(blocks):
+                if kind == 'j':
+                    subtitle = blocks[i + 1][1] if i + 1 < len(blocks) and blocks[i + 1][0] == 'h' else ''
+                    toc.append([p, i, title, subtitle])
+        if toc:
+            write(target / work['t'] / 'toc.json', toc)
+            work['toc'] = 1
     catalog.sort(key=lambda w: w['t'])
     write(DATA / 'catalog.json', catalog)
     write(DATA.parent / 'qianlong' / 'supplement.json', sorted(qianlong, key=lambda w: w['no']))

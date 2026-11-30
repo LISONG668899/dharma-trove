@@ -705,3 +705,25 @@ html.dark .vp-doc h2.dt-ql-juan, html.dark .dt-ql-no { color: #a8d3ed; }
 }
 .dark img.dt-gaiji-image { filter: invert(1); }
 .dt-gaiji-fallback { font-family: "CBETA Extended", "CBETA Supplement", serif; }
+
+/* Shared typographic hierarchy for the two Chinese canons. */
+.dt-ql-reader { --dt-ql-muted: var(--vp-c-text-2); --dt-ql-rule: var(--vp-c-divider); }
+.vp-doc .dt-ql-title { color: var(--vp-c-text-1); }
+.vp-doc .dt-ql-meta-line { gap: 4px 12px; margin: 0 0 18px; font-size: 13px; color: var(--dt-ql-muted); line-height: 1.65; }
+.dt-ql-source { margin: 0 0 22px; border: 1px solid var(--dt-ql-rule); border-radius: 8px; padding: 10px 13px; font-size: 13px; line-height: 1.7; color: var(--dt-ql-muted); }
+.vp-doc .dt-ql-source p { margin: 0; line-height: 1.7; }
+.vp-doc .dt-ql-source-note { margin-top: 5px !important; }
+.vp-doc .dt-ql-source a { color: var(--dt-ql-muted); text-decoration: underline; text-underline-offset: 3px; font-weight: 400; }
+.dt-ql-source-details { margin-top: 5px; }
+.dt-ql-source-details summary { cursor: pointer; color: var(--dt-ql-muted); }
+.vp-doc .dt-ql-source-details pre { max-height: 14em; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; margin: 8px 0 0; }
+.vp-doc h2.dt-ql-juan, html.dark .vp-doc h2.dt-ql-juan { color: var(--vp-c-text-1); border-color: var(--dt-ql-rule); font-weight: 600; letter-spacing: .025em; }
+.vp-doc h3.dt-ql-h { color: var(--vp-c-text-1); font-weight: 600; }
+.vp-doc p.dt-ql-by, .vp-doc p.dt-ql-end { color: var(--dt-ql-muted); font-size: 14px; line-height: 1.65; text-align: center; margin: 12px 0 18px; }
+.vp-doc p.dt-ql-p, .vp-doc p.dt-ql-k { margin: 0 0 14px; padding: 0; border: 0; font-size: inherit; font-weight: 400; line-height: 1.95; text-align: left; text-indent: 0; overflow-wrap: anywhere; word-break: normal; }
+.vp-doc p.dt-ql-v { white-space: pre-wrap; line-height: 1.95; max-width: 100%; }
+.dt-inline-note { font-size: .78em; color: var(--dt-ql-muted, var(--vp-c-text-2)); line-height: 1; }
+.dt-ql-no, html.dark .dt-ql-no, .dt-ql-meta, .dt-ql-sub, .dt-ql-tocp, .dt-ql-tocj, html.dark .dt-ql-tocj { color: var(--vp-c-text-2); }
+.vp-doc ol.dt-ql-texts li { border-bottom: 1px solid var(--vp-c-divider); }
+.vp-doc ol.dt-ql-texts a { color: var(--vp-c-text-1); font-weight: 500; text-decoration: none; }
+.vp-doc ol.dt-ql-texts a:hover { text-decoration: underline; color: var(--vp-c-brand-1); }

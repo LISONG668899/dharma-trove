@@ -13,19 +13,19 @@ watch(() => props.text, async text => {
   direct.value = await glyphMapPromise
 }, { immediate: true })
 const parts = computed(() => {
-  const out: { text: string; id?: string }[] = []
-  const pattern = /⟦(CB\d{5,6}|(?:SD|RJ)-[0-9A-F]{4})\|([^⟧]*)⟧/g
+  const out: { text: string; id?: string; note?: boolean }[] = []
+  const pattern = /⟪([^⟫]*)⟫|⟦(CB\d{5,6}|(?:SD|RJ)-[0-9A-F]{4})\|([^⟧]*)⟧/g
   let at = 0
   for (const m of props.text.matchAll(pattern)) {
     const i = m.index ?? 0
     if (i > at) out.push({text: props.text.slice(at, i)})
-    out.push({text: m[2], id: m[1]})
+    out.push(m[1] !== undefined ? {text: m[1], note: true} : {text: m[3], id: m[2]})
     at = i + m[0].length
   }
   if (at < props.text.length) out.push({text: props.text.slice(at)})
   return out.flatMap(p => {
-    if (p.id || !Object.keys(direct.value).length) return [p]
-    const result: {text: string; id?: string}[] = []
+    if (p.note || p.id || !Object.keys(direct.value).length) return [p]
+    const result: {text: string; id?: string; note?: boolean}[] = []
     let plain = ''
     for (const c of p.text) {
       const id = direct.value[c]
@@ -38,4 +38,4 @@ const parts = computed(() => {
   })
 })
 </script>
-<template><template v-for="(p,i) in parts" :key="i"><template v-if="!p.id">{{ p.text }}</template><span v-else class="dt-gaiji" :title="p.id + ' · ' + p.text"><img v-if="!failed.has(p.id)" class="dt-gaiji-image" :src="withBase('/gaiji/' + p.id + '.gif')" :alt="p.text" @error="failed.add(p.id)" /><span v-else class="dt-gaiji-fallback">{{ p.text }}</span></span></template></template>
+<template><template v-for="(p,i) in parts" :key="i"><span v-if="p.note" class="dt-inline-note">（<GaijiText :text="p.text" />）</span><template v-else-if="!p.id">{{ p.text }}</template><span v-else class="dt-gaiji" :title="p.id + ' · ' + p.text"><img v-if="!failed.has(p.id)" class="dt-gaiji-image" :src="withBase('/gaiji/' + p.id + '.gif')" :alt="p.text" @error="failed.add(p.id)" /><span v-else class="dt-gaiji-fallback">{{ p.text }}</span></span></template></template>

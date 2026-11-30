@@ -23,7 +23,7 @@ const display = (s: string) => managed.value && !isTrad.value ? toSimple(s || ''
 const displayName = () => managed.value ? (isJiaxing ? T(NAME, '嘉興大藏經') : T(NAME, '乾隆大藏經')) : NAME
 const sourceLabel = computed(() => {
   const c = sourceCode.value[0]
-  return c === 'L' ? T('乾隆藏', '乾隆藏') : c === 'T' ? T('大正藏', '大正藏') : c === 'X' ? T('卍续藏', '卍續藏') : c === 'P' ? T('永乐北藏', '永樂北藏') : ''
+  return c === 'L' ? T('乾隆藏', '乾隆藏') : c === 'T' ? T('大正藏', '大正藏') : c === 'X' ? T('卍续藏', '卍續藏') : c === 'P' ? T('永乐北藏', '永樂北藏') : c === 'J' ? T('嘉兴藏', '嘉興藏') : c === 'B' ? T('大藏经补编', '大藏經補編') : ''
 })
 const sectionPath = (sec: string) => isJiaxing ? (sec === '正藏' ? '正藏' : '续藏') : sec
 const dataPath = `/canon/${props.collection}`
@@ -172,7 +172,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
 
     <template v-else-if="entry">
       <h1 class="dt-ql-title">{{ display(entry.title) }}</h1>
-      <div class="dt-reader-meta">
+      <div class="dt-reader-meta dt-ql-meta-line">
         <span>{{ props.collection === 'jiaxing' ? entry.t : `第${entry.no}部` }}</span>
         <span v-if="entry.juan">{{ display(entry.juan) }}</span>
         <span v-if="entry.by">{{ display(entry.by) }}</span>
@@ -199,10 +199,10 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
         </ol>
       </div>
 
-      <div v-if="source" class="dt-reader-meta">
-        <span>{{ sourceCode ? T('文字来源：CBETA ', '文字來源：CBETA ') + sourceLabel + ' ' + sourceCode + ' · ' + display(sourceTitle) : T('原文：CBETA 嘉兴大藏经（新文丰版）', '原文：CBETA 嘉興大藏經（新文豐版）') }} · <a :href="source">{{ T('原始 XML', '原始 XML') }}</a> · <a href="https://cbeta.org/copyright">{{ T('授权与版本信息', '授權與版本資訊') }}</a></span>
-        <span v-if="sourceNote" class="dt-ql-meta">{{ display(sourceNote) }}</span>
-        <details><summary>{{ T('原始资料标头（TEI）', '原始資料標頭（TEI）') }}</summary><pre>{{ header }}</pre></details>
+      <div class="dt-ql-source">
+        <p class="dt-ql-source-main">{{ sourceCode ? T('文字来源：CBETA ', '文字來源：CBETA ') + sourceLabel + ' ' + sourceCode + ' · ' + display(sourceTitle) : isJiaxing ? T('原文：CBETA 嘉兴大藏经（新文丰版）', '原文：CBETA 嘉興大藏經（新文豐版）') : T('文字来源：本站乾隆大藏经文字本', '文字來源：本站乾隆大藏經文字本') }}<template v-if="source"> · <a :href="source">{{ T('原始 XML', '原始 XML') }}</a> · <a href="https://cbeta.org/copyright">{{ T('授权与版本信息', '授權與版本資訊') }}</a></template></p>
+        <p v-if="sourceNote" class="dt-ql-source-note">{{ display(sourceNote) }}</p>
+        <details v-if="header" class="dt-ql-source-details"><summary>{{ T('原始资料标头（TEI）', '原始資料標頭（TEI）') }}</summary><pre translate="no">{{ header }}</pre></details>
       </div>
       <div class="dt-ql-body" :class="{ dim: loading }">
         <template v-for="(b, i) in blocks" :key="part + '-' + i">
@@ -210,6 +210,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
           <h3 v-else-if="b[0] === 'h'" class="dt-ql-h"><GaijiText :text="display(b[1])" /></h3>
           <p v-else-if="b[0] === 'b'" class="dt-ql-by"><GaijiText :text="display(b[1])" /></p>
           <p v-else-if="b[0] === 'v'" class="dt-ql-v"><GaijiText :text="display(b[1])" /></p>
+          <p v-else-if="b[0] === 'e' || b[0] === 'n'" class="dt-ql-end"><GaijiText :text="display(b[1])" /></p>
           <p v-else-if="b[0] === 'k'" class="dt-ql-k"><GaijiText :text="display(b[1])" /></p>
           <p v-else class="dt-ql-p"><GaijiText :text="display(b[1])" /></p>
         </template>
