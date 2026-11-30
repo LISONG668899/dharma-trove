@@ -89,7 +89,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
   const q = squash(raw).replace(/^[་།]+|[་།༔]+$/g, '')
   const syls = [...new Set(raw.split(SPLIT).filter(isSyl))]
   const titleHits: Hit[] = []
-  const queue: { coll: (typeof COLLS)[number]; t: string; p: number; title: string }[] = []
+  const queue: { coll: (typeof COLLS)[number]; t: string; p: number; title: string; edition?: string }[] = []
 
   for (const coll of COLLS) {
     const cat: any[] = await getJSON(`/canon/${coll.key}/catalog.json`)
@@ -99,7 +99,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
         titleHits.push({
           url: withBase(`/${coll.zh}/read?t=${encodeURIComponent(e.t)}&p=1`),
           title: e.title,
-          excerpt: `${coll.zh}${e.toh ? ' · Toh ' + e.toh : ''} · ${esc(e.sec)}`
+          excerpt: `${coll.zh}${e.toh ? ' · Toh ' + e.toh : ''} · ${esc(e.sec)}${e.edition ? ' · ' + esc(e.edition) : ''}`
         })
       }
     }
@@ -112,7 +112,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
     if (lists.some((l) => !l.length)) continue
     for (const pid of intersect(lists)) {
       const [t, p] = parts[pid]
-      queue.push({ coll, t, p, title: byT.get(t)?.title || t })
+      queue.push({ coll, t, p, title: byT.get(t)?.title || t, edition: byT.get(t)?.edition })
     }
   }
 
@@ -135,7 +135,7 @@ export async function canonSearch(raw: string): Promise<CanonSearch> {
                 return {
                   url: withBase(`/${c.coll.zh}/read?t=${encodeURIComponent(c.t)}&p=${c.p}&q=${encodeURIComponent(q)}`),
                   title: c.title,
-                  excerpt: `<span class="cs-where">${c.coll.zh} · ${esc(label)}</span>${ex}`
+                  excerpt: `<span class="cs-where">${c.coll.zh}${c.edition ? " · " + esc(c.edition) : ""} · ${esc(label)}</span>${ex}`
                 } as Hit
               }
             }

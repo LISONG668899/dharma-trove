@@ -26,7 +26,7 @@ const NAME = {
 const props = defineProps<{ coll: keyof typeof NAME }>()
 const name = computed(() => NAME[props.coll])
 
-interface Entry { t: string; toh: string; title: string; sec: string; parts: [string, string][] }
+interface Entry { t: string; toh: string; title: string; sec: string; parts: [string, string][]; edition?: string }
 const entry = ref<Entry | null>(null)
 const paras = ref<[string, string][]>([])
 const part = ref(1)
@@ -150,6 +150,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
     <template v-else-if="entry">
       <h1 class="dt-reader-title dt-bo">{{ entry.title }}</h1>
       <div class="dt-reader-meta">
+        <span v-if="entry.edition">{{ entry.edition }}</span>
         <span v-if="entry.toh">Toh {{ entry.toh }}</span>
         <span v-if="total > 1" class="dt-reader-pick">
           第

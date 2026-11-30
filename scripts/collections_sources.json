@@ -3,6 +3,245 @@
     "key": "rinchen-terdzod",
     "zh": "大宝伏藏",
     "bo": "རིན་ཆེན་གཏེར་མཛོད་ཆེན་མོ།",
+    "id": "UT1KG14",
+    "bdrc": "W1KG14",
+    "format": "tei",
+    "archive": "Shechen.zip",
+    "archive_root": "Shechen",
+    "archive_sha256": "f6ce6f1df3cf91d101fff6070ed2e1ac210fa368e9f8e51553bb45a9324c1a10",
+    "url": "https://zenodo.org/records/821218/files/Shechen.zip?download=1",
+    "records": 3096,
+    "pages": 59927,
+    "record_entries": true,
+    "empty_records": [
+      "UT1KG14-008-0014",
+      "UT1KG14-036-0026",
+      "UT1KG14-053-0038"
+    ],
+    "edition": "雪谦录入本",
+    "volumes": [
+      {
+        "number": 1,
+        "base": "UT1KG14-001"
+      },
+      {
+        "number": 2,
+        "base": "UT1KG14-002"
+      },
+      {
+        "number": 3,
+        "base": "UT1KG14-003"
+      },
+      {
+        "number": 4,
+        "base": "UT1KG14-004"
+      },
+      {
+        "number": 5,
+        "base": "UT1KG14-005"
+      },
+      {
+        "number": 6,
+        "base": "UT1KG14-006"
+      },
+      {
+        "number": 7,
+        "base": "UT1KG14-007"
+      },
+      {
+        "number": 8,
+        "base": "UT1KG14-008"
+      },
+      {
+        "number": 9,
+        "base": "UT1KG14-009"
+      },
+      {
+        "number": 10,
+        "base": "UT1KG14-010"
+      },
+      {
+        "number": 11,
+        "base": "UT1KG14-011"
+      },
+      {
+        "number": 12,
+        "base": "UT1KG14-012"
+      },
+      {
+        "number": 13,
+        "base": "UT1KG14-013"
+      },
+      {
+        "number": 14,
+        "base": "UT1KG14-014"
+      },
+      {
+        "number": 15,
+        "base": "UT1KG14-015"
+      },
+      {
+        "number": 16,
+        "base": "UT1KG14-016"
+      },
+      {
+        "number": 17,
+        "base": "UT1KG14-017"
+      },
+      {
+        "number": 18,
+        "base": "UT1KG14-018"
+      },
+      {
+        "number": 19,
+        "base": "UT1KG14-019"
+      },
+      {
+        "number": 20,
+        "base": "UT1KG14-020"
+      },
+      {
+        "number": 21,
+        "base": "UT1KG14-021"
+      },
+      {
+        "number": 22,
+        "base": "UT1KG14-022"
+      },
+      {
+        "number": 23,
+        "base": "UT1KG14-023"
+      },
+      {
+        "number": 24,
+        "base": "UT1KG14-024"
+      },
+      {
+        "number": 25,
+        "base": "UT1KG14-025"
+      },
+      {
+        "number": 26,
+        "base": "UT1KG14-026"
+      },
+      {
+        "number": 27,
+        "base": "UT1KG14-027"
+      },
+      {
+        "number": 28,
+        "base": "UT1KG14-028"
+      },
+      {
+        "number": 29,
+        "base": "UT1KG14-029"
+      },
+      {
+        "number": 30,
+        "base": "UT1KG14-030"
+      },
+      {
+        "number": 31,
+        "base": "UT1KG14-031"
+      },
+      {
+        "number": 32,
+        "base": "UT1KG14-032"
+      },
+      {
+        "number": 33,
+        "base": "UT1KG14-033"
+      },
+      {
+        "number": 34,
+        "base": "UT1KG14-034"
+      },
+      {
+        "number": 35,
+        "base": "UT1KG14-035"
+      },
+      {
+        "number": 36,
+        "base": "UT1KG14-036"
+      },
+      {
+        "number": 37,
+        "base": "UT1KG14-037"
+      },
+      {
+        "number": 38,
+        "base": "UT1KG14-038"
+      },
+      {
+        "number": 39,
+        "base": "UT1KG14-039"
+      },
+      {
+        "number": 40,
+        "base": "UT1KG14-040"
+      },
+      {
+        "number": 41,
+        "base": "UT1KG14-041"
+      },
+      {
+        "number": 42,
+        "base": "UT1KG14-042"
+      },
+      {
+        "number": 43,
+        "base": "UT1KG14-043"
+      },
+      {
+        "number": 44,
+        "base": "UT1KG14-044"
+      },
+      {
+        "number": 45,
+        "base": "UT1KG14-045"
+      },
+      {
+        "number": 46,
+        "base": "UT1KG14-046"
+      },
+      {
+        "number": 47,
+        "base": "UT1KG14-047"
+      },
+      {
+        "number": 48,
+        "base": "UT1KG14-048"
+      },
+      {
+        "number": 49,
+        "base": "UT1KG14-049"
+      },
+      {
+        "number": 50,
+        "base": "UT1KG14-050"
+      },
+      {
+        "number": 51,
+        "base": "UT1KG14-051"
+      },
+      {
+        "number": 52,
+        "base": "UT1KG14-052"
+      },
+      {
+        "number": 53,
+        "base": "UT1KG14-053"
+      },
+      {
+        "number": 54,
+        "base": "UT1KG14-054"
+      }
+    ]
+  },
+  {
+    "key": "rinchen-terdzod",
+    "zh": "大宝伏藏",
+    "bo": "རིན་ཆེན་གཏེར་མཛོད་ཆེན་མོ།",
     "id": "I8CA63A73",
     "commit": "9c3947ce15a2661edb7c0afb2df041d3fe0a32ac",
     "bdrc": "W8LS31064",

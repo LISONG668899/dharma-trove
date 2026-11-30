@@ -171,6 +171,68 @@ def tei_archive_for(collection, directory):
     return destination
 
 
+def build_tei_record_collection(collection, archive_path, output):
+    """Keep source record boundaries and IDs; titles are source-derived incipits."""
+    ns = {"t": "http://www.tei-c.org/ns/1.0"}
+    catalog = []
+    all_pages = 0
+    omitted = []
+    with zipfile.ZipFile(archive_path) as archive:
+        names = archive.namelist()
+        for volume in collection["volumes"]:
+            n, base = volume["number"], volume["base"]
+            prefix = f'{collection["archive_root"]}/{collection["id"]}/{base}/{base}'
+            files = sorted(name for name in names
+                           if re.fullmatch(re.escape(prefix) + r"-\d+\.xml", name))
+            if not files:
+                raise ValueError(f"No TEI records: {base}")
+            section = f"པོད་{str(n).translate(DIGITS)}།"
+            for filename in files:
+                root = ET.fromstring(archive.read(filename))
+                licence = root.find(".//t:licence", ns)
+                if licence is None or licence.get("target") != "http://creativecommons.org/licenses/by/3.0/":
+                    raise ValueError(f"Unexpected TEI license: {filename}")
+                record = Path(filename).stem
+                paras = []
+                for page in root.findall(".//t:body//t:p", ns):
+                    all_pages += 1
+                    body = "".join(page.itertext()).strip()
+                    if body:
+                        paras.append([f"{section} {record} · {page.get('n', '')}", body])
+                if not paras and record in collection.get("empty_records", []):
+                    omitted.append(record)
+                    continue
+                if not paras or not any(TIBETAN.search(body) for _, body in paras):
+                    raise ValueError(f"No Tibetan text: {record}")
+                title = root.findtext(".//t:titleStmt/t:title", default="", namespaces=ns).strip()
+                title = normalize_tibetan_layout(title) if title else record
+                chunks, chunk, size = [], [], 0
+                for para in paras:
+                    if chunk and size >= TARGET:
+                        chunks.append(chunk)
+                        chunk, size = [], 0
+                    chunk.append(para)
+                    size += len(para[1])
+                if chunk:
+                    chunks.append(chunk)
+                folder = output / record
+                folder.mkdir()
+                parts = []
+                for i, chunk in enumerate(chunks, 1):
+                    cleaned = [[label, normalize_tibetan_layout(body)] for label, body in chunk]
+                    dump(folder / f"{i}.json", {"t": record, "p": i, "paras": cleaned})
+                    parts.append([str(n), chunk[0][0]])
+                catalog.append({"t": record, "toh": "", "title": title,
+                                "sec": section, "parts": parts, "volume": n,
+                                "edition": collection["edition"]})
+    if (len(catalog) + len(omitted) != collection["records"] or all_pages != collection["pages"]
+            or sorted(omitted) != sorted(collection.get("empty_records", []))):
+        raise ValueError(f"TEI record/page count mismatch: {collection['id']}")
+    print(f'{collection["zh"]}: {len(collection["volumes"])} volumes, '
+          f'{len(catalog)} readable TEI records, {all_pages} page segments; {len(omitted)} empty records', flush=True)
+    return catalog
+
+
 def build_tei_collection(collection, archive_path, output):
     ns = {"t": "http://www.tei-c.org/ns/1.0"}
     catalog = []
@@ -244,6 +306,8 @@ def build_tei_collection(collection, archive_path, output):
 
 
 def build_collection(collection, archive_path, output):
+    if collection.get("record_entries"):
+        return build_tei_record_collection(collection, archive_path, output)
     if collection.get('format') == 'tei':
         return build_tei_collection(collection, archive_path, output)
     catalog = []
@@ -339,6 +403,9 @@ def main():
                 if collection.get("alternate"):
                     for entry in entries:
                         entry["alternate"] = True
+                if key == "rinchen-terdzod" and collection.get("format") != "tei":
+                    for entry in entries:
+                        entry["edition"] = "八蚌OCR对勘本" if entry["volume"] <= 54 else "八蚌OCR补充本"
                 catalog.extend(entries)
                 if args.source_dir:
                     CACHE.mkdir(parents=True, exist_ok=True)
