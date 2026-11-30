@@ -7,13 +7,26 @@ const dist = 'docs/.vitepress/dist'
 const root = join(dist, 'canon')
 const variables = ['CANON_R2_ACCOUNT_ID', 'CANON_R2_BUCKET', 'CANON_R2_ACCESS_KEY_ID', 'CANON_R2_SECRET_ACCESS_KEY']
 
-if (process.env.CANON_R2_ENABLED !== '1') {
+const onPages = process.env.CF_PAGES === '1'
+const flag = (process.env.CANON_R2_ENABLED || '').trim().toLowerCase()
+const missing = variables.filter(name => !(process.env[name] || '').trim())
+const enabled = ['1', 'true'].includes(flag)
+const autoEnabled = onPages && !flag && missing.length === 0
+
+// Never print credentials. A cloud build must not silently fall back to a
+// static deployment that exceeds the Pages asset limit.
+if (onPages) {
+  console.log('Canon R2 preflight: branch=' + (process.env.CF_PAGES_BRANCH || 'unknown') +
+    '; enable flag=' + (enabled ? 'enabled' : !flag ? 'missing/empty' : 'not enabled') +
+    '; missing variables=' + (missing.join(', ') || 'none'))
+}
+if (!enabled && !autoEnabled) {
+  if (onPages) throw new Error('Canon R2 is required on Cloudflare Pages. Check CANON_R2_ENABLED=1 in the deployment environment. Missing variables: ' + (missing.join(', ') || 'none'))
   console.log('Canon R2 disabled; retaining local static files.')
   process.exit(0)
 }
-for (const name of variables) {
-  if (!process.env[name]) throw new Error(`Missing build variable: ${name}`)
-}
+if (missing.length) throw new Error('Missing build variables: ' + missing.join(', '))
+if (autoEnabled) console.log('Canon R2 enabled automatically: all four R2 build variables are present.')
 
 const client = new S3Client({
   region: 'auto',
