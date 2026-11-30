@@ -35,6 +35,8 @@ features:
     link: /策勒那措让卓全集/
   - title: <span class="dt-bo">འཇིགས་གླིང་གསུང་འབུམ།</span><span class="dt-feat-zh">晋美林巴全集</span>
     link: /晋美林巴全集/
+  - title: <span class="dt-bo">ཤེས་བྱ་མཛོད།</span><span class="dt-feat-zh">所知藏</span>
+    link: /所知藏/
   - title: <span class="dt-bo">བཀའ་བརྒྱུད་སྔགས་མཛོད།</span><span class="dt-feat-zh">噶举密咒藏</span>
     link: /噶举密咒藏/
   - title: <span class="dt-bo">གདམས་ངག་མཛོད།</span><span class="dt-feat-zh">珍宝教授藏</span>

@@ -181,9 +181,15 @@ def build_tei_collection(collection, archive_path, output):
         for volume in collection["volumes"]:
             base = volume["base"]
             n = volume["number"]
-            prefix = f'PalriParkhang/{collection["id"]}/{base}/'
-            files = sorted(name for name in archive.namelist()
-                           if re.fullmatch(re.escape(prefix + base) + r"-\d+\.xml", name))
+            archive_root = collection.get("archive_root", "PalriParkhang")
+            source_volume = volume.get("source_volume", base)
+            prefix = f'{archive_root}/{collection["id"]}/{source_volume}/'
+            if volume.get("source_volume"):
+                filename = prefix + base + ".xml"
+                files = [filename] if filename in archive.namelist() else []
+            else:
+                files = sorted(name for name in archive.namelist()
+                               if re.fullmatch(re.escape(prefix + base) + r"-\d+\.xml", name))
             if not files:
                 raise ValueError(f"No TEI records: {base}")
             paras = []
@@ -197,11 +203,15 @@ def build_tei_collection(collection, archive_path, output):
                 for page in root.findall(".//t:body//t:p", ns):
                     all_pages += 1
                     body = "".join(page.itertext()).strip()
+                    if collection.get("strip_tei_control_markers"):
+                        # Verified DharmaDownload record-opening control tokens only.
+                        body = re.sub(r"^(?:#\$|\$\$)\s*", "", body)
                     if not body:
                         continue
                     # TEI paragraph numbers restart in each source record,
                     # so retain both identifiers rather than invent folios.
-                    label = f"པོད་{str(n).translate(DIGITS)}། {record} · {page.get('n', '')}"
+                    section = volume.get("section_title", f"པོད་{str(n).translate(DIGITS)}།")
+                    label = f"{section} {record} · {page.get('n', '')}"
                     paras.append([label, body])
             if not paras or not any(TIBETAN.search(body) for _,body in paras):
                 raise ValueError(f"No Tibetan text: {base}")
@@ -223,7 +233,7 @@ def build_tei_collection(collection, archive_path, output):
                 cleaned = [[label, normalize_tibetan_layout(body)] for label, body in chunk]
                 dump(folder / f"{i}.json", {"t": base, "p": i, "paras": cleaned})
                 parts.append([str(n), chunk[0][0]])
-            volume_title = f"པོད་{str(n).translate(DIGITS)}།"
+            volume_title = volume.get("section_title", f"པོད་{str(n).translate(DIGITS)}།")
             catalog.append({"t": base, "toh": "", "title": f'{collection["bo"]} {volume_title}',
                             "sec": volume_title, "parts": parts, "volume": n})
             total += len(paras)

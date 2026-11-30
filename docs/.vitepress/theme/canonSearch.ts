@@ -16,6 +16,7 @@ const COLLS = [
   { key: 'longchenpa', zh: '龙钦巴大师全集' },
   { key: 'tsele-natsok', zh: '策勒那措让卓全集' },
   { key: 'jigme-lingpa', zh: '晋美林巴全集' },
+  { key: 'sheja-dzod', zh: '所知藏' },
   { key: 'kagyu-ngag-dzod', zh: '噶举密咒藏' },
   { key: 'dam-ngag-dzod', zh: '珍宝教授藏' },
   { key: 'rinchen-terdzod', zh: '大宝伏藏' },

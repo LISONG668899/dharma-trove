@@ -1315,5 +1315,82 @@
         "base": "UT21825-006"
       }
     ]
+  },
+  {
+    "key": "sheja-dzod",
+    "zh": "所知藏",
+    "bo": "ཤེས་བྱ་ཀུན་ཁྱབ་མཛོད།",
+    "id": "UT5488",
+    "bdrc": "W5488",
+    "format": "tei",
+    "archive": "DharmaDownload.zip",
+    "archive_root": "DharmaDownload",
+    "archive_sha256": "a2a9eb8eede4fb7787073cdb893fb475a7d128cdec0e0bfe35136645d1527e69",
+    "url": "https://zenodo.org/records/821218/files/DharmaDownload.zip?download=1",
+    "records": 10,
+    "pages": 1942,
+    "volumes": [
+      {
+        "number": 1,
+        "base": "UT5488-001-0001",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༡།"
+      },
+      {
+        "number": 2,
+        "base": "UT5488-001-0002",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༢།"
+      },
+      {
+        "number": 3,
+        "base": "UT5488-001-0003",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༣།"
+      },
+      {
+        "number": 4,
+        "base": "UT5488-001-0004",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༤།"
+      },
+      {
+        "number": 5,
+        "base": "UT5488-001-0005",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༥།"
+      },
+      {
+        "number": 6,
+        "base": "UT5488-001-0006",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༦།"
+      },
+      {
+        "number": 7,
+        "base": "UT5488-001-0007",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༧།"
+      },
+      {
+        "number": 8,
+        "base": "UT5488-001-0008",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༨།"
+      },
+      {
+        "number": 9,
+        "base": "UT5488-001-0009",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༩།"
+      },
+      {
+        "number": 10,
+        "base": "UT5488-001-0010",
+        "source_volume": "UT5488-001",
+        "section_title": "གནས་༡༠།"
+      }
+    ],
+    "strip_tei_control_markers": true
   }
 ]
