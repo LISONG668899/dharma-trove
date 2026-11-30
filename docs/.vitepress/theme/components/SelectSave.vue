@@ -7,18 +7,20 @@
 // 译文可以复制，也可以连同藏文原文一起收藏。
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useData, useRoute, withBase } from 'vitepress'
+import { TIBETAN_COLLECTIONS } from '../../../../lib/tibetan-collections.js'
+import { expandTibetanRange } from '../selection'
 import {
-  passages, loadPassages, addPassage, removePassage, findPassage, passagesOf,
+  passages, loadPassages, addPassage, removePassage, passagesOf,
   normPath, squash, isTrad, watchScript, T
 } from '../saved'
 
 const route = useRoute()
 const { page, frontmatter } = useData()
-const CATS = ['唯识', '中观', '华严', '禅宗', '净土', '大手印', '大圆满', '综合', '甘珠尔', '丹珠尔', '乾隆大藏经', '嘉兴藏', '大宝伏藏', '珍宝教授藏', '晋美林巴全集', '麦彭仁波切全集']
+const CATS = ['唯识', '中观', '华严', '禅宗', '净土', '大手印', '大圆满', '综合', '乾隆大藏经', '嘉兴藏']
 const rel = computed(() => page.value.relativePath || '')
 const cat = computed(() => rel.value.split('/')[0])
-const CANON = ['甘珠尔', '丹珠尔', '大宝伏藏', '珍宝教授藏', '晋美林巴全集', '麦彭仁波切全集']
-// 藏文原典连目录页也可以划线、翻译
+const CANON = Object.values(TIBETAN_COLLECTIONS)
+// All Tibetan collections, including subsequently added ones, are selectable.
 const isArticle = computed(() => (CATS.includes(cat.value) && !rel.value.endsWith('index.md')) || CANON.includes(cat.value))
 // 阅读页（/甘珠尔/read?t=..&p=..）由 CanonReader 告诉我们当前是哪部经、哪一段
 const reader = ref<{ path: string; title: string; cat: string; src: string } | null>(null)
@@ -26,106 +28,120 @@ const path = computed(() => reader.value?.path || normPath(route.path))
 const title = computed(() => reader.value?.title || frontmatter.value.title || page.value.title || '')
 function onReader(e: Event) {
   reader.value = (e as CustomEvent).detail
-  btn.value = null
+  resetSelection()
   card.value = null
   repaintSoon()
   setTimeout(jumpIfAsked, 150)
 }
 
-const btn = ref<{ top: number; left: number; existing: string | null; bo: boolean } | null>(null)
+const btn = ref<{ top: number; left: number; existing: string | null; bo: boolean; mobile: boolean } | null>(null)
 const toast = ref('')
 let picked = ''
 let pickedRange: Range | null = null
+let pickedPath = ''
+let raf = 0
+let hideTimer: ReturnType<typeof setTimeout> | undefined
+let touchMode = false
 
-/* ---------- 选区 ---------- */
-let timer: any
-function check() {
-  if (!isArticle.value) { btn.value = null; return }
-  const sel = window.getSelection()
-  const root = document.querySelector('.vp-doc')
-  if (!sel || sel.isCollapsed || !sel.rangeCount || !root) { btn.value = null; return }
-  const range = sel.getRangeAt(0)
-  if (!root.contains(range.commonAncestorContainer)) { btn.value = null; return }
-  const text = sel.toString().replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim()
-  if (squash(text).length < 2) { btn.value = null; return }
-  const rects = range.getClientRects()
-  const r = rects.length ? rects[rects.length - 1] : range.getBoundingClientRect()
-  if (card.value && squash(text) === squash(card.value.source)) { btn.value = null; return }   // 正在翻译的就是这一句
-  const half = /[\u0F00-\u0FFF]/.test(text) ? 120 : 70
-  btn.value = {
-    top: r.bottom + window.scrollY + 12,
-    left: Math.min(Math.max(r.left + r.width / 2 + window.scrollX, half + 8), window.innerWidth - half - 8),
-    bo: /[\u0F00-\u0FFF]/.test(text),
-    existing: (() => { const k = squash(text); const o = occurrenceOf(text, range); return passagesOf(path.value).find((p) => squash(p.text) === k && (p.occ || 0) === o)?.id || null })()
-  }
-  picked = text
-  pickedRange = range.cloneRange()
+function clearHide() {
+  if (hideTimer !== undefined) clearTimeout(hideTimer)
+  hideTimer = undefined
 }
-const later = () => { clearTimeout(timer); timer = setTimeout(check, 180) }
+function resetSelection() {
+  clearHide()
+  if (raf) cancelAnimationFrame(raf)
+  raf = 0
+  btn.value = null
+  picked = ''
+  pickedRange = null
+  pickedPath = ''
+}
+function hideSoon() {
+  // Mobile native handles can temporarily collapse the Selection when opening
+  // their own toolbar. A new tap, navigation, Escape, or a real selection
+  // dismisses/replaces our snapshot, not a transient collapsed event.
+  if (btn.value?.mobile) return
+  if (hideTimer === undefined) hideTimer = setTimeout(resetSelection, 120)
+}
+function textOf(range: Range) {
+  return range.toString().replace(/\s+/g, ' ').trim()
+}
+function check() {
+  raf = 0
+  if (!isArticle.value) { resetSelection(); return }
+  const sel = window.getSelection()
+  const doc = document.querySelector('.vp-doc')
+  const readerBody = doc?.querySelector<HTMLElement>('.dt-reader-body, .dt-ql-body')
+  if (rel.value.endsWith('read.md')) {
+    // The reader's DOM is the fallback if a fast load dispatched the event
+    // before the layout listener mounted. Do not act on a loading/old segment.
+    if (!readerBody || readerBody.classList.contains('dim')) { resetSelection(); return }
+    const data = readerBody.dataset
+    if (data.readerPath && data.readerTitle && data.readerCat) {
+      if (reader.value?.path !== data.readerPath) reader.value = {
+        path: data.readerPath, title: data.readerTitle, cat: data.readerCat, src: data.readerSrc || ''
+      }
+    }
+    if (!reader.value) { resetSelection(); return }
+  }
+  const root = readerBody || doc
+  if (!sel || sel.isCollapsed || !sel.rangeCount || !root) { hideSoon(); return }
+  const range = sel.getRangeAt(0)
+  if (!root.contains(range.startContainer) || !root.contains(range.endContainer)) { resetSelection(); return }
+  const raw = textOf(range)
+  const bo = /[\u0F40-\u0FBC]/.test(raw)
+  if (!raw || (!bo && squash(raw).length < 2)) { hideSoon(); return }
+  clearHide()
 
+  // Snapshot the expanded source once; both Translate and Save use exactly it.
+  // Do not move the native selection while the reader is adjusting its handles.
+  let expanded = range.cloneRange()
+  if (bo) {
+    try { expanded = expandTibetanRange(expanded, root) } catch { /* preserve actual selection */ }
+  }
+  const text = textOf(expanded) || raw
+  if (card.value) { resetSelection(); return }
+  const rect = range.getBoundingClientRect()
+  const mobile = touchMode || window.matchMedia('(pointer: coarse)').matches || window.innerWidth <= 639
+  const width = bo ? 255 : 132
+  const left = Math.max(width / 2 + 8, Math.min(rect.left + rect.width / 2, window.innerWidth - width / 2 - 8))
+  const top = Math.max(8, Math.min(rect.bottom + 10, window.innerHeight - 54))
+  const matching = passagesOf(path.value).filter(p => squash(p.text) === squash(text))
+  const occ = matching.length ? occurrenceOf(text, expanded) : 0
+  const existing = matching.find(p => (p.occ || 0) === occ)?.id || null
+  btn.value = { top, left, bo, mobile, existing }
+  picked = text
+  pickedRange = expanded.cloneRange()
+  pickedPath = path.value
+}
+function scheduleCheck() {
+  if (!raf) raf = requestAnimationFrame(check)
+}
+function onPointerDown(e: PointerEvent) {
+  if ((e.target as Element | null)?.closest?.('.dt-selbtns, .dt-trcard')) return
+  touchMode = e.pointerType === 'touch' || e.pointerType === 'pen'
+  resetSelection()
+}
+function onTouchEnd() { touchMode = true; scheduleCheck() }
+function onKeyUp(e: KeyboardEvent) {
+  if (e.key === 'Escape') resetSelection()
+  else scheduleCheck()
+}
 function onClick() {
-  if (!btn.value) return
+  if (!btn.value || pickedPath !== path.value || !pickedRange?.startContainer.isConnected) { resetSelection(); return }
   if (btn.value.existing) {
     removePassage(btn.value.existing)
     flash(T('已取消划线', '已取消劃線'))
   } else {
-    addPassage(path.value, title.value, cat.value, picked, occurrenceOf(picked, pickedRange))
+    addPassage(path.value, title.value, reader.value?.cat || cat.value, picked, occurrenceOf(picked, pickedRange))
     flash(T('已划线收藏，可在“我的收藏”里导出', '已劃線收藏，可在“我的收藏”裡導出'))
   }
-  btn.value = null
+  resetSelection()
   window.getSelection()?.removeAllRanges()
   paint()
 }
 
-
 /* ---------- 藏文选段机器翻译 ---------- */
-const SHAD = /[\u0F0D-\u0F12\u0F14]/
-const BLOCK = '.dt-bo, p, h1, h2, h3, h4, li, blockquote, td'
-function blockOf(node: Node, root: Element) {
-  const el = (node.nodeType === 1 ? node : node.parentElement) as Element | null
-  const b = el?.closest(BLOCK)
-  return b && root.contains(b) ? b : null
-}
-function offsetIn(block: Element, node: Node, off: number) {
-  const r = document.createRange()
-  r.setStart(block, 0)
-  r.setEnd(node, off)
-  return r.toString().length
-}
-function pointAt(block: Element, offset: number): [Node, number] {
-  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT)
-  let n: Node | null
-  let left = offset
-  let last: Node | null = null
-  while ((n = w.nextNode())) {
-    const len = (n as Text).data.length
-    if (left <= len) return [n, left]
-    left -= len
-    last = n
-  }
-  return last ? [last, (last as Text).data.length] : [block, 0]
-}
-/** 选区扩到完整句子：开头退到上一个“།”之后，结尾进到下一个“།”为止——不同读者选同一句，送出的文字相同，译文可以共享 */
-function expand(range: Range, root: Element): Range {
-  const sb = blockOf(range.startContainer, root)
-  const eb = blockOf(range.endContainer, root)
-  if (!sb || !eb) return range
-  const st = sb.textContent || ''
-  const et = eb.textContent || ''
-  let i = offsetIn(sb, range.startContainer, range.startOffset)
-  while (i > 0 && !SHAD.test(st[i - 1])) i--
-  while (i < st.length && (SHAD.test(st[i]) || /\s/.test(st[i]))) i++
-  let j = offsetIn(eb, range.endContainer, range.endOffset)
-  if (!(j > 0 && SHAD.test(et[j - 1]))) { while (j < et.length && !SHAD.test(et[j])) j++ }
-  while (j < et.length && SHAD.test(et[j])) j++
-  const r = document.createRange()
-  const [sn, so] = pointAt(sb, i)
-  const [en, eo] = pointAt(eb, j)
-  r.setStart(sn, so)
-  r.setEnd(en, eo)
-  return r.collapsed ? range : r
-}
-
 const card = ref<{ source: string; text: string; loading: boolean; error: string; occ: number } | null>(null)
 const copied = ref(false)
 const ERR: Record<string, [string, string]> = {
@@ -138,25 +154,26 @@ const ERR: Record<string, [string, string]> = {
 }
 
 async function translate() {
-  if (!btn.value) return
-  btn.value = null
-  const root = document.querySelector('.vp-doc')
-  let text = picked
-  let range = pickedRange
-  if (pickedRange && root) {
-    range = expand(pickedRange, root)
-    text = range.toString().replace(/\s+/g, ' ').trim() || picked
-    const sel = window.getSelection()
-    sel?.removeAllRanges()
-    sel?.addRange(range)
-  }
+  if (!btn.value || pickedPath !== path.value || !pickedRange?.startContainer.isConnected) { resetSelection(); return }
+  const text = picked
+  const range = pickedRange
+  const occ = occurrenceOf(text, range)
+  resetSelection()
   if (!text) return
-  card.value = { source: text, text: '', loading: true, error: '', occ: occurrenceOf(text, range) }
+  card.value = { source: text, text: '', loading: true, error: '', occ }
   copied.value = false
+  // The original text in the result is the automatically expanded unit.
+  // Clearing the OS selection avoids its native menu covering the translation.
+  window.getSelection()?.removeAllRanges()
+  if (text.length > 1500) {
+    card.value.loading = false
+    card.value.error = T(...ERR['too-long'])
+    return
+  }
   await runTranslate(text)
 }
 
-// 请求一次；网络中断或翻译服务没回应时，自动再试一次
+// 请求一次；仅快速失败自动重试，不重复等待一次长时间的上游超时。
 async function askOnce(text: string): Promise<{ ok?: boolean; text?: string; error?: string }> {
   try {
     const r = await fetch('/api/translate-text', {
@@ -176,11 +193,16 @@ async function runTranslate(text: string) {
   if (!card.value || card.value.source !== text) return
   card.value.loading = true
   card.value.error = ''
+  const started = Date.now()
+  const activeCard = card.value
   let d = await askOnce(text)
-  if (!d.ok && (d.error === 'network' || d.error === 'upstream') && card.value?.source === text) {
-    await new Promise((res) => setTimeout(res, 2000))
+  if (!d.ok && (d.error === 'network' || d.error === 'upstream') &&
+      Date.now() - started < 5000 && card.value === activeCard) {
+    await new Promise((res) => setTimeout(res, 350))
+    if (card.value !== activeCard) return
     d = await askOnce(text)
   }
+  if (card.value !== activeCard) return
   if (!d.ok && d.error === 'network') {
     // 网络中断的失败服务器收不到，等网络恢复时由浏览器补报一条（不含任何读者信息）
     const report = JSON.stringify({ why: 'network', path: route.path, src: reader.value?.src || '', len: text.length, head: text.slice(0, 30) })
@@ -188,27 +210,27 @@ async function runTranslate(text: string) {
     if (navigator.onLine) send()
     else window.addEventListener('online', send, { once: true })
   }
-  if (!card.value || card.value.source !== text) return
+  if (!card.value || card.value !== activeCard) return
   if (d.ok && d.text) card.value.text = d.text
   else card.value.error = T(...(ERR[d.error || 'default'] || ERR.default))
   card.value.loading = false
 }
 
 function retryCard() {
-  if (card.value) runTranslate(card.value.source)
+  if (card.value && !card.value.loading && card.value.source.length <= 1500) runTranslate(card.value.source)
 }
 
 const cardSaved = computed(() => {
   const c = card.value
   if (!c || !c.text) return false
   const k = squash(c.source)
-  return passagesOf(path.value).some((p) => squash(p.text) === k && p.tr === c.text)
+  return passagesOf(path.value).some((p) => squash(p.text) === k && (p.occ || 0) === c.occ && p.tr === c.text)
 })
 
 function saveCard() {
   const c = card.value
   if (!c || !c.text) return
-  addPassage(path.value, title.value, cat.value, c.source, c.occ, c.text)
+  addPassage(path.value, title.value, reader.value?.cat || cat.value, c.source, c.occ, c.text)
   flash(T('原文与译文已收藏', '原文與譯文已收藏'))
   paint()
 }
@@ -257,10 +279,7 @@ function occurrenceOf(text: string, range: Range | null) {
   if (!range) return 0
   const { flat, map } = flatten()
   const k = squash(text)
-  let at = map.findIndex(([node, i]) => {
-    if (node === range.startContainer) return i >= range.startOffset
-    return !!(range.startContainer.compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING)
-  })
+  const at = map.findIndex(([node, i]) => range.comparePoint(node, i) >= 0)
   if (at < 0) return 0
   let occ = 0
   let i = flat.indexOf(k)
@@ -278,7 +297,6 @@ function rangesFor(texts: { id: string; text: string; occ?: number }[]) {
     let at = flat.indexOf(k)
     for (let c = 0; c < (p.occ || 0) && at >= 0; c++) {
       const nx = flat.indexOf(k, at + 1)
-      if (nx < 0) break
       at = nx
     }
     if (at < 0) continue
@@ -322,18 +340,32 @@ onMounted(() => {
   watchScript()
   loadPassages()
   window.addEventListener('dt-reader', onReader)
-  document.addEventListener('selectionchange', later)
-  document.addEventListener('pointerup', later)
+  touchMode = window.matchMedia('(pointer: coarse)').matches
+  document.addEventListener('selectionchange', scheduleCheck)
+  document.addEventListener('pointerup', scheduleCheck)
+  document.addEventListener('pointerdown', onPointerDown)
+  document.addEventListener('touchend', onTouchEnd, { passive: true })
+  document.addEventListener('keyup', onKeyUp)
+  document.addEventListener('contextmenu', scheduleCheck)
+  window.addEventListener('resize', scheduleCheck)
+  window.addEventListener('scroll', scheduleCheck, { passive: true })
   repaintSoon()
   jumpIfAsked()
 })
 onBeforeUnmount(() => {
   window.removeEventListener('dt-reader', onReader)
-  document.removeEventListener('selectionchange', later)
-  document.removeEventListener('pointerup', later)
+  document.removeEventListener('selectionchange', scheduleCheck)
+  document.removeEventListener('pointerup', scheduleCheck)
+  document.removeEventListener('pointerdown', onPointerDown)
+  document.removeEventListener('touchend', onTouchEnd)
+  document.removeEventListener('keyup', onKeyUp)
+  document.removeEventListener('contextmenu', scheduleCheck)
+  window.removeEventListener('resize', scheduleCheck)
+  window.removeEventListener('scroll', scheduleCheck)
+  resetSelection()
 })
 watch(() => route.path, () => { reader.value = null })
-watch(path, () => { btn.value = null; card.value = null; repaintSoon(); setTimeout(jumpIfAsked, 200) })
+watch(path, () => { resetSelection(); card.value = null; repaintSoon(); setTimeout(jumpIfAsked, 200) }, { flush: 'sync' })
 watch(isTrad, () => setTimeout(paint, 300))   // 简繁切换后文字变了，重新找一次
 watch(passages, repaintSoon, { deep: true })
 </script>
@@ -343,6 +375,7 @@ watch(passages, repaintSoon, { deep: true })
     <div
       v-if="btn"
       class="dt-selbtns"
+      :class="{ mobile: btn.mobile }"
       :style="{ top: btn.top + 'px', left: btn.left + 'px' }"
       @pointerdown.prevent
       @mousedown.prevent
@@ -363,7 +396,7 @@ watch(passages, repaintSoon, { deep: true })
         <p class="dt-trsrc dt-bo notranslate" translate="no">{{ card.source }}</p>
         <p v-if="card.loading" class="dt-trwait">{{ T('正在翻译……（长句可能要几十秒，请稍候）', '正在翻譯……（長句可能要幾十秒，請稍候）') }}</p>
         <p v-else-if="card.error" class="dt-trerr">{{ card.error }}
-          <button class="dt-tool dt-retry" type="button" @click="retryCard">{{ T('再试一次', '再試一次') }}</button>
+          <button v-if="card.source.length <= 1500" class="dt-tool dt-retry" type="button" @click="retryCard">{{ T('再试一次', '再試一次') }}</button>
         </p>
         <template v-else>
           <p class="dt-trout">{{ card.text }}</p>

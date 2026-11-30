@@ -152,6 +152,8 @@ async function jump(p: number, i: number) {
     scrollToBlock(i, false)
   } else scrollToBlock(i)
 }
+const readerPath = computed(() => entry.value && typeof location !== 'undefined'
+  ? decodeURIComponent(location.pathname).replace(/\.html$/, '') + `?t=${entry.value.t}&p=${part.value}` : '')
 const onPop = () => load(false)
 
 onMounted(() => { watchScript(); load(false); window.addEventListener('popstate', onPop) })
@@ -204,7 +206,10 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
         <p v-if="sourceNote" class="dt-ql-source-note">{{ display(sourceNote) }}</p>
         <details v-if="header" class="dt-ql-source-details"><summary>{{ T('原始资料标头（TEI）', '原始資料標頭（TEI）') }}</summary><pre translate="no">{{ header }}</pre></details>
       </div>
-      <div class="dt-ql-body" :class="{ dim: loading }">
+      <div class="dt-ql-body" :class="{ dim: loading }"
+        :data-reader-path="readerPath"
+        :data-reader-title="display(entry.title) + (entry.parts.length > 1 ? `（${entry.parts[part - 1]}）` : '')"
+        :data-reader-cat="NAME">
         <template v-for="(b, i) in blocks" :key="part + '-' + i">
           <h2 v-if="b[0] === 'j'" :id="`ql-${i}`" class="dt-ql-juan"><GaijiText :text="display(b[1])" /></h2>
           <h3 v-else-if="b[0] === 'h'" class="dt-ql-h"><GaijiText :text="display(b[1])" /></h3>

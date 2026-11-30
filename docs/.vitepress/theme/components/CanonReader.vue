@@ -59,6 +59,13 @@ function displayRef(label: string) {
   return page ? page[1] : label
 }
 
+const readerMeta = computed(() => entry.value ? {
+  path: typeof location === 'undefined' ? '' : decodeURIComponent(location.pathname).replace(/\.html$/, '') + `?t=${entry.value.t}&p=${part.value}`,
+  title: entry.value.title + (entry.value.parts.length > 1 ? `（${part.value}/${entry.value.parts.length}）` : ''),
+  cat: name.value.zh,
+  src: `/canon/${props.coll}/${entry.value.t}/${part.value}.json`
+} : null)
+
 function readQuery() {
   const q = new URLSearchParams(location.search)
   return { t: q.get('t') || '', p: Math.max(1, parseInt(q.get('p') || '1', 10) || 1) }
@@ -91,12 +98,7 @@ async function load(push = false, t?: string, p?: number) {
     await nextTick()
     setTimeout(markQuery, 60)
     window.dispatchEvent(new CustomEvent('dt-reader', {
-      detail: {
-        path: decodeURIComponent(location.pathname).replace(/\.html$/, '') + `?t=${t}&p=${p}`,
-        title: e.title + (e.parts.length > 1 ? `（${p}/${e.parts.length}）` : ''),
-        cat: name.value.zh,
-        src: `/canon/${props.coll}/${t}/${p}.json`
-      }
+      detail: readerMeta.value
     }))
   } catch (err) {
     error.value = err instanceof Error && err.message === 'entry-not-found'
@@ -176,7 +178,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
         </span>
       </div>
 
-      <div class="dt-reader-body" :class="{ dim: loading }">
+      <div class="dt-reader-body" :class="{ dim: loading }" :data-reader-path="readerMeta?.path" :data-reader-title="readerMeta?.title" :data-reader-cat="readerMeta?.cat" :data-reader-src="readerMeta?.src">
         <!-- 函与叶码用 CSS ::before 显示，不进入选中的文字，翻译和收藏只取经文本身 -->
         <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" lang="bo" :data-f="pa[0]" :data-display-f="displayRef(pa[0])" :title="pa[0]">{{ pa[1] }}</p>
       </div>

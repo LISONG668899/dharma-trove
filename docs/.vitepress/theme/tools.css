@@ -87,11 +87,19 @@ html.dark {
 
 /* ---------- 选中文字后出现的“划线收藏”按钮 ---------- */
 .dt-selbtns {
-  position: absolute;
-  z-index: 60;
+  position: fixed;
+  z-index: 64;
   transform: translateX(-50%);
   display: flex;
   gap: 8px;
+  max-width: calc(100vw - 16px);
+}
+.dt-selbtns.mobile {
+  top: auto !important;
+  bottom: calc(14px + env(safe-area-inset-bottom));
+  left: 50% !important;
+  justify-content: center;
+  width: max-content;
 }
 .dt-selbtn {
   display: inline-flex;

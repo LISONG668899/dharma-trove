@@ -42,15 +42,15 @@ export function normPath(p: string) {
 /** 把文字压成一行、去掉多余空白，用来比对与查找 */
 export const squash = (s: string) => s.replace(/\s+/g, '')
 
-export function findPassage(path: string, text: string) {
+export function findPassage(path: string, text: string, occ = 0) {
   path = normPath(path)
   const k = squash(text)
-  return passages.value.find((p) => p.path === path && squash(p.text) === k)
+  return passages.value.find((p) => p.path === path && squash(p.text) === k && (p.occ || 0) === occ)
 }
 
 export function addPassage(path: string, title: string, cat: string, text: string, occ = 0, tr?: string): Passage {
   path = normPath(path)
-  const old = findPassage(path, text)
+  const old = findPassage(path, text, occ)
   if (old) {
     if (tr && old.tr !== tr) { old.tr = tr; passages.value = [...passages.value]; persist() }
     return old

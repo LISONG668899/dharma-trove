@@ -16,6 +16,7 @@
 // ============================================================
 
 import { readCanonAsset } from '../../lib/canon-r2.js'
+import { isTibetanCanonAsset } from '../../lib/tibetan-collections.js'
 
 const MITRA_URL = 'https://dharmamitra.org/api-search/cat-translate/v1/translate'
 const MITRA_TIMEOUT_MS = 95000   // 长句可能要 60 秒；对方网关 100 秒截断
@@ -125,7 +126,8 @@ export async function onRequestPost({ request, env }) {
   // 核对：所选文字必须出自这一页。
   // 藏文原典的阅读页正文不在网页里，而在 /canon/…/经号/分段.json，这时按 src 核对那个文件。
   const src = String(body?.src || '')
-  const useSrc = /^\/canon\/(kangyur|tengyur|rinchen-terdzod|dam-ngag-dzod|jigme-lingpa|mipham)\/[\w-]+\/\d+\.json$/.test(src)
+  const useSrc = isTibetanCanonAsset(src)
+  if (src && !useSrc) return json({ ok: false, error: 'bad-request' }, 400)
   const sourceURL = new URL(useSrc ? src : p, request.url)
   const pageRes = useSrc
     ? await readCanonAsset(env, sourceURL)
