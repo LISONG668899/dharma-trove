@@ -14,12 +14,15 @@ const COLLS = [
   { key: 'kangyur', zh: '甘珠尔' },
   { key: 'tengyur', zh: '丹珠尔' },
   { key: 'longchenpa', zh: '龙钦巴大师全集' },
+  { key: 'tsele-natsok', zh: '策勒那措让卓全集' },
   { key: 'jigme-lingpa', zh: '晋美林巴全集' },
   { key: 'kagyu-ngag-dzod', zh: '噶举密咒藏' },
   { key: 'dam-ngag-dzod', zh: '珍宝教授藏' },
   { key: 'rinchen-terdzod', zh: '大宝伏藏' },
   { key: 'gyachen-kadzod', zh: '广大教言藏' },
-  { key: 'mipham', zh: '麦彭仁波切全集' }
+  { key: 'mipham', zh: '麦彭仁波切全集' },
+  { key: 'khenpo-ngakchung', zh: '堪布阿琼全集' },
+  { key: 'penor-second', zh: '第二世贝诺法王全集' }
 ] as const
 const NSHARD = 256
 const SPLIT = /[་༌།-༔༁-༊༴༺-༽\s]+/
