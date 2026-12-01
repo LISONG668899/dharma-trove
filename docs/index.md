@@ -3,7 +3,7 @@ layout: home
 hero:
   name: 藏汉佛教精华
   text: DharmaTrove
-  tagline: '<span class="dt-hero-intro">承继利美精神，不拘宗派。<br><span class="dt-hero-line">致力藏汉显密佛法文献的发掘、白话转译与长久保存</span></span><span class="dt-hero-wish">愿正法余晖，于末世愈加灿耀。</span>'
+  tagline: '<span class="dt-hero-intro">承继利美精神，不拘宗派<br><span class="dt-hero-line">致力藏汉显密佛法文献的发掘、白话转译与长久保存</span></span><span class="dt-hero-wish">愿正法余晖，于末世愈加灿耀</span>'
 features:
   - title: 唯识
     link: /唯识/

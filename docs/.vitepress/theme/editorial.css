@@ -8,12 +8,16 @@ html.dark { --dt-editorial-accent: #c1ad84; --dt-nav-hover: rgba(174,189,202,.09
 .VPHome .VPHero .name { width: auto; max-width: none; font-family: "Noto Serif SC","Songti SC",SimSun,serif; font-size: clamp(29px,4vw,42px); font-weight: 600; letter-spacing: .075em; line-height: 1.4; color: var(--dt-editorial-accent) !important; -webkit-text-fill-color: currentColor !important; background: none; text-shadow: none !important; }
 .VPHome .VPHero .text { width: auto; max-width: none; margin-top: 7px; font-size: 13px; letter-spacing: .22em; text-transform: uppercase; font-weight: 400; line-height: 1.6; color: var(--vp-c-text-2); }
 .VPHome .VPHero .tagline { max-width: 540px; margin: 20px auto 0; padding: 0; font-size: 15px; line-height: 1.85; font-weight: 400; color: var(--vp-c-text-2); text-wrap: pretty; }
-.VPHome .VPHero .tagline::before { content: ""; display: block; width: 40px; height: 1px; margin: 0 auto 16px; background: var(--dt-editorial-accent); opacity: .55; }
+/* 名称下方原来的小横线，换成网站的佛陀像：小而淡，作为题名与宗旨之间的分隔 */
+.VPHome .VPHero .tagline::before { content: ""; display: block; width: 46px; height: 46px; margin: 2px auto 22px; background: url("/logo.png") center / contain no-repeat; opacity: .92; }
+html.dark .VPHome .VPHero .tagline::before { opacity: .85; }
 .dt-hero-intro, .dt-hero-wish { display: block; }
+/* 宗旨两行行距稍宽、字距略开，愿文与宗旨之间留出一段呼吸 */
+.dt-hero-intro { line-height: 2.05; letter-spacing: .04em; }
 /* 第二句单独占一行，不折行；手机上按屏宽自动缩小字号，保证放得下 */
 .dt-hero-line { white-space: nowrap; }
-@media (max-width: 639px) { .dt-hero-intro { font-size: min(15px, calc((100vw - 54px) / 23.5)); } }
-.dt-hero-wish { color: var(--dt-editorial-accent); margin-top: 10px; font-size: 14px; }
+@media (max-width: 639px) { .dt-hero-intro { font-size: min(15px, calc((100vw - 54px) / 24.6)); } }
+.dt-hero-wish { color: var(--dt-editorial-accent); margin-top: 18px; font-size: 14px; letter-spacing: .12em; }
 .VPHome .VPFeatures .container { max-width: 1040px; }
 .VPHome .VPFeatures .items { row-gap: 2px; }
 html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
