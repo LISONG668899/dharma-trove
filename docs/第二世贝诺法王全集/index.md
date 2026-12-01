@@ -8,7 +8,7 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">ཐུབ་བསྟན་ཆོས་ཀྱི་གླང་པོའི་གསུང་འབུམ།</p>
 
-第二世贝诺法王（1887—1932），白玉传承的重要上师，法名土登秋吉朗波，其著作保存了本传承的教法与修持教授。 本站收录 6 卷藏文原典，依电子底本卷次及文献编号阅读。选中文本可在线翻译与收藏。
+第二世贝诺法王（1887—1932），即竹旺·仁增巴钦都巴，法名土登秋吉朗波（由堪布阿琼所授），白玉寺第九代法座持有者。其著作保存了白玉传承的教法与修持教授。本站收录6卷，依电子底本卷次及文献编号阅读；选中文本可在线翻译与收藏。
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/第二世贝诺法王全集/read?t=UT21825-001&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>

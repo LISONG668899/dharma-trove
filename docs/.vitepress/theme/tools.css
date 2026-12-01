@@ -384,7 +384,8 @@ html.dark .dt-canon-btn .dt-bo { color: #a8d3ed; }
   color: var(--vp-c-text-3);
   cursor: pointer;
 }
-.dt-trsrc { margin: 0 24px 10px 0; font-size: 18px; line-height: 2; color: var(--vp-c-text-2); }
+/* 2026-12-01 窗口里的藏文原文缩小两号（18px→15px），中文译文字号不变 */
+.dt-trsrc { margin: 0 24px 10px 0; font-size: 15px; line-height: 1.95; color: var(--vp-c-text-2); }
 .dt-trout { margin: 0 0 10px; padding-left: 12px; border-left: 3px solid var(--dt-gold-strong); font-size: 16px; line-height: 1.85; color: var(--vp-c-text-1); white-space: pre-wrap; }
 .dt-trwait, .dt-trerr { margin: 4px 0 6px; font-size: 14px; color: var(--vp-c-text-2); }
 .dt-trerr { color: #b54a3c; }
@@ -869,3 +870,53 @@ html.dark .VPHome .VPFeatures .item .VPFeature.link:hover {
 .vp-doc details.dt-collection-source { display: block; border: 0; border-top: 1px solid var(--vp-c-divider); border-radius: 0; margin: 24px 0 8px; padding: 8px 0 0; font-size: 12px; }
 .vp-doc details.dt-collection-source > summary { cursor: pointer; color: var(--vp-c-text-2); font-weight: 400; }
 .vp-doc details.dt-collection-source[open] > .dt-source-links { padding: 8px 0 2px 14px; }
+
+/* 2026-12-01 首页莲花、经函，导航栏左上角与页脚的佛陀像，都和题名下的佛像一样慢慢放光。
+   莲花和经函是遮罩图形，投影会被遮罩裁掉，所以另用 ::before 在图形背后铺一团柔和的光晕，
+   一呼一吸约 7 秒；各格错开起步，光像水波一样缓缓走过整片目录。 */
+.VPHome .VPFeatures .item .VPFeature .box { position: relative; isolation: isolate; }
+.VPHome .VPFeatures .item .VPFeature .box::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  bottom: -4px;
+  width: 118px;
+  height: 52px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(232, 183, 76, .42) 0%, rgba(240, 200, 110, .18) 42%, rgba(240, 200, 110, 0) 72%);
+  opacity: 0;
+  pointer-events: none;
+  animation: dt-home-halo 7s ease-in-out infinite;
+}
+.VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .box::before { width: 122px; height: 40px; bottom: -2px; }
+html.dark .VPHome .VPFeatures .item .VPFeature .box::before {
+  background: radial-gradient(ellipse at center, rgba(255, 210, 120, .40) 0%, rgba(255, 215, 130, .16) 42%, rgba(255, 215, 130, 0) 72%);
+}
+.VPHome .VPFeatures .item .VPFeature .box::after { animation: dt-home-shine 7s ease-in-out infinite; }
+@keyframes dt-home-halo { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+@keyframes dt-home-shine { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.18) saturate(1.1); } }
+.VPHome .VPFeatures .item:nth-child(6n+2) .VPFeature .box::before,
+.VPHome .VPFeatures .item:nth-child(6n+2) .VPFeature .box::after { animation-delay: -1.2s; }
+.VPHome .VPFeatures .item:nth-child(6n+3) .VPFeature .box::before,
+.VPHome .VPFeatures .item:nth-child(6n+3) .VPFeature .box::after { animation-delay: -2.4s; }
+.VPHome .VPFeatures .item:nth-child(6n+4) .VPFeature .box::before,
+.VPHome .VPFeatures .item:nth-child(6n+4) .VPFeature .box::after { animation-delay: -3.6s; }
+.VPHome .VPFeatures .item:nth-child(6n+5) .VPFeature .box::before,
+.VPHome .VPFeatures .item:nth-child(6n+5) .VPFeature .box::after { animation-delay: -4.8s; }
+.VPHome .VPFeatures .item:nth-child(6n) .VPFeature .box::before,
+.VPHome .VPFeatures .item:nth-child(6n) .VPFeature .box::after { animation-delay: -6s; }
+
+/* 左上角与页脚的佛陀像：与首页题名下的佛像同一节奏 */
+.VPNavBarTitle .logo,
+.VPFooter .container::before { animation: dt-buddha-glow 7s ease-in-out infinite; will-change: filter; }
+html.dark .VPNavBarTitle .logo,
+html.dark .VPFooter .container::before { animation-name: dt-buddha-glow-dark; }
+
+@media (prefers-reduced-motion: reduce) {
+  .VPHome .VPFeatures .item .VPFeature .box::before,
+  .VPHome .VPFeatures .item .VPFeature .box::after,
+  .VPNavBarTitle .logo,
+  .VPFooter .container::before { animation: none; }
+}

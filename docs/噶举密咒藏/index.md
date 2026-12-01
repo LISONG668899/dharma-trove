@@ -8,7 +8,7 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">བཀའ་བརྒྱུད་སྔགས་མཛོད།</p>
 
-蒋贡康楚《五大宝藏》之一，汇集噶举传承密续、灌顶、修法仪轨及相关教授。本站采用 BDRC W3CN3118 的五卷藏文版本。选中文本可在线翻译与收藏。OCR 转录本尚待校勘。
+蒋贡康楚·罗卓泰耶（1813—1899）《五大宝藏》之一，汇集玛尔巴噶举所传喜金刚、胜乐、密集、大幻化网、四座等主要密续的灌顶、修法仪轨与相关教授，保存了玛尔巴、俄巴一系的新译密法。本站采用 BDRC W3CN3118 的五卷本。选中文本可在线翻译与收藏。OCR 转录本尚待校勘。
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/噶举密咒藏/read?t=I3CN3130&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>

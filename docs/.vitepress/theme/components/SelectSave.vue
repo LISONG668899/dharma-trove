@@ -108,7 +108,9 @@ function check() {
   const mobile = touchMode || window.matchMedia('(pointer: coarse)').matches || window.innerWidth <= 639
   const width = bo ? 255 : 132
   const left = Math.max(width / 2 + 8, Math.min(rect.left + rect.width / 2, window.innerWidth - width / 2 - 8))
-  const top = Math.max(8, Math.min(rect.bottom + 10, window.innerHeight - 54))
+  // 按钮放在选区正中（上下、左右都居中），不放在选区下方，免得被浏览器自带的翻译小窗挡住
+  const BTN_H = 36
+  const top = Math.max(8, Math.min(rect.top + rect.height / 2 - BTN_H / 2, window.innerHeight - BTN_H - 8))
   const matching = passagesOf(path.value).filter(p => squash(p.text) === squash(text))
   const occ = matching.length ? occurrenceOf(text, expanded) : 0
   const existing = matching.find(p => (p.occ || 0) === occ)?.id || null
@@ -145,7 +147,21 @@ function onClick() {
 }
 
 /* ---------- 藏文选段机器翻译 ---------- */
-const card = ref<{ source: string; text: string; loading: boolean; error: string; occ: number } | null>(null)
+const card = ref<{ source: string; text: string; loading: boolean; error: string; occ: number; top: number | null } | null>(null)
+// 翻译窗口的顶边与划线起点同高；太靠下时上移，保证窗口至少有一段可读的高度
+function cardTopOf(range: Range | null) {
+  if (!range) return null
+  const rects = range.getClientRects()
+  const first = rects.length ? rects[0] : range.getBoundingClientRect()
+  if (!first || (!first.width && !first.height)) return null
+  const minRoom = Math.min(280, window.innerHeight * 0.5)
+  return Math.round(Math.max(8, Math.min(first.top, window.innerHeight - minRoom - 8)))
+}
+const cardStyle = computed(() => {
+  const t = card.value?.top
+  if (t == null) return {}
+  return { top: t + 'px', bottom: 'auto', maxHeight: `calc(100vh - ${t + 16}px)` }
+})
 const copied = ref(false)
 const ERR: Record<string, [string, string]> = {
   'too-long': ['选得太长了，请少选一些（1500 字符以内）', '選得太長了，請少選一些（1500 字元以內）'],
@@ -161,9 +177,10 @@ async function translate() {
   const text = picked
   const range = pickedRange
   const occ = occurrenceOf(text, range)
+  const top = cardTopOf(range)
   resetSelection()
   if (!text) return
-  card.value = { source: text, text: '', loading: true, error: '', occ }
+  card.value = { source: text, text: '', loading: true, error: '', occ, top }
   copied.value = false
   // The original text in the result is the automatically expanded unit.
   // Clearing the OS selection avoids its native menu covering the translation.
@@ -394,7 +411,7 @@ watch(passages, repaintSoon, { deep: true })
     </div>
 
     <transition name="dt-fade">
-      <section v-if="card" class="dt-trcard" role="dialog" :aria-label="T('机器翻译', '機器翻譯')">
+      <section v-if="card" class="dt-trcard" :style="cardStyle" role="dialog" :aria-label="T('机器翻译', '機器翻譯')">
         <button class="dt-trclose" type="button" :aria-label="T('关闭', '關閉')" @click="closeCard">×</button>
         <p class="dt-trsrc dt-bo notranslate" translate="no">{{ card.source }}</p>
         <p v-if="card.loading" class="dt-trwait">{{ T('正在翻译……（长句可能要几十秒，请稍候）', '正在翻譯……（長句可能要幾十秒，請稍候）') }}</p>

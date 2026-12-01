@@ -8,7 +8,7 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">ཇོ་ནང་རྗེ་བཙུན་ཏཱ་ར་ནཱ་ཐའི་གསུང་འབུམ།</p>
 
-多罗那他尊者（1575—1634）是觉囊派重要论师，著作涵盖他空中观、佛教史、时轮及显密修学。本站收录2008年北京校勘本45卷藏文原典。依原卷次阅读，选中文本可在线翻译与收藏。
+多罗那他尊者（1575—1634），名衮噶宁波，觉囊派最重要的上师，弘扬他空中观与时轮金刚，著有《印度佛教史》《七系付法传》等，晚年远赴喀尔喀蒙古弘法，圆寂于当地。全集涵盖他空见、时轮、显密修法、佛教史及传记等。本站收录2008年北京校勘本45卷，依原卷次阅读；选中文本可在线翻译与收藏。
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/多罗那他全集/read?t=UT1PD45495-001&amp;p=1"><span class="dt-bo">པོད་༡།</span><span class="dt-sec-zh">第 1 卷</span></a>
