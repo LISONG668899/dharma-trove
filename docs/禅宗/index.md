@@ -13,106 +13,106 @@ title: 禅宗
   <li><a href="/禅宗/六祖坛经（敦煌本）">六祖坛经（敦煌本）</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/禅宗/雍正御制重刊宗镜录序">雍正《御制重刊宗镜录序》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/宗镜录自序">永明延寿《宗镜录》自序</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第一">永明延寿《宗镜录》卷第一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二">永明延寿《宗镜录》卷第二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三">永明延寿《宗镜录》卷第三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四">永明延寿《宗镜录》卷第四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五">永明延寿《宗镜录》卷第五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六">永明延寿《宗镜录》卷第六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七">永明延寿《宗镜录》卷第七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八">永明延寿《宗镜录》卷第八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九">永明延寿《宗镜录》卷第九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十">永明延寿《宗镜录》卷第十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十一">永明延寿《宗镜录》卷第十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十二">永明延寿《宗镜录》卷第十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十三">永明延寿《宗镜录》卷第十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十四">永明延寿《宗镜录》卷第十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十五">永明延寿《宗镜录》卷第十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十六">永明延寿《宗镜录》卷第十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十七">永明延寿《宗镜录》卷第十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十八">永明延寿《宗镜录》卷第十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第十九">永明延寿《宗镜录》卷第十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十">永明延寿《宗镜录》卷第二十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十一">永明延寿《宗镜录》卷第二十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十二">永明延寿《宗镜录》卷第二十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十三">永明延寿《宗镜录》卷第二十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十四">永明延寿《宗镜录》卷第二十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十五">永明延寿《宗镜录》卷第二十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十六">永明延寿《宗镜录》卷第二十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十七">永明延寿《宗镜录》卷第二十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十八">永明延寿《宗镜录》卷第二十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第二十九">永明延寿《宗镜录》卷第二十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十">永明延寿《宗镜录》卷第三十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十一">永明延寿《宗镜录》卷第三十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十二">永明延寿《宗镜录》卷第三十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十三">永明延寿《宗镜录》卷第三十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十四">永明延寿《宗镜录》卷第三十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十五">永明延寿《宗镜录》卷第三十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十六">永明延寿《宗镜录》卷第三十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十七">永明延寿《宗镜录》卷第三十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十八">永明延寿《宗镜录》卷第三十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第三十九">永明延寿《宗镜录》卷第三十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十">永明延寿《宗镜录》卷第四十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十一">永明延寿《宗镜录》卷第四十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十二">永明延寿《宗镜录》卷第四十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十三">永明延寿《宗镜录》卷第四十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十四">永明延寿《宗镜录》卷第四十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十五">永明延寿《宗镜录》卷第四十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十六">永明延寿《宗镜录》卷第四十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十七">永明延寿《宗镜录》卷第四十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十八">永明延寿《宗镜录》卷第四十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第四十九">永明延寿《宗镜录》卷第四十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十">永明延寿《宗镜录》卷第五十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十一">永明延寿《宗镜录》卷第五十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十二">永明延寿《宗镜录》卷第五十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十三">永明延寿《宗镜录》卷第五十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十四">永明延寿《宗镜录》卷第五十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十五">永明延寿《宗镜录》卷第五十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十六">永明延寿《宗镜录》卷第五十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十七">永明延寿《宗镜录》卷第五十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十八">永明延寿《宗镜录》卷第五十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第五十九">永明延寿《宗镜录》卷第五十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十">永明延寿《宗镜录》卷第六十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十一">永明延寿《宗镜录》卷第六十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十二">永明延寿《宗镜录》卷第六十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十三">永明延寿《宗镜录》卷第六十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十四">永明延寿《宗镜录》卷第六十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十五">永明延寿《宗镜录》卷第六十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十六">永明延寿《宗镜录》卷第六十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十七">永明延寿《宗镜录》卷第六十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十八">永明延寿《宗镜录》卷第六十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第六十九">永明延寿《宗镜录》卷第六十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十">永明延寿《宗镜录》卷第七十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十一">永明延寿《宗镜录》卷第七十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十二">永明延寿《宗镜录》卷第七十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十三">永明延寿《宗镜录》卷第七十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十四">永明延寿《宗镜录》卷第七十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十五">永明延寿《宗镜录》卷第七十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十六">永明延寿《宗镜录》卷第七十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十七">永明延寿《宗镜录》卷第七十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十八">永明延寿《宗镜录》卷第七十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第七十九">永明延寿《宗镜录》卷第七十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十">永明延寿《宗镜录》卷第八十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十一">永明延寿《宗镜录》卷第八十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十二">永明延寿《宗镜录》卷第八十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十三">永明延寿《宗镜录》卷第八十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十四">永明延寿《宗镜录》卷第八十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十五">永明延寿《宗镜录》卷第八十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十六">永明延寿《宗镜录》卷第八十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十七">永明延寿《宗镜录》卷第八十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十八">永明延寿《宗镜录》卷第八十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第八十九">永明延寿《宗镜录》卷第八十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十">永明延寿《宗镜录》卷第九十</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十一">永明延寿《宗镜录》卷第九十一</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十二">永明延寿《宗镜录》卷第九十二</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十三">永明延寿《宗镜录》卷第九十三</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十四">永明延寿《宗镜录》卷第九十四</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十五">永明延寿《宗镜录》卷第九十五</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十六">永明延寿《宗镜录》卷第九十六</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十七">永明延寿《宗镜录》卷第九十七</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十八">永明延寿《宗镜录》卷第九十八</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第九十九">永明延寿《宗镜录》卷第九十九</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/宗镜录卷第一百">永明延寿《宗镜录》卷第一百</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第一">永明延寿《宗镜录》卷第一　标宗立旨，举一心为宗</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二">永明延寿《宗镜录》卷第二　一心为宗的缘起与五种殊胜</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三">永明延寿《宗镜录》卷第三　宗通说通与真妄二心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四">永明延寿《宗镜录》卷第四　心法四义与五种心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五">永明延寿《宗镜录》卷第五　真妄随缘，空有皆是假说</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六">永明延寿《宗镜录》卷第六　道非心测：非空非有的真心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七">永明延寿《宗镜录》卷第七　真心不迁与诸法无性</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八">永明延寿《宗镜录》卷第八　性相二宗与空有中道</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九">永明延寿《宗镜录》卷第九　唯心诀要：一心能成能坏</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十">永明延寿《宗镜录》卷第十　十玄缘起与心镜四义</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十一">永明延寿《宗镜录》卷第十一　万法归心与真如空不空</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十二">永明延寿《宗镜录》卷第十二　名相假立与理事无碍</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十三">永明延寿《宗镜录》卷第十三　周遍含容观与一念成佛</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十四">永明延寿《宗镜录》卷第十四　众生本具佛智与如来藏</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十五">永明延寿《宗镜录》卷第十五　凡圣神通与先悟后修</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十六">永明延寿《宗镜录》卷第十六　即心成佛与佛身十义</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十七">永明延寿《宗镜录》卷第十七　念佛往生与性具善恶</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十八">永明延寿《宗镜录》卷第十八　海印三昧与业果顿断</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第十九">永明延寿《宗镜录》卷第十九　众生界即如来界</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十">永明延寿《宗镜录》卷第二十　迷悟根源与佛性常住</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十一">永明延寿《宗镜录》卷第二十一　身土唯心与心净土净</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十二">永明延寿《宗镜录》卷第二十二　法身相好与无修真证</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十三">永明延寿《宗镜录》卷第二十三　即心成佛与十乘观法</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十四">永明延寿《宗镜录》卷第二十四　因隐果显：见佛不离自心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十五">永明延寿《宗镜录》卷第二十五　诸经同指一心，即心即佛</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十六">永明延寿《宗镜录》卷第二十六　断疑生信与一心统摄诸法</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十七">永明延寿《宗镜录》卷第二十七　道品神通皆从心起</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十八">永明延寿《宗镜录》卷第二十八　华严十玄门广释</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第二十九">永明延寿《宗镜录》卷第二十九　法轮常转与唯心说法</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十">永明延寿《宗镜录》卷第三十　观心报恩与六度一心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十一">永明延寿《宗镜录》卷第三十一　一百句解脱与圆顿教门</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十二">永明延寿《宗镜录》卷第三十二　绝待真理与一心纲骨</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十三">永明延寿《宗镜录》卷第三十三　物不迁与唯识究竟</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十四">永明延寿《宗镜录》卷第三十四　如来藏与三宗和会</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十五">永明延寿《宗镜录》卷第三十五　一心流出五教八教</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十六">永明延寿《宗镜录》卷第三十六　顿悟渐修与般若无知</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十七">永明延寿《宗镜录》卷第三十七　六即观心与一真法界</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十八">永明延寿《宗镜录》卷第三十八　得而无得与华严法界缘起</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第三十九">永明延寿《宗镜录》卷第三十九　四念处与四荣四枯</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十">永明延寿《宗镜录》卷第四十　以用验体与先悟后修</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十一">永明延寿《宗镜录》卷第四十一　忘知入宗与信入宗镜</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十二">永明延寿《宗镜录》卷第四十二　圆教因果与生死八苦</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十三">永明延寿《宗镜录》卷第四十三　闻慧修死想与破任缘</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十四">永明延寿《宗镜录》卷第四十四　根性圆通与止观安心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十五">永明延寿《宗镜录》卷第四十五　定慧无碍与性相兼通</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十六">永明延寿《宗镜录》卷第四十六　辨唯识四种谬执</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十七">永明延寿《宗镜录》卷第四十七　第八识的建立与三能变</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十八">永明延寿《宗镜录》卷第四十八　种子与熏习</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第四十九">永明延寿《宗镜录》卷第四十九　第八识的执受与三量</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十">永明延寿《宗镜录》卷第五十　阿赖耶识的真妄二义</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十一">永明延寿《宗镜录》卷第五十一　名相无性与始觉本觉</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十二">永明延寿《宗镜录》卷第五十二　第七末那识</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十三">永明延寿《宗镜录》卷第五十三　前六识与五根</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十四">永明延寿《宗镜录》卷第五十四　根境识和合与见性</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十五">永明延寿《宗镜录》卷第五十五　第六意识与五位无心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十六">永明延寿《宗镜录》卷第五十六　八识九识与十一种识</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十七">永明延寿《宗镜录》卷第五十七　一心体用与三细六粗</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十八">永明延寿《宗镜录》卷第五十八　心所烦恼与无明根本</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第五十九">永明延寿《宗镜录》卷第五十九　心王心所与五位百法</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十">永明延寿《宗镜录》卷第六十　三性三无性</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十一">永明延寿《宗镜录》卷第六十一　四分义</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十二">永明延寿《宗镜录》卷第六十二　万法唯心所现与八识非一非异</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十三">永明延寿《宗镜录》卷第六十三　唯识释难：梦、鬼、地狱三喻</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十四">永明延寿《宗镜录》卷第六十四　唯识释难：梦觉与他心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十五">永明延寿《宗镜录》卷第六十五　圣凡知见与我法二执</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十六">永明延寿《宗镜录》卷第六十六　人法二空</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十七">永明延寿《宗镜录》卷第六十七　微细法执与真我无我</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十八">永明延寿《宗镜录》卷第六十八　三类境与三世唯心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第六十九">永明延寿《宗镜录》卷第六十九　五蕴、十二处、十八界</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十">永明延寿《宗镜录》卷第七十　蕴处界开合与唯识</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十一">永明延寿《宗镜录》卷第七十一　所缘缘与六因四缘</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十二">永明延寿《宗镜录》卷第七十二　十五依处与因依</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十三">永明延寿《宗镜录》卷第七十三　八识造业与两种生死</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十四">永明延寿《宗镜录》卷第七十四　惑业润生与中有</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十五">永明延寿《宗镜录》卷第七十五　总报别报与识的迁徙</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十六">永明延寿《宗镜录》卷第七十六　顿悟解脱与断惑离魔</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十七">永明延寿《宗镜录》卷第七十七　一念具足十二因缘</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十八">永明延寿《宗镜录》卷第七十八　真如随缘与唯识三相</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第七十九">永明延寿《宗镜录》卷第七十九　万法唯名与真阿兰若</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十">永明延寿《宗镜录》卷第八十　诸法如化与佛性</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十一">永明延寿《宗镜录》卷第八十一　禅定为枢要与修止之法</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十二">永明延寿《宗镜录》卷第八十二　一心三止三观</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十三">永明延寿《宗镜录》卷第八十三　一心二门</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十四">永明延寿《宗镜录》卷第八十四　破三假，入空观</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十五">永明延寿《宗镜录》卷第八十五　业果唯心，如梦如幻</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十六">永明延寿《宗镜录》卷第八十六　十如是与唯识修证</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十七">永明延寿《宗镜录》卷第八十七　圆教四门与唯识五位</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十八">永明延寿《宗镜录》卷第八十八　无分别智与圆教位次</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第八十九">永明延寿《宗镜录》卷第八十九　佛三身与佛寿国土</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十">永明延寿《宗镜录》卷第九十　涅槃与三德</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十一">永明延寿《宗镜录》卷第九十一　应化身与五身</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十二">永明延寿《宗镜录》卷第九十二　圣凡知见与离微体用</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十三">永明延寿《宗镜录》卷第九十三　信谤果报与真如回向</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十四">永明延寿《宗镜录》卷第九十四　引证章：诸大乘经印证一心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十五">永明延寿《宗镜录》卷第九十五　引证章：诸经印证一心（续）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十六">永明延寿《宗镜录》卷第九十六　引证章：诸经印证一心（三）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十七">永明延寿《宗镜录》卷第九十七　引证章：七佛与历代祖师传法偈</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十八">永明延寿《宗镜录》卷第九十八　引证章：历代祖师印心语</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第九十九">永明延寿《宗镜录》卷第九十九　引证章：诸论印证一心</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/宗镜录卷第一百">永明延寿《宗镜录》卷第一百　引证章：诸贤著述印证一心</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/千年迷雾一朝散——《宗镜录》校订者法涌禅师考">《宗镜录》校订者法涌禅师考</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/唯心诀（上）">永明延寿《唯心诀》（上）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/唯心诀（中）">永明延寿《唯心诀》（中）</a><span class="dt-article-date">2026-10-31</span></li>
