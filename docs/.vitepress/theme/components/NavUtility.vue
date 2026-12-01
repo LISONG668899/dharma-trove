@@ -1,0 +1,15 @@
+<script setup lang="ts">
+import { useData, withBase } from 'vitepress'
+defineProps<{ kind: 'about' | 'appearance' }>()
+const { isDark } = useData()
+</script>
+<template>
+  <a v-if="kind === 'about'" class="dt-nav-action dt-about" :href="withBase('/about')" title="关于我们" aria-label="关于我们">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+    <span>关于我们</span>
+  </a>
+  <button v-else class="dt-nav-action dt-appearance" :title="isDark ? '切换浅色模式' : '切换深色模式'" :aria-label="isDark ? '切换浅色模式' : '切换深色模式'" :aria-pressed="isDark" @click="isDark = !isDark">
+    <svg v-if="isDark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.2A9 9 0 0 1 8.8 3.5 9 9 0 1 0 20.5 15.2Z"/></svg>
+  </button>
+</template>

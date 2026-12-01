@@ -81,7 +81,7 @@ onMounted(async () => {
 </script>
 
 <template>
-  <button class="script-toggle" @click="toggle" :aria-pressed="isTraditional">
+  <button class="script-toggle" data-script-managed @click="toggle" :aria-pressed="isTraditional" :title="isTraditional ? '切换为简体' : '切换为繁體'" :aria-label="isTraditional ? '切换为简体' : '切换为繁體'">
     {{ isTraditional ? '简体' : '繁體' }}
   </button>
 </template>

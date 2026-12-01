@@ -1,0 +1,56 @@
+/* 佛典扉页、阅读导航与目录：独立覆盖层，不修改正文或经目数据。 */
+:root { --dt-editorial-accent: #89652d; --dt-nav-hover: rgba(137,101,45,.09); }
+html.dark { --dt-editorial-accent: #c1ad84; --dt-nav-hover: rgba(174,189,202,.09); --vp-c-text-1: #b6c3ce; --vp-c-text-2: #a0b1bf; --vp-c-text-3: #889dad; --vp-c-brand-1: #a9c5d7; }
+.VPHome .VPHero { padding: calc(var(--vp-nav-height) + 30px) 24px 24px; }
+.VPHome .VPHero .container { display: block; text-align: center; }
+.VPHome .VPHero .main { width: 100%; max-width: 720px; margin-inline: auto; }
+.VPHome .VPHero .heading { align-items: center; }
+.VPHome .VPHero .name { width: auto; max-width: none; font-family: "Noto Serif SC","Songti SC",SimSun,serif; font-size: clamp(29px,4vw,42px); font-weight: 600; letter-spacing: .075em; line-height: 1.4; color: var(--dt-editorial-accent) !important; -webkit-text-fill-color: currentColor !important; background: none; text-shadow: none !important; }
+.VPHome .VPHero .text { width: auto; max-width: none; margin-top: 7px; font-size: 13px; letter-spacing: .22em; text-transform: uppercase; font-weight: 400; line-height: 1.6; color: var(--vp-c-text-2); }
+.VPHome .VPHero .tagline { max-width: 540px; margin: 20px auto 0; padding: 0; font-size: 15px; line-height: 1.85; font-weight: 400; color: var(--vp-c-text-2); text-wrap: pretty; }
+.VPHome .VPHero .tagline::before { content: ""; display: block; width: 40px; height: 1px; margin: 0 auto 16px; background: var(--dt-editorial-accent); opacity: .55; }
+.dt-hero-intro, .dt-hero-wish { display: block; }
+.dt-hero-wish { color: var(--dt-editorial-accent); margin-top: 10px; font-size: 14px; }
+.VPHome .VPFeatures .container { max-width: 1040px; }
+.VPHome .VPFeatures .items { row-gap: 2px; }
+html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
+@media (min-width: 640px) { .VPHome .VPHero { padding: calc(var(--vp-nav-height) + 43px) 32px 30px; } .VPHome .VPHero .tagline { font-size: 16px; } }
+@media (min-width: 960px) { .VPHome .VPHero { padding: calc(var(--vp-nav-height) + 52px) 48px 34px; } }
+@media (min-width: 768px) { .VPHome .VPFeatures .container .items .item { flex: 0 0 25% !important; width: 25% !important; } .VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .title .dt-bo { font-size: clamp(15px,1.7vw,19px); } }
+@media (min-width: 768px) and (max-width: 959px) { .VPHome .VPFeatures .container .items .item:has(.dt-bo) { flex-basis: 50% !important; width: 50% !important; } }
+.VPNavBar .appearance, .VPNavBar .extra, .VPNavBar .hamburger { display: none !important; }
+.VPNavBar .content-body { gap: 4px; }
+.VPNavBar .VPNavBarSearch { flex: 0 0 auto; padding: 0; }
+.VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { display: inline-flex; justify-content: center; align-items: center; gap: 6px; min-width: 44px; height: 44px; padding: 0 10px; margin: 0; border: 0; border-radius: 8px; color: var(--vp-c-text-1); background: transparent; font-size: 14px; font-weight: 400; text-decoration: none; box-shadow: none; }
+.VPNavBar .dt-nav-action svg { width: 20px; height: 20px; }
+.VPNavBar .dt-navsave .dt-ico { width: 20px; height: 20px; }
+.VPNavBar .DocSearch-Button .DocSearch-Search-Icon { width: 19px; height: 19px; margin: 0; top: 0; }
+.VPNavBar .DocSearch-Button-Keys { display: none; }
+.VPNavBar .DocSearch-Button-Placeholder { padding: 0; margin: 0 0 0 6px; color: inherit; font-weight: 400; font-size: 14px; }
+.VPNavBar :is(.dt-nav-action,.script-toggle,.dt-navsave,.DocSearch-Button):hover, .VPNavBar .dt-navsave.on { background: var(--dt-nav-hover); color: var(--dt-editorial-accent); }
+.VPNavBar :is(.dt-nav-action,.script-toggle,.dt-navsave,.DocSearch-Button):focus-visible, .dt-reader-top:focus-visible { outline: 2px solid var(--dt-editorial-accent); outline-offset: 2px; }
+.VPNavBar .dt-badge { top: 3px; right: 3px; background: var(--dt-editorial-accent); color: var(--vp-c-bg); }
+@media (max-width: 767px) {
+  .VPNavBar .wrapper { padding-inline: 10px; }
+  .VPNavBar .content-body { gap: 0; }
+  .VPNavBar .dt-about span, .VPNavBar .dt-navsave-txt, .VPNavBar .DocSearch-Button-Placeholder { display: none !important; }
+  .VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { padding: 0 8px; }
+  .VPNavBarTitle .logo { width: 36px !important; height: 36px !important; margin-right: 4px; }
+  .VPNavBarTitle .title { font-size: 14px; }
+}
+@media (max-width: 415px) { .VPNavBarTitle .title > span { display: none; } }
+.VPLocalNav.empty { display: none !important; }
+.VPLocalNav .container { justify-content: flex-start; }
+.vp-doc ul.dt-article-list { list-style: none; padding: 0; margin-top: 16px; }
+.vp-doc .dt-article-list li { margin: 0; padding: 0; border-bottom: 1px solid var(--vp-c-divider); }
+.vp-doc .dt-article-list a { display: block; padding: 13px 0; line-height: 1.75; text-decoration: none; }
+.vp-doc .dt-article-list .dt-article-date { display: none; }
+.dt-reader-top { position: fixed; z-index: 25; right: calc(16px + env(safe-area-inset-right,0px)); bottom: calc(20px + env(safe-area-inset-bottom,0px)); display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--vp-c-divider); border-radius: 50%; background: var(--vp-c-bg-elv); color: var(--dt-editorial-accent); box-shadow: 0 2px 12px rgba(0,0,0,.12); cursor: pointer; }
+.dt-reader-top svg { width: 22px; height: 22px; }
+body:has(.dt-selbtns, [role="dialog"], .dt-trans-panel, .dt-tr-panel) .dt-reader-top { visibility: hidden; pointer-events: none; }
+@media (min-width: 960px) { .dt-reader-top { right: 30px; bottom: 30px; } }
+@media (prefers-reduced-motion: reduce) { .dt-reader-top { transition: none !important; } }
+
+/* Keep the two Chinese canons together on medium-width displays. */
+@media (min-width: 768px) and (max-width: 959px) { .VPHome .VPFeatures .container .items .item:has(.dt-feat-han) { flex-basis: 50% !important; width: 50% !important; } }
+@media (max-width: 350px) { .VPNavBar .wrapper { padding-inline: 5px; } .VPNavBar .content-body { gap: 0; } }

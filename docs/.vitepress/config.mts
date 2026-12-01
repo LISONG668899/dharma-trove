@@ -43,38 +43,13 @@ export default defineConfig({
     // 导航栏左上角 Logo
     logo: '/logo.png',
 
-    // 导航栏顺序：关于我们排最前，综合排最后，中间按内容体系排列
-    nav: [
-      { text: '首页', link: '/' },
-      { text: '关于我们', link: '/about' },
-      { text: '唯识', link: '/唯识/' },
-      { text: '中观', link: '/中观/' },
-      { text: '华严', link: '/华严/' },
-      { text: '禅宗', link: '/禅宗/' },
-      { text: '净土', link: '/净土/' },
-      { text: '大手印', link: '/大手印/' },
-      { text: '大圆满', link: '/大圆满/' },
-      { text: '综合', link: '/综合/' }
-    ],
-
-    sidebar: {
-      '/唯识/': [{ text: '唯识', link: '/唯识/' }],
-      '/中观/': [{ text: '中观', link: '/中观/' }],
-      '/华严/': [{ text: '华严', link: '/华严/' }],
-      '/禅宗/': [{ text: '禅宗', link: '/禅宗/' }],
-      '/净土/': [{ text: '净土', link: '/净土/' }],
-      '/大手印/': [{ text: '大手印', link: '/大手印/' }],
-      '/大圆满/': [{ text: '大圆满', link: '/大圆满/' }],
-      '/综合/': [{ text: '综合', link: '/综合/' }],
-      '/甘珠尔/': [{ text: '甘珠尔', link: '/甘珠尔/' }],
-      '/丹珠尔/': [{ text: '丹珠尔', link: '/丹珠尔/' }],
-      '/乾隆大藏经/': [{ text: '乾隆大藏经', link: '/乾隆大藏经/' }],
-      '/嘉兴藏/': [{ text: '嘉兴大藏经', link: '/嘉兴藏/' }],
-      '/大宝伏藏/': [{ text: '大宝伏藏', link: '/大宝伏藏/' }],
-      '/珍宝教授藏/': [{ text: '珍宝教授藏', link: '/珍宝教授藏/' }],
-      '/晋美林巴全集/': [{ text: '晋美林巴全集', link: '/晋美林巴全集/' }],
-      '/麦彭仁波切全集/': [{ text: '麦彭仁波切全集', link: '/麦彭仁波切全集/' }]
-    },
+    // 首页承担佛典分类导航；全站仅保留必要工具。
+    nav: [],
+    sidebar: false,
+    sidebarMenuLabel: '目录',
+    returnToTopLabel: '返回顶部',
+    darkModeSwitchTitle: '切换深色模式',
+    lightModeSwitchTitle: '切换浅色模式',
 
     footer: {
       message: '藏汉佛教精华 · DharmaTrove',
