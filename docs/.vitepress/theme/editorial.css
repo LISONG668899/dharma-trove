@@ -10,6 +10,9 @@ html.dark { --dt-editorial-accent: #c1ad84; --dt-nav-hover: rgba(174,189,202,.09
 .VPHome .VPHero .tagline { max-width: 540px; margin: 20px auto 0; padding: 0; font-size: 15px; line-height: 1.85; font-weight: 400; color: var(--vp-c-text-2); text-wrap: pretty; }
 .VPHome .VPHero .tagline::before { content: ""; display: block; width: 40px; height: 1px; margin: 0 auto 16px; background: var(--dt-editorial-accent); opacity: .55; }
 .dt-hero-intro, .dt-hero-wish { display: block; }
+/* 第二句单独占一行，不折行；手机上按屏宽自动缩小字号，保证放得下 */
+.dt-hero-line { white-space: nowrap; }
+@media (max-width: 639px) { .dt-hero-intro { font-size: min(15px, calc((100vw - 54px) / 23.5)); } }
 .dt-hero-wish { color: var(--dt-editorial-accent); margin-top: 10px; font-size: 14px; }
 .VPHome .VPFeatures .container { max-width: 1040px; }
 .VPHome .VPFeatures .items { row-gap: 2px; }
