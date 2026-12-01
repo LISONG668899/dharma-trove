@@ -9,8 +9,35 @@ title: 禅宗
   写法：<li><a href="/禅宗/文件名">文章标题</a><span class="dt-article-date">2026-08-26</span></li>
 -->
 
+## 隋唐禅门
+
 <ul class="dt-article-list">
+  <li><a href="/禅宗/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/禅宗/五祖弘忍《最上乘论》">五祖弘忍《最上乘论》</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/禅宗/六祖坛经（敦煌本）">六祖坛经（敦煌本）</a><span class="dt-article-date">2026-08-27</span></li>
+  <li><a href="/禅宗/《南阳和上顿教解脱禅门直了性坛语》">荷泽神会《南阳和上顿教解脱禅门直了性坛语》</a><span class="dt-article-date">2026-11-10</span></li>
+  <li><a href="/禅宗/《南阳和尚问答杂征义》">荷泽神会《南阳和尚问答杂征义》</a><span class="dt-article-date">2026-11-10</span></li>
+  <li><a href="/禅宗/荷泽神会《菩提达摩南宗定是非论》上篇">荷泽神会《菩提达摩南宗定是非论》上篇　定宗旨与南北顿渐之辨</a><span class="dt-article-date">2026-11-10</span></li>
+  <li><a href="/禅宗/荷泽神会《菩提达摩南宗定是非论》下篇">荷泽神会《菩提达摩南宗定是非论》下篇　无念般若与发誓愿</a><span class="dt-article-date">2026-11-10</span></li>
+  <li><a href="/禅宗/荷泽神会《顿悟无生般若颂》">荷泽神会《顿悟无生般若颂》</a><span class="dt-article-date">2026-11-10</span></li>
+  <li><a href="/禅宗/大颠宝通《上堂语与机缘问答》">大颠宝通《上堂语与机缘问答》</a><span class="dt-article-date">2026-11-11</span></li>
+  <li><a href="/禅宗/黄檗希运《宛陵录》">黄檗希运《宛陵录》</a><span class="dt-article-date">2026-11-11</span></li>
+  <li><a href="/禅宗/临济义玄《临济录》一">临济义玄《临济录》一　序与上堂示众</a><span class="dt-article-date">2026-11-11</span></li>
+  <li><a href="/禅宗/临济义玄《临济录》二">临济义玄《临济录》二　示众</a><span class="dt-article-date">2026-11-11</span></li>
+  <li><a href="/禅宗/临济义玄《临济录》三">临济义玄《临济录》三　示众与勘辨行录</a><span class="dt-article-date">2026-11-11</span></li>
+  <li><a href="/禅宗/禅门师资承袭图">圭峰宗密《禅门师资承袭图》</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/禅源诸诠集都序（一）">圭峰宗密《禅源诸诠集都序》（一）　裴休序与禅教相资十理</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/禅源诸诠集都序（二）">圭峰宗密《禅源诸诠集都序》（二）　禅门三宗与三种教对验</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/禅源诸诠集都序（三）">圭峰宗密《禅源诸诠集都序》（三）　空性十异与顿渐迷悟</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/禅源诸诠集都序（四）">圭峰宗密《禅源诸诠集都序》（四）　悟的十重与迷悟相翻</a><span class="dt-article-date">2026-10-31</span></li>
+</ul>
+
+## 永明延寿与《宗镜录》
+
+<ul class="dt-article-list">
+  <li><a href="/禅宗/唯心诀（上）">永明延寿《唯心诀》（上）　心为万法之王</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/唯心诀（中）">永明延寿《唯心诀》（中）　破斥一百二十种偏差</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/唯心诀（下）">永明延寿《唯心诀》（下）　归结观心与定慧相资歌</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/雍正御制重刊宗镜录序">雍正《御制重刊宗镜录序》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/宗镜录自序">永明延寿《宗镜录》自序</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/宗镜录卷第一">永明延寿《宗镜录》卷第一　标宗立旨，举一心为宗</a><span class="dt-article-date">2026-10-31</span></li>
@@ -114,35 +141,33 @@ title: 禅宗
   <li><a href="/禅宗/宗镜录卷第九十九">永明延寿《宗镜录》卷第九十九　引证章：诸论印证一心</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/宗镜录卷第一百">永明延寿《宗镜录》卷第一百　引证章：诸贤著述印证一心</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/千年迷雾一朝散——《宗镜录》校订者法涌禅师考">《宗镜录》校订者法涌禅师考</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/唯心诀（上）">永明延寿《唯心诀》（上）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/唯心诀（中）">永明延寿《唯心诀》（中）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/唯心诀（下）">永明延寿《唯心诀》（下）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/禅门师资承袭图">圭峰宗密《禅门师资承袭图》</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/禅源诸诠集都序（一）">圭峰宗密《禅源诸诠集都序》（一）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/禅源诸诠集都序（二）">圭峰宗密《禅源诸诠集都序》（二）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/禅源诸诠集都序（三）">圭峰宗密《禅源诸诠集都序》（三）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/禅源诸诠集都序（四）">圭峰宗密《禅源诸诠集都序》（四）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/诫初心学人文">普照知讷《诫初心学人文》</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/修心诀">普照知讷《修心诀》</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/真心直说">普照知讷《真心直说》</a><span class="dt-article-date">2026-10-31</span></li>
+</ul>
+
+## 宋元禅门
+
+<ul class="dt-article-list">
   <li><a href="/禅宗/《大慧普觉禅师语要》">大慧宗杲《大慧普觉禅师语要》</a><span class="dt-article-date">2026-11-09</span></li>
-  <li><a href="/禅宗/憨山德清《初心修悟法要》">憨山德清《初心修悟法要》</a><span class="dt-article-date">2026-11-09</span></li>
-  <li><a href="/禅宗/五祖弘忍《最上乘论》">五祖弘忍《最上乘论》</a><span class="dt-article-date">2026-11-09</span></li>
-  <li><a href="/禅宗/《南阳和上顿教解脱禅门直了性坛语》">荷泽神会《南阳和上顿教解脱禅门直了性坛语》</a><span class="dt-article-date">2026-11-10</span></li>
-  <li><a href="/禅宗/《南阳和尚问答杂征义》">荷泽神会《南阳和尚问答杂征义》</a><span class="dt-article-date">2026-11-10</span></li>
-  <li><a href="/禅宗/荷泽神会《顿悟无生般若颂》">荷泽神会《顿悟无生般若颂》</a><span class="dt-article-date">2026-11-10</span></li>
-  <li><a href="/禅宗/荷泽神会《菩提达摩南宗定是非论》上篇">荷泽神会《菩提达摩南宗定是非论》上篇</a><span class="dt-article-date">2026-11-10</span></li>
-  <li><a href="/禅宗/荷泽神会《菩提达摩南宗定是非论》下篇">荷泽神会《菩提达摩南宗定是非论》下篇</a><span class="dt-article-date">2026-11-10</span></li>
-  <li><a href="/禅宗/黄檗希运《宛陵录》">黄檗希运《宛陵录》</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/禅宗/大颠宝通《上堂语与机缘问答》">大颠宝通《上堂语与机缘问答》</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/禅宗/临济义玄《临济录》一">临济义玄《临济录》一</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/禅宗/临济义玄《临济录》二">临济义玄《临济录》二</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/禅宗/临济义玄《临济录》三">临济义玄《临济录》三</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/禅宗/知讷《看话决疑论》">知讷《看话决疑论》</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/禅宗/知讷《劝修定慧结社文》">知讷《劝修定慧结社文》</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/禅宗/知讷《修心诀》">知讷《修心诀》</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/禅宗/陈实《大藏一览集》卷十">陈实《大藏一览集》卷十</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/禅宗/云栖袾宏《禅关策进》">云栖袾宏《禅关策进》</a><span class="dt-article-date">2026-11-18</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第一">如卺《缁门警训》卷第一　沩山警策与坐禅勉学</a><span class="dt-article-date">2026-11-24</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第二">如卺《缁门警训》卷第二　坐禅铭与自镜诫勉</a><span class="dt-article-date">2026-11-24</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第三">如卺《缁门警训》卷第三　禅律同归与戒法三衣</a><span class="dt-article-date">2026-11-24</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第四">如卺《缁门警训》卷第四　护戒住持与归敬三宝</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第五">如卺《缁门警训》卷第五　行脚功夫与山居孝义</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第六">如卺《缁门警训》卷第六　丛林家法与执事恩义</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第七">如卺《缁门警训》卷第七　小参上堂：功夫与受供</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第八">如卺《缁门警训》卷第八　衣钵道具与书信规诫</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第九">如卺《缁门警训》卷第九　护法诫勉与日用细行</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/禅宗/如卺《缁门警训》卷第十">如卺《缁门警训》卷第十　佛法东传与译后语</a><span class="dt-article-date">2026-11-25</span></li>
+</ul>
+
+## 高丽知讷
+
+<ul class="dt-article-list">
+  <li><a href="/禅宗/知讷《劝修定慧结社文》">知讷《劝修定慧结社文》</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/禅宗/修心诀">普照知讷《修心诀》</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/知讷《修心诀》">知讷《修心诀》</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/禅宗/真心直说">普照知讷《真心直说》</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/禅宗/诫初心学人文">普照知讷《诫初心学人文》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/知讷《法集别行录节要并入私记》（一）缘起与四宗宗旨">知讷《法集别行录节要并入私记》（一）缘起与四宗宗旨</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/禅宗/知讷《法集别行录节要并入私记》（二）不变随缘与灵知">知讷《法集别行录节要并入私记》（二）不变随缘与灵知</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/禅宗/知讷《法集别行录节要并入私记》（三）顿悟渐修与定慧">知讷《法集别行录节要并入私记》（三）顿悟渐修与定慧</a><span class="dt-article-date">2026-11-19</span></li>
@@ -152,6 +177,14 @@ title: 禅宗
   <li><a href="/禅宗/知讷《法集别行录节要并入私记》（七）忍辱与全拣全收">知讷《法集别行录节要并入私记》（七）忍辱与全拣全收</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/禅宗/知讷《法集别行录节要并入私记》（八）一念真断与默传知字">知讷《法集别行录节要并入私记》（八）一念真断与默传知字</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/禅宗/知讷《法集别行录节要并入私记》（九）径截门与附录">知讷《法集别行录节要并入私记》（九）径截门与附录</a><span class="dt-article-date">2026-11-19</span></li>
+  <li><a href="/禅宗/知讷《看话决疑论》">知讷《看话决疑论》</a><span class="dt-article-date">2026-11-14</span></li>
+</ul>
+
+## 明清禅门
+
+<ul class="dt-article-list">
+  <li><a href="/禅宗/云栖袾宏《禅关策进》">云栖袾宏《禅关策进》</a><span class="dt-article-date">2026-11-18</span></li>
+  <li><a href="/禅宗/憨山德清《初心修悟法要》">憨山德清《初心修悟法要》</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/禅宗/憨山《观楞伽经记》（一）前言与经题">憨山《观楞伽经记》（一）前言与经题</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/禅宗/憨山《观楞伽经记》（二）序分与百八问上">憨山《观楞伽经记》（二）序分与百八问上</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/禅宗/憨山《观楞伽经记》（三）百八问下与世尊牒问">憨山《观楞伽经记》（三）百八问下与世尊牒问</a><span class="dt-article-date">2026-11-19</span></li>
@@ -212,15 +245,4 @@ title: 禅宗
   <li><a href="/禅宗/为霖道霈《禅海十珍》（八）洞山宝镜三昧">为霖道霈《禅海十珍》（八）洞山宝镜三昧</a><span class="dt-article-date">2026-11-20</span></li>
   <li><a href="/禅宗/为霖道霈《禅海十珍》（九）同安十玄谈">为霖道霈《禅海十珍》（九）同安十玄谈</a><span class="dt-article-date">2026-11-20</span></li>
   <li><a href="/禅宗/为霖道霈《禅海十珍》（十）浮山九带与译后记">为霖道霈《禅海十珍》（十）浮山九带与译后记</a><span class="dt-article-date">2026-11-20</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第一">如卺《缁门警训》卷第一</a><span class="dt-article-date">2026-11-24</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第二">如卺《缁门警训》卷第二</a><span class="dt-article-date">2026-11-24</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第三">如卺《缁门警训》卷第三</a><span class="dt-article-date">2026-11-24</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第四">如卺《缁门警训》卷第四</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第五">如卺《缁门警训》卷第五</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第六">如卺《缁门警训》卷第六</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第七">如卺《缁门警训》卷第七</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第八">如卺《缁门警训》卷第八</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第九">如卺《缁门警训》卷第九</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/禅宗/如卺《缁门警训》卷第十">如卺《缁门警训》卷第十</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/禅宗/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
 </ul>
