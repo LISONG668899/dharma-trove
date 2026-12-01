@@ -69,6 +69,42 @@ function hideSoon() {
 function textOf(range: Range) {
   return range.toString().replace(/\s+/g, ' ').trim()
 }
+// 按钮放在选区外、避开起点和终点：
+// 默认放在选区最后一行的下方（手机多留出系统拖动柄的位置）；下方放不下就放到第一行上方。
+// 左右方向避开起点和终点各一段距离，免得手指去拖选区两端时碰到按钮，
+// 也避开谷歌翻译插件在选区终点旁弹出的小图标。
+function placeButton(range: Range, width: number, mobile: boolean) {
+  const BTN_H = 38
+  const rects = [...range.getClientRects()].filter(r => r.width || r.height)
+  const box = range.getBoundingClientRect()
+  const first = rects[0] || box
+  const last = rects[rects.length - 1] || box
+  const startX = first.left, endX = last.right
+  const gap = mobile ? 34 : 16
+  let top = last.bottom + gap
+  let row: 'below' | 'above' = 'below'
+  if (top + BTN_H > window.innerHeight - 8) { top = first.top - gap - BTN_H; row = 'above' }
+  top = Math.max(8, Math.min(top, window.innerHeight - BTN_H - 8))
+  const col = (document.querySelector('.vp-doc') as HTMLElement | null)?.getBoundingClientRect()
+  const lo = Math.max(width / 2 + 8, (col?.left ?? 0) + width / 2)
+  const hi = Math.min(window.innerWidth - width / 2 - 8, (col?.right ?? window.innerWidth) - width / 2)
+  const clampX = (x: number) => Math.max(lo, Math.min(x, Math.max(lo, hi)))
+  // 按钮所在那一行附近的选区端点：在下方时是终点，在上方时是起点；只有一行时两端都要避开
+  const near = rects.length <= 1 ? [startX, endX] : [row === 'below' ? endX : startX]
+  const keep = width / 2 + (mobile ? 40 : 28)
+  const cands = [box.left + box.width / 2, (lo + hi) / 2, lo, hi,
+    ...near.flatMap(x => [x - keep, x + keep])].map(clampX)
+  const score = (x: number) => Math.min(...near.map(n => Math.abs(x - n)))
+  const ok = cands.find(x => score(x) >= keep)
+  const left = ok ?? cands.reduce((a, b) => (score(b) > score(a) ? b : a))
+  // 屏幕太窄、左右让不开端点时，上下再多让一些，给拖动柄留出位置
+  if (ok === undefined) {
+    const more = mobile ? 18 : 10
+    top = row === 'below' ? top + more : top - more
+    top = Math.max(8, Math.min(top, window.innerHeight - BTN_H - 8))
+  }
+  return { top, left }
+}
 function check() {
   raf = 0
   if (!isArticle.value) { resetSelection(); return }
@@ -104,13 +140,8 @@ function check() {
   }
   const text = textOf(expanded) || raw
   if (card.value) { resetSelection(); return }
-  const rect = range.getBoundingClientRect()
   const mobile = touchMode || window.matchMedia('(pointer: coarse)').matches || window.innerWidth <= 639
-  const width = bo ? 255 : 132
-  const left = Math.max(width / 2 + 8, Math.min(rect.left + rect.width / 2, window.innerWidth - width / 2 - 8))
-  // 按钮放在选区正中（上下、左右都居中），不放在选区下方，免得被浏览器自带的翻译小窗挡住
-  const BTN_H = 36
-  const top = Math.max(8, Math.min(rect.top + rect.height / 2 - BTN_H / 2, window.innerHeight - BTN_H - 8))
+  const { top, left } = placeButton(range, bo ? 255 : 132, mobile)
   const matching = passagesOf(path.value).filter(p => squash(p.text) === squash(text))
   const occ = matching.length ? occurrenceOf(text, expanded) : 0
   const existing = matching.find(p => (p.occ || 0) === occ)?.id || null
@@ -125,6 +156,15 @@ function scheduleCheck() {
 function onPointerDown(e: PointerEvent) {
   if ((e.target as Element | null)?.closest?.('.dt-selbtns, .dt-trcard')) return
   touchMode = e.pointerType === 'touch' || e.pointerType === 'pen'
+  if (touchMode && btn.value) {
+    // 手指可能是在拖动选区两端：先不收起按钮，稍后选区真的没了再收起
+    setTimeout(() => {
+      const sel = window.getSelection()
+      if (!sel || sel.isCollapsed) resetSelection()
+      else scheduleCheck()
+    }, 400)
+    return
+  }
   resetSelection()
 }
 function onTouchEnd() { touchMode = true; scheduleCheck() }
@@ -147,21 +187,7 @@ function onClick() {
 }
 
 /* ---------- 藏文选段机器翻译 ---------- */
-const card = ref<{ source: string; text: string; loading: boolean; error: string; occ: number; top: number | null } | null>(null)
-// 翻译窗口的顶边与划线起点同高；太靠下时上移，保证窗口至少有一段可读的高度
-function cardTopOf(range: Range | null) {
-  if (!range) return null
-  const rects = range.getClientRects()
-  const first = rects.length ? rects[0] : range.getBoundingClientRect()
-  if (!first || (!first.width && !first.height)) return null
-  const minRoom = Math.min(280, window.innerHeight * 0.5)
-  return Math.round(Math.max(8, Math.min(first.top, window.innerHeight - minRoom - 8)))
-}
-const cardStyle = computed(() => {
-  const t = card.value?.top
-  if (t == null) return {}
-  return { top: t + 'px', bottom: 'auto', maxHeight: `calc(100vh - ${t + 16}px)` }
-})
+const card = ref<{ source: string; text: string; loading: boolean; error: string; occ: number } | null>(null)
 const copied = ref(false)
 const ERR: Record<string, [string, string]> = {
   'too-long': ['选得太长了，请少选一些（1500 字符以内）', '選得太長了，請少選一些（1500 字元以內）'],
@@ -177,10 +203,9 @@ async function translate() {
   const text = picked
   const range = pickedRange
   const occ = occurrenceOf(text, range)
-  const top = cardTopOf(range)
-  resetSelection()
+    resetSelection()
   if (!text) return
-  card.value = { source: text, text: '', loading: true, error: '', occ, top }
+  card.value = { source: text, text: '', loading: true, error: '', occ }
   copied.value = false
   // The original text in the result is the automatically expanded unit.
   // Clearing the OS selection avoids its native menu covering the translation.
@@ -411,7 +436,7 @@ watch(passages, repaintSoon, { deep: true })
     </div>
 
     <transition name="dt-fade">
-      <section v-if="card" class="dt-trcard" :style="cardStyle" role="dialog" :aria-label="T('机器翻译', '機器翻譯')">
+      <section v-if="card" class="dt-trcard" role="dialog" :aria-label="T('机器翻译', '機器翻譯')">
         <button class="dt-trclose" type="button" :aria-label="T('关闭', '關閉')" @click="closeCard">×</button>
         <p class="dt-trsrc dt-bo notranslate" translate="no">{{ card.source }}</p>
         <p v-if="card.loading" class="dt-trwait">{{ T('正在翻译……（长句可能要几十秒，请稍候）', '正在翻譯……（長句可能要幾十秒，請稍候）') }}</p>
