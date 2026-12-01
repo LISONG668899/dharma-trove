@@ -11,6 +11,7 @@
 #   · 也可以在 GitHub 网页 Actions → Canon data → R2 → Run workflow 手动运行。
 # 需要在 GitHub 仓库 Settings → Secrets and variables → Actions 添加四个 secret（与 Cloudflare 里的同名变量相同）：
 #   CANON_R2_ACCOUNT_ID、CANON_R2_BUCKET、CANON_R2_ACCESS_KEY_ID、CANON_R2_SECRET_ACCESS_KEY
+#   （放在 Secrets 或 Variables 两个标签页都可以；必须是 Repository 级，不要放在 Environment 里）
 # ============================================================
 name: Canon data → R2
 
@@ -36,10 +37,10 @@ jobs:
     timeout-minutes: 300
     env:
       PYTHONHASHSEED: '0'
-      CANON_R2_ACCOUNT_ID: ${{ secrets.CANON_R2_ACCOUNT_ID }}
-      CANON_R2_BUCKET: ${{ secrets.CANON_R2_BUCKET }}
-      CANON_R2_ACCESS_KEY_ID: ${{ secrets.CANON_R2_ACCESS_KEY_ID }}
-      CANON_R2_SECRET_ACCESS_KEY: ${{ secrets.CANON_R2_SECRET_ACCESS_KEY }}
+      CANON_R2_ACCOUNT_ID: ${{ secrets.CANON_R2_ACCOUNT_ID || vars.CANON_R2_ACCOUNT_ID }}
+      CANON_R2_BUCKET: ${{ secrets.CANON_R2_BUCKET || vars.CANON_R2_BUCKET }}
+      CANON_R2_ACCESS_KEY_ID: ${{ secrets.CANON_R2_ACCESS_KEY_ID || vars.CANON_R2_ACCESS_KEY_ID }}
+      CANON_R2_SECRET_ACCESS_KEY: ${{ secrets.CANON_R2_SECRET_ACCESS_KEY || vars.CANON_R2_SECRET_ACCESS_KEY }}
     steps:
       - name: 腾出磁盘空间
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
