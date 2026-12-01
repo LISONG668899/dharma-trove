@@ -358,6 +358,7 @@ title: 唯识
   <li><a href="/唯识/卷22上-01　安他令听与学胜利">遁伦《瑜伽论记》卷22上-01　安他令听与学胜利</a><span class="dt-article-date">2026-11-02</span></li>
   <li><a href="/唯识/卷22上-02　摄异门分白品诸门">遁伦《瑜伽论记》卷22上-02　摄异门分白品诸门</a><span class="dt-article-date">2026-11-02</span></li>
   <li><a href="/唯识/卷22上-03　欲法僧与黑品异门">遁伦《瑜伽论记》卷22上-03　欲法僧与黑品异门</a><span class="dt-article-date">2026-11-02</span></li>
+  <li><a href="/唯识/卷22上-04　摄事分开篇与界略教诸门">遁伦《瑜伽论记》卷22上-04　摄事分开篇与界略教诸门</a><span class="dt-article-date">2026-12-01</span></li>
   <li><a href="/唯识/卷22下-01　想行速通二十门">遁伦《瑜伽论记》卷22下-01　想行速通二十门</a><span class="dt-article-date">2026-11-03</span></li>
   <li><a href="/唯识/卷22下-02　因等六门与六十二见">遁伦《瑜伽论记》卷22下-02　因等六门与六十二见</a><span class="dt-article-date">2026-11-03</span></li>
   <li><a href="/唯识/卷22下-03　断支二品十八门">遁伦《瑜伽论记》卷22下-03　断支二品十八门</a><span class="dt-article-date">2026-11-03</span></li>
