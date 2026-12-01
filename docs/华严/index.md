@@ -55,4 +55,5 @@ title: 华严
   <li><a href="/华严/入法界体性经">入法界体性经</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/华严/《大方广佛华严经》卷第一（大周新译序、世主妙严品第一之一）">《大方广佛华严经》卷第一（大周新译序、世主妙严品第一之一）</a><span class="dt-article-date">2026-12-01</span></li>
   <li><a href="/华严/《大方广佛华严经》卷第二（世主妙严品第一之二）">《大方广佛华严经》卷第二（世主妙严品第一之二）</a><span class="dt-article-date">2026-12-01</span></li>
+  <li><a href="/华严/《大方广佛华严经》卷第三（世主妙严品第一之三）">《大方广佛华严经》卷第三（世主妙严品第一之三）</a><span class="dt-article-date">2026-12-01</span></li>
 </ul>
