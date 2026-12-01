@@ -1,0 +1,94 @@
+# ============================================================
+# 古籍数据同步到 R2（2026-12-01）
+#
+# 以前这些步骤都在 Cloudflare Pages 构建里做：下载大宝伏藏等原典压缩包、克隆 CBETA 嘉兴藏、
+# 逐个下载缺字图、生成几万个 JSON、再全部上传 R2——远超 Pages 构建的时间上限，所以推送一直失败。
+# 现在搬到 GitHub Actions（单次最长 6 小时），做完后把版本清单 docs/public/canon-version.json
+# （以及缺字图、缺字字体、生成的目录页）提交回仓库，Cloudflare 随即自动部署，那边只构建网页，几分钟完成。
+#
+# 什么时候运行：
+#   · 改了生成脚本、原典来源清单，或 docs/public/canon 里提交的数据（甘珠尔、丹珠尔、乾隆藏）时自动运行；
+#   · 也可以在 GitHub 网页 Actions → Canon data → R2 → Run workflow 手动运行。
+# 需要在 GitHub 仓库 Settings → Secrets and variables → Actions 添加四个 secret（与 Cloudflare 里的同名变量相同）：
+#   CANON_R2_ACCOUNT_ID、CANON_R2_BUCKET、CANON_R2_ACCESS_KEY_ID、CANON_R2_SECRET_ACCESS_KEY
+# ============================================================
+name: Canon data → R2
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'docs/public/canon/**'
+      - '.github/workflows/canon-data.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: canon-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PYTHONHASHSEED: '0'
+      CANON_R2_ACCOUNT_ID: ${{ secrets.CANON_R2_ACCOUNT_ID }}
+      CANON_R2_BUCKET: ${{ secrets.CANON_R2_BUCKET }}
+      CANON_R2_ACCESS_KEY_ID: ${{ secrets.CANON_R2_ACCESS_KEY_ID }}
+      CANON_R2_SECRET_ACCESS_KEY: ${{ secrets.CANON_R2_SECRET_ACCESS_KEY }}
+    steps:
+      - name: 腾出磁盘空间
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci
+
+      # 下载过的原典压缩包、CBETA 仓库、缺字图缓存起来，下次不必重新下载
+      - name: 恢复下载缓存
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/collections
+            .cache/jiaxing
+            .cache/cbeta-glyphs
+          key: canon-src-${{ hashFiles('scripts/collections_sources.json', 'scripts/jiaxing_build.py', 'scripts/cbeta_glyphs.py') }}
+          restore-keys: canon-src-
+
+      - name: 生成藏文合集数据
+        run: node scripts/collections_prepare.mjs
+
+      - name: 生成嘉兴藏数据与缺字图
+        run: node scripts/jiaxing_prepare.mjs
+
+      - name: 上传 R2 并写出版本清单
+        run: node scripts/canon_r2.mjs --root docs/public/canon --manifest docs/public/canon-version.json
+
+      - name: 提交清单，触发 Cloudflare 部署
+        run: |
+          git config user.name "canon-data bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "数据没有变化，无需提交。"
+          else
+            git commit -m "古籍数据同步 R2：$(node -e "process.stdout.write(require('./docs/public/canon-version.json').version.slice(0,12))")"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi

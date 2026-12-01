@@ -91,3 +91,16 @@ npm run collections:prepare -- --source-dir <存放四个ZIP的文件夹>
 ## 嘉兴藏
 
 构建时按固定提交 `8ebac86d00719479db5777dc6cd77ba111c3067a` 获取 CBETA XML P5 的 J 目录，核对 287 个 XML 文件并生成 `/canon/jiaxing/` 数据，沿用 R2 同步。范围为 CBETA 所收文献，非原刻全藏。正文保留底本繁体；每个分册附源文件及原始 TEI 标头。CBETA 非商业授权及版本说明：https://cbeta.org/copyright 。
+
+## 2026-12-01 起：古籍数据改由 GitHub Actions 同步 R2
+
+Cloudflare Pages 构建有时间上限。原来构建时要下载原典压缩包、克隆 CBETA、生成几万个 JSON 再全部上传 R2，
+经常超时失败。现在分成两段：
+
+1. **GitHub Actions「Canon data → R2」**（`.github/workflows/canon-data.yml`）：生成全部古籍数据、上传 R2，
+   然后把版本清单 `docs/public/canon-version.json`（以及缺字图 `docs/public/gaiji/`、缺字字体）提交回仓库。
+   改了 `scripts/` 或 `docs/public/canon/` 时自动运行，也可在 GitHub 网页 Actions 里手动运行。
+   需要在 GitHub 仓库 Settings → Secrets and variables → Actions 添加四个 secret：
+   `CANON_R2_ACCOUNT_ID`、`CANON_R2_BUCKET`、`CANON_R2_ACCESS_KEY_ID`、`CANON_R2_SECRET_ACCESS_KEY`。
+2. **Cloudflare Pages**：构建命令仍是 `npm run docs:build`，只构建网页、建搜索索引，最后删除 dist 里的古籍副本
+   （网页读经时由 `functions/canon` 从 R2 读取），几分钟完成，不需要 R2 密钥。

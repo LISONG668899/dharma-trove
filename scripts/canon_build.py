@@ -226,7 +226,9 @@ def build_index(data_dir, catalog):
             seen = set()
             for _, txt in d['paras']:
                 seen.update(syllables(txt))
-            for syl in seen:
+            # 按固定次序写入（集合的遍历次序每次运行都不同，会让索引文件内容每次都变，
+            # 导致 R2 版本号每次都变、整库重新上传）
+            for syl in sorted(seen):
                 post.setdefault(syl, []).append(pid)
     sdir = os.path.join(data_dir, 'search')
     os.makedirs(sdir, exist_ok=True)
