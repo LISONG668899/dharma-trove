@@ -8,7 +8,7 @@ sidebar: false
 
 <p class="dt-bo-title notranslate" lang="bo" translate="no">ཀུན་མཁྱེན་ཀློང་ཆེན་རབ་འབྱམས་ཀྱི་གསུང་འབུམ།</p>
 
-龙钦巴大师（1308—1364），名智美沃色（无垢光），宁玛派大圆满教法的集大成者，被尊为“遍知法王”。他汇编并阐释《四部心髓》，著《七宝藏》《三休息》《三自解脱》，以严密的教理贯通大圆满的见、修、行、果。本站以2009年北京版26卷为主底本，依四部心髓、七宝藏、三休息与三自解脱、《秘密藏续》及注疏、杂著分类阅读，保留原卷次及文献编号；选中文本可在线翻译与收藏。
+龙钦巴大师（1308—1364），名智美沃色（无垢光），宁玛派大圆满教法的集大成者，被尊为“遍知法王”。他汇编并阐释《四部心髓》，著《七宝藏》《三休息》《三自解脱》，以严密的教理贯通大圆满的见、修、行、果。本站以2009年北京版26卷为底本，依四部心髓、七宝藏、三休息与三自解脱、《秘密藏续》及注疏、杂著分类阅读，保留原卷次及文献编号；选中文本可在线翻译与收藏。
 
 ## 四部心髓
 
@@ -65,5 +65,3 @@ sidebar: false
   <summary>文献来源</summary>
   <span class="dt-source-links"><a href="https://zenodo.org/records/821218" target="_blank" rel="noopener noreferrer">KarmaDelek</a><a href="https://library.bdrc.io/show/bdr:W1KG4884" target="_blank" rel="noopener noreferrer">BDRC W1KG4884</a><a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">CC BY 3.0</a></span>
 </details>
-
-[原有四种异本](/龙钦巴大师全集/alternate)保留，既有阅读链接及收藏仍可使用；站内全文检索以26卷主底本为准。

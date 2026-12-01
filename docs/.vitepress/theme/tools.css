@@ -94,10 +94,8 @@ html.dark {
   gap: 8px;
   max-width: calc(100vw - 16px);
 }
+/* 手机上也放在选区正中，与电脑一致 */
 .dt-selbtns.mobile {
-  top: auto !important;
-  bottom: calc(14px + env(safe-area-inset-bottom));
-  left: 50% !important;
   justify-content: center;
   width: max-content;
 }

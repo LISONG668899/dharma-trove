@@ -164,8 +164,7 @@ title: 禅宗
 
 <ul class="dt-article-list">
   <li><a href="/禅宗/知讷《劝修定慧结社文》">知讷《劝修定慧结社文》</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/禅宗/修心诀">普照知讷《修心诀》</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/禅宗/知讷《修心诀》">知讷《修心诀》</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/禅宗/知讷《修心诀》">普照知讷《修心诀》</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/禅宗/真心直说">普照知讷《真心直说》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/诫初心学人文">普照知讷《诫初心学人文》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/禅宗/知讷《法集别行录节要并入私记》（一）缘起与四宗宗旨">知讷《法集别行录节要并入私记》（一）缘起与四宗宗旨</a><span class="dt-article-date">2026-11-19</span></li>
