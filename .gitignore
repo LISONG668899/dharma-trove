@@ -1,19 +1,9 @@
-node_modules
-docs/.vitepress/dist
-docs/.vitepress/cache
-.DS_Store
+# 待发布文件夹只是本地临时存档，不进仓库（说明.txt 除外）
+待发布/*
+!待发布/说明.txt
 
-.cache/collections/
-# 古籍数据：只有甘珠尔、丹珠尔、乾隆藏提交进仓库；其余合集由 GitHub Actions 现场生成后直接传到 R2
-docs/public/canon/*
-!docs/public/canon/kangyur/
-!docs/public/canon/tengyur/
-!docs/public/canon/qianlong/
-**/__pycache__/
-
-.cache/jiaxing/
-
-docs/public/canon/qianlong/cbeta-*/
-docs/public/canon/qianlong/supplement.json
-
-.cache/cbeta-glyphs/
+# 本地依赖、构建产物与下载缓存
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+.cache/

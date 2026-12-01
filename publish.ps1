@@ -38,6 +38,14 @@ if ($candidates.Count -eq 0) {
     if ($ahead -and [int]$ahead -gt 0) {
         Write-Host "发现 $ahead 个上次没推送成功的提交，正在补推..." -ForegroundColor Yellow
         Write-Host ""
+        # 先同步 GitHub 上的新提交（例如古籍数据机器人提交的清单），否则推送会被拒绝
+        git pull --rebase --autostash origin main
+        if ($LASTEXITCODE -ne 0) {
+            git rebase --abort 2>$null
+            Write-Host "同步 GitHub 上的新提交失败，请把这个窗口截图发给 Claude。" -ForegroundColor Red
+            Pause
+            exit 1
+        }
         $pushed = $false
         for ($i = 1; $i -le 5; $i++) {
             git push origin main
@@ -167,6 +175,15 @@ Set-Location $repoRoot
 git add .
 $commitMsg = "发布文章：" + ($generated -join "、")
 git commit -m $commitMsg
+
+# 先同步 GitHub 上的新提交（例如古籍数据机器人提交的清单），否则推送会被拒绝
+git pull --rebase --autostash origin main
+if ($LASTEXITCODE -ne 0) {
+    git rebase --abort 2>$null
+    Write-Host "同步 GitHub 上的新提交失败，请把这个窗口截图发给 Claude。" -ForegroundColor Red
+    Pause
+    exit 1
+}
 
 # 推送：失败自动重试，最多 5 次，每次间隔 10 秒
 $maxTries = 5
