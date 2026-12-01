@@ -11,6 +11,19 @@ html.dark { --dt-editorial-accent: #c1ad84; --dt-nav-hover: rgba(174,189,202,.09
 /* 名称下方原来的小横线，换成网站的佛陀像：小而淡，作为题名与宗旨之间的分隔 */
 .VPHome .VPHero .tagline::before { content: ""; display: block; width: 46px; height: 46px; margin: 2px auto 22px; background: url("/logo.png") center / contain no-repeat; opacity: .92; }
 html.dark .VPHome .VPHero .tagline::before { opacity: .85; }
+/* 佛陀像慢慢放光：金色光晕由淡渐浓、再渐渐隐去，一呼一吸约 7 秒，很轻，不抢文字 */
+.VPHome .VPHero .tagline::before { animation: dt-buddha-glow 7s ease-in-out infinite; will-change: filter; }
+@keyframes dt-buddha-glow {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(232, 183, 76, 0)) brightness(1); }
+  50%      { filter: drop-shadow(0 0 7px rgba(232, 183, 76, .55)) drop-shadow(0 0 16px rgba(240, 200, 110, .28)) brightness(1.08); }
+}
+html.dark .VPHome .VPHero .tagline::before { animation-name: dt-buddha-glow-dark; }
+@keyframes dt-buddha-glow-dark {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(255, 205, 110, 0)) brightness(.95); }
+  50%      { filter: drop-shadow(0 0 8px rgba(255, 205, 110, .6)) drop-shadow(0 0 20px rgba(255, 215, 130, .3)) brightness(1.12); }
+}
+/* 读者在系统里关闭了动画的，就不放光 */
+@media (prefers-reduced-motion: reduce) { .VPHome .VPHero .tagline::before { animation: none; } }
 .dt-hero-intro, .dt-hero-wish { display: block; }
 /* 宗旨两行行距稍宽、字距略开，愿文与宗旨之间留出一段呼吸 */
 .dt-hero-intro { line-height: 2.05; letter-spacing: .04em; }
