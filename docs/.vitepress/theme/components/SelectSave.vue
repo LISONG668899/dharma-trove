@@ -69,42 +69,46 @@ function hideSoon() {
 function textOf(range: Range) {
   return range.toString().replace(/\s+/g, ' ').trim()
 }
-// 按钮放在选区外、避开起点和终点：
-// 默认放在选区最后一行的下方（手机多留出系统拖动柄的位置）；下方放不下就放到第一行上方。
-// 左右方向避开起点和终点各一段距离，免得手指去拖选区两端时碰到按钮，
-// 也避开谷歌翻译插件在选区终点旁弹出的小图标。
+// 划线按钮的位置（2026-12-01 定稿）
+// · 手机：手指松开、选区稳定后才出现，固定在屏幕顶部导航栏下方正中。
+//   系统的“复制/全选”菜单紧贴选区，谷歌翻译面板在屏幕底部，按钮与两者都不重叠，
+//   也离选区两端的拖动柄很远，手指拖动调整范围时碰不到它。
+//   选区本身就在屏幕顶部时（系统菜单会落到选区下方），按钮改放到屏幕底部。
+// · 电脑：鼠标松开后出现在选区第一行正上方、居中；放不下时放到最后一行下方。
+//   谷歌翻译插件的小图标出现在终点下方，不会和它重叠。
+const BTN_H = 40
+function navBottom() {
+  let y = 0
+  for (const sel of ['.VPNav', '.VPLocalNav']) {
+    const el = document.querySelector<HTMLElement>(sel)
+    if (!el) continue
+    const r = el.getBoundingClientRect()
+    if (r.height && r.bottom > y && r.top < 120 && getComputedStyle(el).display !== 'none') y = r.bottom
+  }
+  return y
+}
 function placeButton(range: Range, width: number, mobile: boolean) {
-  const BTN_H = 38
   const rects = [...range.getClientRects()].filter(r => r.width || r.height)
   const box = range.getBoundingClientRect()
   const first = rects[0] || box
   const last = rects[rects.length - 1] || box
-  const startX = first.left, endX = last.right
-  const gap = mobile ? 34 : 16
-  let top = last.bottom + gap
-  let row: 'below' | 'above' = 'below'
-  if (top + BTN_H > window.innerHeight - 8) { top = first.top - gap - BTN_H; row = 'above' }
-  top = Math.max(8, Math.min(top, window.innerHeight - BTN_H - 8))
-  const col = (document.querySelector('.vp-doc') as HTMLElement | null)?.getBoundingClientRect()
-  const lo = Math.max(width / 2 + 8, (col?.left ?? 0) + width / 2)
-  const hi = Math.min(window.innerWidth - width / 2 - 8, (col?.right ?? window.innerWidth) - width / 2)
-  const clampX = (x: number) => Math.max(lo, Math.min(x, Math.max(lo, hi)))
-  // 按钮所在那一行附近的选区端点：在下方时是终点，在上方时是起点；只有一行时两端都要避开
-  const near = rects.length <= 1 ? [startX, endX] : [row === 'below' ? endX : startX]
-  const keep = width / 2 + (mobile ? 40 : 28)
-  const cands = [box.left + box.width / 2, (lo + hi) / 2, lo, hi,
-    ...near.flatMap(x => [x - keep, x + keep])].map(clampX)
-  const score = (x: number) => Math.min(...near.map(n => Math.abs(x - n)))
-  const ok = cands.find(x => score(x) >= keep)
-  const left = ok ?? cands.reduce((a, b) => (score(b) > score(a) ? b : a))
-  // 屏幕太窄、左右让不开端点时，上下再多让一些，给拖动柄留出位置
-  if (ok === undefined) {
-    const more = mobile ? 18 : 10
-    top = row === 'below' ? top + more : top - more
-    top = Math.max(8, Math.min(top, window.innerHeight - BTN_H - 8))
+  if (mobile) {
+    const topDock = navBottom() + 10
+    const safeTop = topDock + BTN_H + 70      // 选区上方要留给系统菜单的高度
+    const top = first.top < safeTop
+      ? window.innerHeight - BTN_H - 18 - (window.visualViewport ? window.innerHeight - window.visualViewport.height : 0)
+      : topDock
+    return { top: Math.max(8, top), left: window.innerWidth / 2, dock: true }
   }
-  return { top, left }
+  const gap = 12
+  let top = first.top - gap - BTN_H
+  if (top < navBottom() + 6) top = last.bottom + gap + 22   // 下方多让一点，避开翻译插件小图标
+  top = Math.max(8, Math.min(top, window.innerHeight - BTN_H - 8))
+  const lo = width / 2 + 8, hi = window.innerWidth - width / 2 - 8
+  const left = Math.max(lo, Math.min(box.left + box.width / 2, hi))
+  return { top, left, dock: false }
 }
+let pressing = false   // 手指或鼠标还按着时不显示按钮，免得拖选途中误触
 function check() {
   raf = 0
   if (!isArticle.value) { resetSelection(); return }
@@ -141,11 +145,12 @@ function check() {
   const text = textOf(expanded) || raw
   if (card.value) { resetSelection(); return }
   const mobile = touchMode || window.matchMedia('(pointer: coarse)').matches || window.innerWidth <= 639
-  const { top, left } = placeButton(range, bo ? 255 : 132, mobile)
+  if (pressing) { btn.value = null; return }
+  const { top, left, dock } = placeButton(range, bo ? 255 : 132, mobile)
   const matching = passagesOf(path.value).filter(p => squash(p.text) === squash(text))
   const occ = matching.length ? occurrenceOf(text, expanded) : 0
   const existing = matching.find(p => (p.occ || 0) === occ)?.id || null
-  btn.value = { top, left, bo, mobile, existing }
+  btn.value = { top, left, bo, mobile: dock, existing }
   picked = text
   pickedRange = expanded.cloneRange()
   pickedPath = path.value
@@ -156,6 +161,7 @@ function scheduleCheck() {
 function onPointerDown(e: PointerEvent) {
   if ((e.target as Element | null)?.closest?.('.dt-selbtns, .dt-trcard')) return
   touchMode = e.pointerType === 'touch' || e.pointerType === 'pen'
+  pressing = true
   if (touchMode && btn.value) {
     // 手指可能是在拖动选区两端：先不收起按钮，稍后选区真的没了再收起
     setTimeout(() => {
@@ -167,7 +173,16 @@ function onPointerDown(e: PointerEvent) {
   }
   resetSelection()
 }
-function onTouchEnd() { touchMode = true; scheduleCheck() }
+function onTouchEnd() {
+  touchMode = true
+  pressing = false
+  // 等系统把选区和拖动柄放稳再出现
+  setTimeout(scheduleCheck, 260)
+}
+function onPointerUp() {
+  pressing = false
+  setTimeout(scheduleCheck, touchMode ? 260 : 0)
+}
 function onKeyUp(e: KeyboardEvent) {
   if (e.key === 'Escape') resetSelection()
   else scheduleCheck()
@@ -387,7 +402,8 @@ onMounted(() => {
   window.addEventListener('dt-reader', onReader)
   touchMode = window.matchMedia('(pointer: coarse)').matches
   document.addEventListener('selectionchange', scheduleCheck)
-  document.addEventListener('pointerup', scheduleCheck)
+  document.addEventListener('pointerup', onPointerUp)
+  document.addEventListener('pointercancel', onPointerUp)
   document.addEventListener('pointerdown', onPointerDown)
   document.addEventListener('touchend', onTouchEnd, { passive: true })
   document.addEventListener('keyup', onKeyUp)
@@ -400,7 +416,8 @@ onMounted(() => {
 onBeforeUnmount(() => {
   window.removeEventListener('dt-reader', onReader)
   document.removeEventListener('selectionchange', scheduleCheck)
-  document.removeEventListener('pointerup', scheduleCheck)
+  document.removeEventListener('pointerup', onPointerUp)
+  document.removeEventListener('pointercancel', onPointerUp)
   document.removeEventListener('pointerdown', onPointerDown)
   document.removeEventListener('touchend', onTouchEnd)
   document.removeEventListener('keyup', onKeyUp)

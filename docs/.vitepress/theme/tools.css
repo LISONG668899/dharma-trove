@@ -94,11 +94,16 @@ html.dark {
   gap: 8px;
   max-width: calc(100vw - 16px);
 }
-/* 手机上也放在选区正中，与电脑一致 */
+/* 手机：固定在顶部导航栏下方正中（或选区在顶部时放到底部），不跟着选区走 */
+.dt-selbtns { animation: dt-selbtns-in 0.18s ease-out; }
+@keyframes dt-selbtns-in { from { opacity: 0; } to { opacity: 1; } }
 .dt-selbtns.mobile {
   justify-content: center;
   width: max-content;
+  gap: 10px;
 }
+.dt-selbtns.mobile .dt-selbtn { padding: 9px 18px; font-size: 15px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22); }
+@media (prefers-reduced-motion: reduce) { .dt-selbtns { animation: none; } }
 .dt-selbtn {
   display: inline-flex;
   align-items: center;
