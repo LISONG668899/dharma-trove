@@ -1683,5 +1683,15 @@
     "source": "scripts/sources/karmapa-rangjung-dorje.json.gz",
     "source_sha256": "6aa9d665cd08d3bafa7869419023f3a10cbc93bf3b17515d330c8c3f18fb63dc",
     "edition": "2006年西宁楚布寺本16函（排印原稿转录，缺页以BDRC扫描OCR补）"
+  },
+  {
+    "key": "khyentse-wangpo",
+    "zh": "蒋扬钦哲旺波全集",
+    "bo": "འཇམ་དབྱངས་མཁྱེན་བརྩེའི་དབང་པོའི་བཀའ་འབུམ།",
+    "id": "KW",
+    "format": "local-works",
+    "source": "scripts/sources/khyentse-wangpo.json.gz",
+    "source_sha256": "e0ad000239b6eaae29fec430cffdd6d14b854c53e3ffd2cad189f9b840fb41e8",
+    "edition": "宗萨版（2020）25函，Tsadra Foundation Khyentse Lineage Project 录入本"
   }
 ]

@@ -367,7 +367,7 @@ def build_local_works(collection, source_path, output):
         n = volume["number"]
         vol_label = f"པོད་{str(n).translate(DIGITS)}།"
         for w in volume["works"]:
-            t = f"GD{n:02d}-{w['order']:02d}"
+            t = w.get("t") or f"GD{n:02d}-{w['order']:02d}"
             paras = []
             for page, body in w["paras"]:
                 body = normalize_tibetan_layout(body.strip())

@@ -933,6 +933,8 @@ html.dark .VPFooter .container::before { animation-name: dt-buddha-glow-dark; }
 .dt-toc li { margin: 0; padding: 3px 0; line-height: 1.7; display: flex; gap: 10px; align-items: baseline; }
 .dt-toc li .dt-bo { font-size: 17px; }
 .dt-toc li.sub { padding-left: 1.6em; }
+.dt-toc li.sub2 { padding-left: 3.2em; }
+.dt-toc li.sub2 .dt-bo { font-size: 15.5px; }
 .dt-toc li.sub .dt-bo { font-size: 16px; }
 .dt-toc li.h { margin-top: 8px; color: var(--vp-c-text-2); }
 .dt-toc .pg { flex: none; min-width: 3.2em; color: var(--vp-c-text-3); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; }
