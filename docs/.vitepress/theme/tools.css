@@ -944,3 +944,6 @@ html.dark .VPFooter .container::before { animation-name: dt-buddha-glow-dark; }
 .dt-toc a:hover .dt-bo, .dt-toc a:hover .zh { text-decoration: underline; }
 /* 从篇目跳进阅读页：目标那一页短暂标亮 */
 .dt-bo-p.dt-target { background: color-mix(in srgb, var(--dt-gold, #c9a227) 18%, transparent); transition: background 0.6s; border-radius: 6px; }
+
+/* 阅读页小字注释（PKTC 录入本的 yig chung 等）：比正文小两号、颜色略淡 */
+.dt-bo-p .dt-yc { font-size: 0.8em; color: var(--vp-c-text-2); }

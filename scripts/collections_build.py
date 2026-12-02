@@ -102,7 +102,7 @@ def dump(path, data):
 
 
 def archive_for(collection, directory):
-    if collection.get("format") == "local":
+    if collection.get("format") in ("local", "local-works"):
         # 仓库内自带的源文件（如第三世噶玛巴全集：由排印原稿转出），按 sha256 校验
         path = ROOT / collection["source"]
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
@@ -354,7 +354,52 @@ def build_local_collection(collection, source_path, output):
     return catalog
 
 
+def build_local_works(collection, source_path, output):
+    """仓库自带、已按篇分好的源文件（如《珍宝教授藏》PKTC 录入本）：一篇一个阅读条目。
+
+    {volumes:[{number, letter, works:[{order, title, zh, paras:[[页码, 文本], ...]}]}]}
+    文本里的 \ue001…\ue002 是小字注释，原样保留给阅读页。
+    """
+    import gzip
+    data = json.loads(gzip.decompress(source_path.read_bytes()).decode("utf-8"))
+    catalog, count = [], 0
+    for volume in data["volumes"]:
+        n = volume["number"]
+        vol_label = f"པོད་{str(n).translate(DIGITS)}།"
+        for w in volume["works"]:
+            t = f"GD{n:02d}-{w['order']:02d}"
+            paras = []
+            for page, body in w["paras"]:
+                body = normalize_tibetan_layout(body.strip())
+                if not TIBETAN.search(body):
+                    continue
+                paras.append([f"{vol_label} {page}".strip(), body])
+            chunks, chunk, size = [], [], 0
+            for para in paras:
+                if chunk and size >= TARGET:
+                    chunks.append(chunk)
+                    chunk, size = [], 0
+                chunk.append(para)
+                size += len(para[1])
+            if chunk:
+                chunks.append(chunk)
+            folder = output / t
+            folder.mkdir()
+            parts = []
+            for i, chunk in enumerate(chunks, 1):
+                dump(folder / f"{i}.json", {"t": t, "p": i, "paras": chunk})
+                parts.append([str(n), chunk[0][0]])
+            catalog.append({"t": t, "toh": "", "title": w["title"], "zh": w.get("zh", ""),
+                            "sec": vol_label, "parts": parts, "volume": n})
+            count += len(paras)
+    print(f'{collection["zh"]}: {len(catalog)} works, {count} paragraphs, '
+          f'{sum(len(e["parts"]) for e in catalog)} reader sections', flush=True)
+    return catalog
+
+
 def build_collection(collection, archive_path, output):
+    if collection.get("format") == "local-works":
+        return build_local_works(collection, archive_path, output)
     if collection.get("format") == "local":
         return build_local_collection(collection, archive_path, output)
     if collection.get("record_entries"):
@@ -458,7 +503,7 @@ def main():
                     for entry in entries:
                         entry["edition"] = "八蚌OCR对勘本" if entry["volume"] <= 54 else "八蚌OCR补充本"
                 catalog.extend(entries)
-                if args.source_dir and collection.get("format") != "local":
+                if args.source_dir and collection.get("format") not in ("local", "local-works"):
                     CACHE.mkdir(parents=True, exist_ok=True)
                     cached = CACHE / (collection["archive"] if collection.get("format") == "tei" else f'{collection["id"]}-{collection["commit"]}.zip')
                     if archive.resolve() != cached.resolve():

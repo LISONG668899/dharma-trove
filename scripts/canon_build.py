@@ -192,6 +192,7 @@ NSHARD = 256
 
 
 def syllables(text):
+    text = text.replace('\ue001', ' ').replace('\ue002', ' ')   # 小字注释记号
     return [x for x in SYL_SPLIT.split(text) if x and re.search(r'[\u0F40-\u0FBC]', x)]
 
 

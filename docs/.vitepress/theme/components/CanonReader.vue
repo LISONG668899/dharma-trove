@@ -132,6 +132,12 @@ async function load(push = false, t?: string, p?: number) {
 }
 
 /** 从搜索结果进来（地址带 &q=…）：把查询的字在正文里标出来，并滚到第一处 */
+/** 段落正文：转义后把 \ue001…\ue002（小字注释，如 PKTC 录入本的 yig chung）排成小号字 */
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+function bodyHtml(t: string) {
+  if (t.indexOf('\ue001') < 0) return esc(t)
+  return esc(t).replace(/\ue001/g, '<span class="dt-yc">').replace(/\ue002/g, '</span>')
+}
 function markQuery() {
   const H = (window as any).Highlight, reg = (CSS as any).highlights
   const q = new URLSearchParams(location.search).get('q') || ''
@@ -141,15 +147,18 @@ function markQuery() {
   if (!body) return
   const ranges: Range[] = []
   for (const p of body.querySelectorAll('p')) {
-    const t = p.firstChild as Text | null
-    if (!t || t.nodeType !== 3) continue
-    const map: number[] = []
+    // 一段可能含小字注释（多个文字节点）：把全段文字连起来找，再映射回各节点
+    const map: [Text, number][] = []
     let flat = ''
-    for (let i = 0; i < t.data.length; i++) if (!/\s/.test(t.data[i])) { flat += t.data[i]; map.push(i) }
+    const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT)
+    for (let n = walker.nextNode() as Text | null; n; n = walker.nextNode() as Text | null) {
+      for (let i = 0; i < n.data.length; i++) if (!/\s/.test(n.data[i])) { flat += n.data[i]; map.push([n, i]) }
+    }
     let at = flat.indexOf(q)
     while (at >= 0) {
       const r = document.createRange()
-      r.setStart(t, map[at]); r.setEnd(t, map[at + q.length - 1] + 1)
+      const a = map[at], b = map[at + q.length - 1]
+      r.setStart(a[0], a[1]); r.setEnd(b[0], b[1] + 1)
       ranges.push(r)
       at = flat.indexOf(q, at + q.length)
     }
@@ -202,7 +211,7 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
 
       <div class="dt-reader-body" :class="{ dim: loading }" :data-reader-path="readerMeta?.path" :data-reader-title="readerMeta?.title" :data-reader-cat="readerMeta?.cat" :data-reader-src="readerMeta?.src">
         <!-- 函与叶码用 CSS ::before 显示，不进入选中的文字，翻译和收藏只取经文本身 -->
-        <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" lang="bo" :data-f="pa[0]" :data-display-f="displayRef(pa[0])" :title="pa[0]">{{ pa[1] }}</p>
+        <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" lang="bo" :data-f="pa[0]" :data-display-f="displayRef(pa[0])" :title="pa[0]" v-html="bodyHtml(pa[1])"></p>
       </div>
 
       <nav v-if="total > 1" class="dt-reader-nav">
