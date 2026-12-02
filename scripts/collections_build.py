@@ -102,6 +102,13 @@ def dump(path, data):
 
 
 def archive_for(collection, directory):
+    if collection.get("format") == "local":
+        # 仓库内自带的源文件（如第三世噶玛巴全集：由排印原稿转出），按 sha256 校验
+        path = ROOT / collection["source"]
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        if digest != collection["source_sha256"]:
+            raise ValueError(f"Source checksum mismatch: {path}")
+        return path
     if collection.get("format") == "tei":
         return tei_archive_for(collection, directory)
     identifier = collection["id"]
@@ -305,7 +312,51 @@ def build_tei_collection(collection, archive_path, output):
     return catalog
 
 
+def build_local_collection(collection, source_path, output):
+    """仓库自带源文件：{volumes:[{number, base, pages:[[图号, 文本, 来源], ...]}]}。
+
+    来源为 pdf 的页面是排印原稿转出的 Unicode 文字，只做空格规范；
+    来源为 ocr 的页面（原稿缺页）与其他合集一样先清理 OCR 杂字。
+    """
+    import gzip
+    data = json.loads(gzip.decompress(source_path.read_bytes()).decode("utf-8"))
+    catalog, count = [], 0
+    for volume in data["volumes"]:
+        n, base = volume["number"], volume["base"]
+        paras = []
+        for number, body, origin in volume["pages"]:
+            body = body.strip()
+            if not TIBETAN.search(body):
+                continue
+            body = clean_ocr(body) if origin == "ocr" else body
+            paras.append([f"པོད་{str(n).translate(DIGITS)}། {number}", normalize_tibetan_layout(body)])
+        chunks, chunk, size = [], [], 0
+        for para in paras:
+            if chunk and size >= TARGET:
+                chunks.append(chunk)
+                chunk, size = [], 0
+            chunk.append(para)
+            size += len(para[1])
+        if chunk:
+            chunks.append(chunk)
+        folder = output / base
+        folder.mkdir()
+        parts = []
+        for i, chunk in enumerate(chunks, 1):
+            dump(folder / f"{i}.json", {"t": base, "p": i, "paras": chunk})
+            parts.append([str(n), chunk[0][0]])
+        volume_title = f"པོད་{str(n).translate(DIGITS)}།"
+        catalog.append({"t": base, "toh": "", "title": f'{collection["bo"]} {volume_title}',
+                        "sec": volume_title, "parts": parts, "volume": n})
+        count += len(paras)
+    print(f'{collection["zh"]}: {len(catalog)} volumes, {count} Tibetan pages, '
+          f'{sum(len(e["parts"]) for e in catalog)} reader sections', flush=True)
+    return catalog
+
+
 def build_collection(collection, archive_path, output):
+    if collection.get("format") == "local":
+        return build_local_collection(collection, archive_path, output)
     if collection.get("record_entries"):
         return build_tei_record_collection(collection, archive_path, output)
     if collection.get('format') == 'tei':
@@ -407,7 +458,7 @@ def main():
                     for entry in entries:
                         entry["edition"] = "八蚌OCR对勘本" if entry["volume"] <= 54 else "八蚌OCR补充本"
                 catalog.extend(entries)
-                if args.source_dir:
+                if args.source_dir and collection.get("format") != "local":
                     CACHE.mkdir(parents=True, exist_ok=True)
                     cached = CACHE / (collection["archive"] if collection.get("format") == "tei" else f'{collection["id"]}-{collection["commit"]}.zip')
                     if archive.resolve() != cached.resolve():

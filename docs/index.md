@@ -31,6 +31,8 @@ features:
     link: /丹珠尔/
   - title: <span class="dt-bo" lang="bo" translate="no">ཀློང་ཆེན་རབ་འབྱམས་ཀྱི་གསུང་འབུམ།</span><span class="dt-feat-zh">龙钦巴大师全集</span>
     link: /龙钦巴大师全集/
+  - title: <span class="dt-bo" lang="bo" translate="no">ཀརྨ་པ་རང་བྱུང་རྡོ་རྗེའི་གསུང་འབུམ།</span><span class="dt-feat-zh">第三世噶玛巴全集</span>
+    link: /第三世噶玛巴全集/
   - title: <span class="dt-bo" lang="bo" translate="no">ཏཱ་ར་ནཱ་ཐའི་གསུང་འབུམ།</span><span class="dt-feat-zh">多罗那他全集</span>
     link: /多罗那他全集/
   - title: <span class="dt-bo" lang="bo" translate="no">རྩེ་ལེ་སྣ་ཚོགས་རང་གྲོལ་གྱི་གསུང་འབུམ།</span><span class="dt-feat-zh">策勒那措让卓全集</span>
