@@ -1413,7 +1413,14 @@
         "section_title": "གནས་༡༠།"
       }
     ],
-    "strip_tei_control_markers": true
+    "strip_tei_control_markers": true,
+    "supplement": {
+      "source": "scripts/sources/sheja-dzod-book1.json.gz",
+      "source_sha256": "ae6043a0c1470ac932d746eb74f6a94f009b3f8a0faf0fbdd169506fbcad4284",
+      "after": 1,
+      "section_title": "གནས་༡།",
+      "note": "第一品自释（缺第三章），据 Rangjung Yeshe Wiki 威利转写（Rangjung Yeshe Translations & Publications 录入）经 Internet Archive 存档转为藏文"
+    }
   },
   {
     "key": "taranatha",

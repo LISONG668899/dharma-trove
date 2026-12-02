@@ -10,7 +10,7 @@ sidebar: false
 
 蒋贡康楚·罗卓泰耶（1813—1899）《五大宝藏》之一，又称《知识总汇》《知识宝藏》，是他自撰根本颂并亲作注释的显密百科全书，以三学为纲，把宇宙世间、佛陀出世、教法流传、戒律、闻思修、显密地道直至果位，依次贯通，兼摄各派之说。
 
-全书分根本颂《遍知所知》与自释《所知无边海》两部分，十品，每品四章。本站所据电子本共十条：第一条为根本颂全文与提要《所知明示》，其余九条为第二至第十品的自释，第一品《器情世间》的自释不在此本中，该品四章暂链到根本颂；其中第四章《宣说形成轮回的因缘》本站已有据藏文自释译出的汉译全文，点击直接打开。下列各品章名取自自释每章末尾的结题语，中文篇名为本站所译，仅供检索参考，点击即跳到该章开头。选中文本可在线翻译与收藏。
+全书分根本颂《遍知所知》与自释《所知无边海》两部分，十品，每品四章。本站所据电子本共十条：第一条为根本颂全文与提要《所知明示》，其余九条为第二至第十品的自释。第一品《器情世间》的自释不在此本中，今据 Rangjung Yeshe Wiki 的威利转写（Rangjung Yeshe Translations & Publications 录入，经 Internet Archive 存档）转成藏文补入，其中第三章《时轮宗之特说》转写缺，仍链到根本颂；第四章本站另有汉译全文《<a href="/大圆满/蒋贡康楚《知识总汇·宣说形成轮回的因缘》">宣说形成轮回的因缘</a>》。补入部分系转写转换，个别字可能有误。下列各品章名取自自释每章末尾的结题语，中文篇名为本站所译，仅供检索参考，点击即跳到该章开头。选中文本可在线翻译与收藏。
 
 <details class="dt-toc notranslate" translate="no">
 <summary>根本颂　<span class="dt-bo" lang="bo">ཤེས་བྱ་ཀུན་ཁྱབ།</span>　《遍知所知》十品与提要</summary>
@@ -30,12 +30,12 @@ sidebar: false
 </details>
 
 <details class="dt-toc notranslate" translate="no">
-<summary>第 1 品　<span class="dt-bo" lang="bo">གནས་དང་པོ།</span>　所化刹土·器情世间（自释缺，链接为根本颂）</summary>
+<summary>第 1 品　<span class="dt-bo" lang="bo">གནས་དང་པོ།</span>　所化刹土·器情世间</summary>
 <ol>
-<li><span class="pg">1</span><a href="/所知藏/read?t=UT5488-001-0001&amp;pg=2"><span class="t"><span class="dt-bo" lang="bo">ཞིང་ཁམས་སྤྱིར་བསྟན་པ་ཐེག་པ་ཆེན་པོའི་ལུགས་ལྟར་བརྗོད་པ།</span><span class="zh">依大乘宗总说刹土</span></span></a></li>
-<li><span class="pg">2</span><a href="/所知藏/read?t=UT5488-001-0001&amp;pg=4"><span class="t"><span class="dt-bo" lang="bo">འཇིག་རྟེན་བྱེ་བྲག་ཏུ་བསྟན་པ་ཐེག་དམན་དང་ཐུན་མོང་དུ་བརྗོད་པ།</span><span class="zh">依小乘及共乘别说世间</span></span></a></li>
-<li><span class="pg">3</span><a href="/所知藏/read?t=UT5488-001-0001&amp;pg=6"><span class="t"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་ལུགས་དམིགས་སུ་བསལ་བ་དང་འཇལ་བྱེད་ཚད་བརྗོད་པ།</span><span class="zh">时轮宗之特说与度量</span></span></a></li>
-<li><span class="pg">4</span><a href="/大圆满/蒋贡康楚《知识总汇·宣说形成轮回的因缘》"><span class="t"><span class="dt-bo" lang="bo">འཁོར་བ་འགྲུབ་བྱེད་རྒྱུ་རྐྱེན་བསྟན་པ།</span><span class="zh">宣说形成轮回的因缘（本站汉译自释全文）</span></span></a></li>
+<li><span class="pg">1</span><a href="/所知藏/read?t=UT5488-RY-0001&amp;pg=171"><span class="t"><span class="dt-bo" lang="bo">ཞིང་ཁམས་སྤྱིར་བསྟན་པ་ཐེག་པ་ཆེན་པོའི་ལུགས་ལྟར་བརྗོད་པ།</span><span class="zh">依大乘宗总说刹土</span></span></a></li>
+<li><span class="pg">2</span><a href="/所知藏/read?t=UT5488-RY-0001&amp;pg=183"><span class="t"><span class="dt-bo" lang="bo">འཇིག་རྟེན་བྱེ་བྲག་ཏུ་བསྟན་པ་ཐེག་དམན་དང་ཐུན་མོང་དུ་བརྗོད་པ།</span><span class="zh">依小乘及共乘别说世间</span></span></a></li>
+<li><span class="pg">3</span><a href="/所知藏/read?t=UT5488-001-0001&amp;pg=6"><span class="t"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་ལུགས་དམིགས་སུ་བསལ་བ་དང་འཇལ་བྱེད་ཚད་བརྗོད་པ།</span><span class="zh">时轮宗之特说与度量（自释缺，链接为根本颂）</span></span></a></li>
+<li><span class="pg">4</span><a href="/所知藏/read?t=UT5488-RY-0001&amp;pg=232"><span class="t"><span class="dt-bo" lang="bo">འཁོར་བ་འགྲུབ་བྱེད་རྒྱུ་རྐྱེན་བསྟན་པ།</span><span class="zh">宣说形成轮回的因缘</span></span></a></li>
 </ol>
 </details>
 

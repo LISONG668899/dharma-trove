@@ -435,6 +435,47 @@ def build_local_works(collection, source_path, output):
     return catalog
 
 
+
+def add_supplement(collection, catalog, output):
+    """电子底本缺的部分另由仓库内的补充源文件补上（如所知藏第一品自释），插在指定位置之后。
+
+    源文件格式同 build_local_collection；段首标签为“分节名 + 页码”，供 pg= 跳转。
+    """
+    sup = collection.get("supplement")
+    if not sup:
+        return catalog
+    import gzip
+    path = ROOT / sup["source"]
+    raw = path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != sup["source_sha256"]:
+        raise ValueError(f"Source checksum mismatch: {path}")
+    data = json.loads(gzip.decompress(raw).decode("utf-8"))
+    added = []
+    for volume in data["volumes"]:
+        base, section = volume["base"], sup["section_title"]
+        paras = [[f"{section} {number}", normalize_tibetan_layout(body.strip())]
+                 for number, body, _ in volume["pages"] if TIBETAN.search(body)]
+        chunks, chunk, size = [], [], 0
+        for para in paras:
+            if chunk and size >= TARGET:
+                chunks.append(chunk)
+                chunk, size = [], 0
+            chunk.append(para)
+            size += len(para[1])
+        if chunk:
+            chunks.append(chunk)
+        folder = output / base
+        folder.mkdir()
+        parts = []
+        for i, chunk in enumerate(chunks, 1):
+            dump(folder / f"{i}.json", {"t": base, "p": i, "paras": chunk})
+            parts.append([str(volume["number"]), chunk[0][0]])
+        added.append({"t": base, "toh": "", "title": f'{collection["bo"]} {section}',
+                      "sec": section, "parts": parts, "volume": volume["number"]})
+        print(f'{collection["zh"]}: supplement {base}, {len(paras)} pages', flush=True)
+    at = sup.get("after", len(catalog))
+    return catalog[:at] + added + catalog[at:]
+
 def build_collection(collection, archive_path, output):
     if collection.get("format") == "local-works":
         return build_local_works(collection, archive_path, output)
@@ -443,7 +484,8 @@ def build_collection(collection, archive_path, output):
     if collection.get("record_entries"):
         return build_tei_record_collection(collection, archive_path, output)
     if collection.get('format') == 'tei':
-        return build_tei_collection(collection, archive_path, output)
+        catalog = build_tei_collection(collection, archive_path, output)
+        return add_supplement(collection, catalog, output)
     catalog = []
     count = 0
     omitted = 0
