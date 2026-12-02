@@ -216,6 +216,10 @@ def build_tei_record_collection(collection, archive_path, output):
     catalog = []
     all_pages = 0
     omitted = []
+    fixes = {}
+    if collection.get("fixes"):
+        for record, n, wrong, right in json.loads((ROOT / collection["fixes"]).read_text(encoding="utf-8")):
+            fixes.setdefault((record, n), []).append((wrong, right))
     with zipfile.ZipFile(archive_path) as archive:
         names = archive.namelist()
         for volume in collection["volumes"]:
@@ -239,6 +243,9 @@ def build_tei_record_collection(collection, archive_path, output):
                     all_pages += 1
                     body = "".join(page.itertext()).strip()
                     body = unswap_tsheg(from_dedris(body) if legacy else body)
+                    for wrong, right in fixes.get((record, page.get("n", "")), []):
+                        # 与八蚌本互校所得的个别录入错字：错形在全书仅一两见，只换本页这一处
+                        body = re.sub(r"(?<![\u0f40-\u0fbc])" + re.escape(wrong) + r"(?![\u0f40-\u0fbc])", right, body, count=1)
                     if body:
                         paras.append([f"{section} {record} · {page.get('n', '')}", body])
                 if not paras and record in collection.get("empty_records", []):
@@ -267,6 +274,15 @@ def build_tei_record_collection(collection, archive_path, output):
                 catalog.append({"t": record, "toh": "", "title": title,
                                 "sec": section, "parts": parts, "volume": n,
                                 "edition": collection["edition"]})
+    if collection.get("titles"):
+        # 本站整理的篇名：{记录号: [藏文篇名, 中文译名]}，供卷目录显示；正文与 title 字段不变
+        titles = json.loads((ROOT / collection["titles"]).read_text(encoding="utf-8"))
+        for entry in catalog:
+            bo, zh = titles.get(entry["t"], ["", ""])
+            if bo:
+                entry["bo"] = bo
+            if zh:
+                entry["zh"] = zh
     if (len(catalog) + len(omitted) != collection["records"] or all_pages != collection["pages"]
             or sorted(omitted) != sorted(collection.get("empty_records", []))):
         raise ValueError(f"TEI record/page count mismatch: {collection['id']}")

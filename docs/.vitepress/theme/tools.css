@@ -860,6 +860,8 @@ html.dark .VPHome .VPFeatures .item .VPFeature.link:hover {
 .vp-doc ol.dt-texts.dt-volume-texts li { margin: 0; padding: 9px 0; border-bottom: 1px solid var(--vp-c-divider); }
 .vp-doc ol.dt-texts.dt-volume-texts a { display: block; color: var(--vp-c-text-1); text-decoration: none; overflow-wrap: anywhere; }
 .vp-doc ol.dt-texts.dt-volume-texts a:hover { color: var(--dt-gold); }
+.vp-doc ol.dt-texts.dt-volume-texts a .dt-bo { display: block; }
+.vp-doc ol.dt-texts.dt-volume-texts a .zh { display: block; margin-top: 2px; font-size: 13.5px; line-height: 1.5; color: var(--vp-c-text-2); }
 .vp-doc .dt-volume-catalog .dt-reader-nav a { text-decoration: none; font-size: 13px; }
 .vp-doc .dt-volume-catalog .dt-reader-nav { gap: 8px; }
 /* Edition information is available on demand, never an interruption to reading. */

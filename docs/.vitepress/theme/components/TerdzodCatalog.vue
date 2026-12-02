@@ -3,7 +3,7 @@ import { computed, onMounted, onBeforeUnmount, ref, nextTick } from 'vue'
 import { withBase } from 'vitepress'
 import { T, watchScript } from '../saved'
 
-interface RecordEntry { t: string; title: string; volume: number; edition?: string }
+interface RecordEntry { t: string; title: string; volume: number; edition?: string; bo?: string; zh?: string }
 const records = ref<RecordEntry[]>([])
 const volume = ref(0)
 const loading = ref(true)
@@ -53,10 +53,10 @@ onBeforeUnmount(() => window.removeEventListener('popstate', readVolume))
       <p v-if="loading" class="dt-catalog-status">{{ T('目录载入中……', '目錄載入中……') }}</p>
       <p v-else-if="error" class="dt-catalog-status">{{ T('本卷目录暂时无法加载。', '本卷目錄暫時無法載入。') }} <button class="dt-tool" type="button" @click="load">{{ T('重试', '重試') }}</button></p>
       <template v-else>
-        <p class="dt-catalog-status">{{ T('共', '共') }} {{ entries.length }} {{ T('条 · 底本题名或首句', '條 · 底本題名或首句') }}</p>
+        <p class="dt-catalog-status">{{ T('共', '共') }} {{ entries.length }} {{ T('条 · 藏文为底本题名（无题名者录首句），中文篇名为本站所译，仅供检索参考', '條 · 藏文為底本題名（無題名者錄首句），中文篇名為本站所譯，僅供檢索參考') }}</p>
         <ol class="dt-texts dt-volume-texts notranslate" translate="no">
           <li v-for="entry in entries" :key="entry.t">
-            <a :href="withBase('/大宝伏藏/read?t=' + encodeURIComponent(entry.t) + '&p=1')" class="dt-bo" lang="bo">{{ entry.title }}</a>
+            <a :href="withBase('/大宝伏藏/read?t=' + encodeURIComponent(entry.t) + '&p=1')"><span class="dt-bo" lang="bo">{{ entry.bo || entry.title }}</span><span v-if="entry.zh" class="zh">{{ entry.zh }}</span></a>
           </li>
         </ol>
       </template>

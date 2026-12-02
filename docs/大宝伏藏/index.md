@@ -11,7 +11,7 @@ sidebar: false
 
 《大宝伏藏》是蒋贡康楚·罗卓泰耶（1813—1899）《五大宝藏》中规模最大的一部，十九世纪在蒋扬钦哲旺波（1820—1892）的襄助下编成，依宁玛派生起、圆满、大圆满的次第，汇集历代伏藏师所取伏藏的根本法、灌顶、修法仪轨与窍诀，至今仍是宁玛派传授伏藏法的主要依据。
 
-本站优先提供雪谦出版社2007—2008年版第1—54卷电子录入文本，按底本的3,093个有正文的文献记录阅读（原3,096条记录中有3条为空）；第55—61卷采用2009年八蚌寺出版社OCR转录本。两种底本尚未逐篇对校，卷次相同不代表内容完全相同。原有61卷全部保留，可检索、阅读、翻译及收藏。
+本站正文以雪谦出版社2007—2008年版第1—54卷电子录入文本为底本，按底本的3,093个有正文的文献记录阅读（原3,096条记录中有3条为空）；曾以2009年八蚌寺出版社61卷版OCR本参校，只改正录入本中两本对得上、而八蚌本明显无误的个别错字（共35处）。第55—61卷雪谦录入本未收，采用八蚌寺本OCR转录，作为补充卷。
 
 ## 雪谦录入本 · 第1—54卷
 
@@ -72,7 +72,7 @@ sidebar: false
 <a class="dt-secbtn" href="/大宝伏藏/volume?v=54"><span class="dt-bo">པོད་༥༤།</span><span class="dt-sec-zh">第 54 卷</span></a>
 </div>
 
-## 八蚌补充本 · 第55—61卷
+## 八蚌补充卷 · 第55—61卷
 
 <div class="dt-secgrid notranslate" translate="no">
 <a class="dt-secbtn" href="/大宝伏藏/read?t=I8LS31124&amp;p=1"><span class="dt-bo">པོད་༥༥།</span><span class="dt-sec-zh">第 55 卷</span></a>
@@ -84,7 +84,6 @@ sidebar: false
 <a class="dt-secbtn" href="/大宝伏藏/read?t=I8LS31130&amp;p=1"><span class="dt-bo">པོད་༦༡།</span><span class="dt-sec-zh">第 61 卷</span></a>
 </div>
 
-[查看完整61卷八蚌对勘本](/大宝伏藏/alternate)（保留原阅读地址及收藏）
 
 <details class="dt-collection-source">
   <summary>文献来源</summary>
