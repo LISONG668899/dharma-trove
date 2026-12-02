@@ -689,74 +689,12 @@
     "key": "jigme-lingpa",
     "zh": "晋美林巴全集",
     "bo": "འཇིགས་མེད་གླིང་པའི་གསུང་འབུམ།",
-    "id": "I51353DE3",
-    "commit": "0923c7e2d7dbbfd740303528c2c7ae626527f820",
-    "bdrc": "W27300",
-    "volumes": [
-      {
-        "number": 1,
-        "base": "I4436",
-        "intro": 2,
-        "text_sha256": "aa01f98694b2ad67a7c714e17996fe89bc69092a471a2adcac722fd49b18dd6b",
-        "pages_sha256": "7a54427f28046fbd1fc71871c83c09ecd44ea8c0d01b3a8b6be73cca0605eaba"
-      },
-      {
-        "number": 2,
-        "base": "I4437",
-        "intro": 2,
-        "text_sha256": "e826f41487c767936ba8b35b0002de5f6edbfaac5831a278638ad4f0b0d85335",
-        "pages_sha256": "ce8cf6d84580e4e3d3489b82bf7d8ac04c22248f75bd5f88e43304215b56c53a"
-      },
-      {
-        "number": 3,
-        "base": "I4438",
-        "intro": 2,
-        "text_sha256": "2a4781221626597e70c391fd2ee5776233dd3f0d69fd49377fb72de584c33028",
-        "pages_sha256": "6979b885b17d17b8f535cd8c508da42efe2d7de25fec793393b5adf993296ef0"
-      },
-      {
-        "number": 4,
-        "base": "I4439",
-        "intro": 2,
-        "text_sha256": "5b53b70afe89c0e98d5446faedba30bd9aa6103b7c1aceb4d89226cf229b8bbb",
-        "pages_sha256": "7de3b6d2cb840f91c893a3e081f66497031be6e14d8d2de4c727c0a48e8476b6"
-      },
-      {
-        "number": 5,
-        "base": "I4440",
-        "intro": 2,
-        "text_sha256": "f4fd28c477c65a3d9c56a5f2e5b1c1fa1abb5da70e0cab343a5e4c51d5b86f99",
-        "pages_sha256": "8add5be48577a3d1ed9793961c92cfd72d334c752f85b1374ff3f0fb4e45f19f"
-      },
-      {
-        "number": 6,
-        "base": "I4441",
-        "intro": 2,
-        "text_sha256": "47d80ec807d77157d0c705ffc209724dfe454e4423f351f6dc0ec064dad2f6d4",
-        "pages_sha256": "13af7ab807fa5e7f2adf8be25fe44c73f3d5248d7bf72ec7fcc43311d40d0c74"
-      },
-      {
-        "number": 7,
-        "base": "I4442",
-        "intro": 2,
-        "text_sha256": "9b7f5e1823cdd506a2c1d924f694f352a275744f4aeb7bd4ae3b0336cb0dbc28",
-        "pages_sha256": "70bc8738c55c0890610dc7e0a772ff73a428dcf6356479f98c15a240e39436da"
-      },
-      {
-        "number": 8,
-        "base": "I4443",
-        "intro": 2,
-        "text_sha256": "1ac51ef125773cc4a5238c5c998fc2674665853add4eec919daced780bed6e6b",
-        "pages_sha256": "8dbab6f4e511fdef7175415636afafbf4081cfa116c65e19bc8285cc4e85f5b5"
-      },
-      {
-        "number": 9,
-        "base": "I4444",
-        "intro": 2,
-        "text_sha256": "f5d67e142b56f6b522ee82db00e884f3e23de0f5e334f99a019944f83ee68986",
-        "pages_sha256": "92379176c9a4cdc7282c509a6d79ea9bfd336510d3b522b0b68f104fee544cc4"
-      }
-    ]
+    "id": "W7477",
+    "bdrc": "W7477",
+    "format": "local",
+    "source": "scripts/sources/jigme-lingpa-collated.json.gz",
+    "source_sha256": "88ef2767d9f91d942e63a10eff73b5411281d47b9e565b09790f54cd49c7725b",
+    "edition": "互校本：阿宗寺版十四函（帕罗重印）OCR为底本，德格版九函（W27300）OCR参校"
   },
   {
     "key": "mipham",
