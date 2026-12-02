@@ -70,6 +70,294 @@ sidebar: false
 <a class="dt-secbtn" href="/第三世噶玛巴全集/read?t=I6493&amp;p=1"><span class="dt-bo">པོད་༡༦།</span><span class="dt-sec-zh">第 16 卷</span></a>
 </div>
 
+## 各卷篇目
+
+篇目依各卷卷首目录排列，点篇名直接打开该篇所在页。少数篇章在正文里找不到对应的篇首（或与目录次第不同），只列篇名，不加链接。
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 1 卷　<span class="dt-bo" lang="bo">པོད་༡།</span>　4 篇</summary>
+<ol>
+<li><span class="pg">7</span><a href="/第三世噶玛巴全集/read?t=I6478&amp;pg=7"><span class="dt-bo" lang="bo">དཔེ་སྒྲིག་གསལ་བཤད</span></a></li>
+<li><span class="pg">13</span><a href="/第三世噶玛巴全集/read?t=I6478&amp;pg=13"><span class="dt-bo" lang="bo">ཀརྨ་པ་རང་བྱུང་རྡོ་རྗེའི་གསུང་འབུམ་དཀར་ཆ</span></a></li>
+<li><span class="pg">53</span><a href="/第三世噶玛巴全集/read?t=I6478&amp;pg=53"><span class="dt-bo" lang="bo">སངས་རྒྱས་སྐྱེས་རབས་ཀྱི་བསྡུས་དོན</span></a></li>
+<li><span class="pg">117</span><a href="/第三世噶玛巴全集/read?t=I6478&amp;pg=117"><span class="dt-bo" lang="bo">སློབ་དཔོན་དཔའ་བོའི་མཛད་པའི་སྐྱེ་རབས་སོ་བཞི་པ</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 2 卷　<span class="dt-bo" lang="bo">པོད་༢།</span>　1 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6479&amp;pg=5"><span class="dt-bo" lang="bo">ཀརྨ་པ་རང་བྱུང་རྡོ་རྗེས་མཛད་པའི་སངས་རྒྱས་ཀྱི་སྐྱེ་རབས</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 3 卷　<span class="dt-bo" lang="bo">པོད་༣།</span>　1 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6480&amp;pg=5"><span class="dt-bo" lang="bo">ཀརྨ་པ་རང་བྱུང་རྡོ་རྗེའི་ཕྱོགས་བསྒྲིགས་མཛད་པའི་རྗེ་བཙུན་མི་ལ་རས་པའི་མགུར་འབུམ་མཛོད་ནག་མ</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 4 卷　<span class="dt-bo" lang="bo">པོད་༤།</span>　12 篇</summary>
+<ol>
+<li class="h"><span class="pg"></span><span class="dt-bo" lang="bo">རྗེ་བཙུན་ཏཻ་ལོ་པ་ནས་རང་བྱུང་རྡོ་རྗེ་ཡན་ཆད་ཀྱི་བཀའ་བརྒྱུད་གསེར་ཕྲེང་གི་བླ་མ་རྣམས་ཀྱི་རྣམ་ཐར་གྱི་སྐོར</span></li>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=5"><span class="dt-bo" lang="bo">གྲུབ་པའི་དབང་ཕྱུག་ཏཻ་ལོ་པ་དང་ནཱ་རོ་པའི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">89</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=89"><span class="dt-bo" lang="bo">མི་ལ་རྡོ་རྗེ་རྒྱལ་མཚན་གྱི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">125</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=125"><span class="dt-bo" lang="bo">ངན་རྫོང་རས་པའི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">135</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=135"><span class="dt-bo" lang="bo">རྒྱལ་སྲས་ཟླ་འོད་གཞོན་ནུའི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">165</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=165"><span class="dt-bo" lang="bo">དུས་གསུམ་མཁྱེན་པ་སེང་གེ་སྒྲ་ཡི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">229</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=229"><span class="dt-bo" lang="bo">འགྲོ་མགོན་རས་པ་ཆེན་པོ་དང་རིན་པོ་ཆེ་སྤོམ་བྲག་པའི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">265</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=265"><span class="dt-bo" lang="bo">བླ་མ་རིན་པོ་ཆེ་ཀརྨ་པཀྴིའི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">297</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=297"><span class="dt-bo" lang="bo">དཔལ་ཨུ་རྒྱན་པའི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">363</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=363"><span class="dt-bo" lang="bo">དཔལ་ཆེན་རང་བྱུང་རྡོ་རྗེའི་རྣམ་ཐར</span></a></li>
+<li><span class="pg">385</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=385"><span class="dt-bo" lang="bo">ཐམས་ཅད་མཁྱེན་པ་རིན་པོ་ཆེ་རང་བྱུང་རྡོ་རྗེའི་རྣམ་པར་ཐར་པ་ཚིགས་སུ་བཅད་པ</span></a></li>
+<li><span class="pg">427</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=427"><span class="dt-bo" lang="bo">ཆོས་རྗེ་རང་བྱུང་རྡོ་རྗེའི་ཐུགས་དམ་བསྟན་འགྱུར་གྱི་དཀར་ཆག</span></a></li>
+<li><span class="pg">607</span><a href="/第三世噶玛巴全集/read?t=I6481&amp;pg=607"><span class="dt-bo" lang="bo">བསྟན་བཅོས་འགྱུར་རོ་འཚལ་གྱི་དཀར་ཆག</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 5 卷　<span class="dt-bo" lang="bo">པོད་༥།</span>　37 篇</summary>
+<ol>
+<li class="h"><span class="pg"></span><span class="dt-bo" lang="bo">གསོལ་འདེབས་སྐོར</span></li>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=5"><span class="dt-bo" lang="bo">བཀའ་བཞི་རྒྱུད་པའི་གསོལ་འདེབས</span></a></li>
+<li class="sub"><span class="pg">11</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=11"><span class="dt-bo" lang="bo">སྦྱོར་དྲུག་རྒྱུད་པའི་གསོལ་འདེབས</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">སངས་རྒྱས་དང་བྱང་ཆུབ་སེམས་དཔའ་ཐམས་ཅད་ཀྱི་ཐུགས་རྗེ་བསྐུལ་བའི་གསོལ་འདེབས</span></li>
+<li class="h"><span class="pg"></span><span class="dt-bo" lang="bo">བསྟོད་ཚོགས་ཀྱི་སྐོར</span></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">མོ་ཤེས་རབ་སྣང་བའི་བསྟོད་པ</span></li>
+<li class="sub"><span class="pg">16</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=16"><span class="dt-bo" lang="bo">བཅོམ་ལྡན་འདས་མགོན་པོ་འཇམ་དཔལ་དབྱངས་ཀྱི་འཕྲིན་ལས་ཕྱོགས་ཅིག་ལ་བསྟོད་པ</span></a></li>
+<li class="sub"><span class="pg">23</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=23"><span class="dt-bo" lang="bo">འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་གི་ཡོན་ཏན་གྱི་ཆ་ཤས་ལ་བསྟོད་པ</span></a></li>
+<li class="sub"><span class="pg">30</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=30"><span class="dt-bo" lang="bo">དཔལ་ཀུན་ཏུ་བཟང་པོ་ལ་བསྟོད་ཅིང་སྨོན་ལམ་བཏབ་པ</span></a></li>
+<li class="sub"><span class="pg">36</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=36"><span class="dt-bo" lang="bo">མཚུར་ཕུའི་བསྟོད་པ</span></a></li>
+<li class="sub"><span class="pg">44</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=44"><span class="dt-bo" lang="bo">དབེན་གནས་བདེ་ཆེན་གྱི་བསྟོད་པ</span></a></li>
+<li class="sub"><span class="pg">47</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=47"><span class="dt-bo" lang="bo">དུས་བཞི་གནས་ལ་བསྔགས་པ</span></a></li>
+<li class="sub"><span class="pg">53</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=53"><span class="dt-bo" lang="bo">རོང་བཙན་ཁ་བ་དཀར་པོའི་བསྟོད་པ</span></a></li>
+<li class="sub"><span class="pg">57</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=57"><span class="dt-bo" lang="bo">མཚུར་ཕུའི་བསྟོད་པ་ཐུང་བ</span></a></li>
+<li class="h"><span class="pg"></span><span class="dt-bo" lang="bo">སྤྲིངས་ཡིག་ཞལ་གདམས་ཀྱི་སྐོར</span></li>
+<li class="sub"><span class="pg">59</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=59"><span class="dt-bo" lang="bo">རི་ཆོས་དངོས་གྲུབ་ཕྲེང་བ</span></a></li>
+<li class="sub"><span class="pg">69</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=69"><span class="dt-bo" lang="bo">ཨང་ཡིག་དང་ཀ་རྩོམ་ཚིགས་སུ་བཅད་པ་གཉིས</span></a></li>
+<li class="sub"><span class="pg">73</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=73"><span class="dt-bo" lang="bo">གསང་ཕུ་པ་ལ་སྤྲིངས་པ</span></a></li>
+<li class="sub"><span class="pg">78</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=78"><span class="dt-bo" lang="bo">རྒྱལ་བ་ཡེ་ཤེས་ལ་སྤྲིངས་པ</span></a></li>
+<li class="sub"><span class="pg">83</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=83"><span class="dt-bo" lang="bo">ལྷ་སྟེང་པ་གཞོན་ནུ་འབུམ་ལ་སྤྲིངས་པ</span></a></li>
+<li class="sub"><span class="pg">85</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=85"><span class="dt-bo" lang="bo">རབ་སྒང་པ་གྲགས་པ་རྒྱལ་མཚན་ལ་སྤྲིངས་པ</span></a></li>
+<li class="sub"><span class="pg">89</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=89"><span class="dt-bo" lang="bo">དཔལ་འབུམ་ལ་གདམས་པ</span></a></li>
+<li class="sub"><span class="pg">90</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=90"><span class="dt-bo" lang="bo">རྨི་ལམ་གྱི་ཚིགས་བཅད</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">རྟོགས་པ་བརྗོད་པ་ཚིགས་སུ་བཅད་པ</span></li>
+<li class="sub"><span class="pg">96</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=96"><span class="dt-bo" lang="bo">ཐེག་པ་མཐའ་དག་གི་དོན་གསལ་བ</span></a></li>
+<li class="sub"><span class="pg">100</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=100"><span class="dt-bo" lang="bo">ཨུ་རྒྱན་པ་མནལ་ལམ་དུ་མཇལ་ལུགས</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">ཡར་ལྷ་ཤམ་པོར་གསུང་པ</span></li>
+<li class="sub"><span class="pg">105</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=105"><span class="dt-bo" lang="bo">སེམས་འཁྲུལ་ཚུལ་བརྗོད་པ</span></a></li>
+<li class="sub"><span class="pg">110</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=110"><span class="dt-bo" lang="bo">བདུད་ངོས་འཛིན་བཅོ་ལྔ་པ</span></a></li>
+<li class="sub"><span class="pg">113</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=113"><span class="dt-bo" lang="bo">བསམ་གཏན་གྱི་སྐྱོན་ངོས་འཛིན</span></a></li>
+<li class="sub"><span class="pg">114</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=114"><span class="dt-bo" lang="bo">བསྟན་བཅོས་མཐོར་བུ་བརྒྱ་ཅུ་རྩགཉིས་པ</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">རང་བྱུང་རྡོ་རྗེའི་གསུང་མགུར་ཕྱོགས་སྡེབས</span></li>
+<li class="sub"><span class="pg">301</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=301"><span class="dt-bo" lang="bo">གཞན་གྱི་རྒྱུད་ལ་ཕན་པའི་ཁྲིམས་ཡིག</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">འཁོར་བ་ལ་ངེས་པར་འབྱུང་བ་རང་ལ་གྲོས་འདེབས</span></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">འོད་དཔག་མེད་ལ་བསྟོད་པ་ཞིང་མཆོག་སྒོ་འབྱེད</span></li>
+<li><span class="pg">363</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=363"><span class="dt-bo" lang="bo">ཡང་གསུང་མགུར་ཐོར་བུ་བ་འགའ་ཞིག</span></a></li>
+<li><span class="pg">421</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=421"><span class="dt-bo" lang="bo">དགའ་ལྡན་ལྷའི་མདོ</span></a></li>
+<li><span class="pg">447</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=447"><span class="dt-bo" lang="bo">ཆོས་མངོན་པའི་ཕུང་པོ་ལྔའི་རབ་ཏུ་བྱེད་པའི་གཞུང</span></a></li>
+<li><span class="pg">461</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=461"><span class="dt-bo" lang="bo">དམ་པའི་ཆོས་དྲན་པ་ཉེ་བར་བཞག་པའི་བསྡུས་དོན</span></a></li>
+<li><span class="pg">477</span><a href="/第三世噶玛巴全集/read?t=I6482&amp;pg=477"><span class="dt-bo" lang="bo">དམ་པའི་ཆོས་དྲན་པ་ཉེ་བར་བཞག་པའི་མདོ་ཡི་དོན་གསལ་བར་བྱེད་པའི་བསྟན་བཅོས</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 6 卷　<span class="dt-bo" lang="bo">པོད་༦།</span>　6 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6483&amp;pg=5"><span class="dt-bo" lang="bo">དྲན་པ་ཉེར་བར་བཞག་པའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ</span></a></li>
+<li><span class="pg">225</span><a href="/第三世噶玛巴全集/read?t=I6483&amp;pg=225"><span class="dt-bo" lang="bo">སྡུད་པ་ཚིགས་སུ་བཅད་པའི་ས་བཅད</span></a></li>
+<li><span class="pg">241</span><a href="/第三世噶玛巴全集/read?t=I6483&amp;pg=241"><span class="dt-bo" lang="bo">འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་སྡུད་པ་ཚིགས་སུ་བཅད་པའི་ཊིཀྐ་ཡིད་བཞིན་གྱི་ནོར་བུ་རིན་པོ་ཆེ་ཕ་རོལ་ཏུ་ཕྱིན་པ་རྒྱ་མཚོའི་སྡེ</span></a></li>
+<li><span class="pg">383</span><a href="/第三世噶玛巴全集/read?t=I6483&amp;pg=383"><span class="dt-bo" lang="bo">མངོན་པར་རྟོགས་པའི་རྒྱན་གྱི་ས་བཅད་སྣང་བྱེད་སྒྲོན་མེ་གཞུང་དང་བཅས་པ</span></a></li>
+<li><span class="pg">433</span><a href="/第三世噶玛巴全集/read?t=I6483&amp;pg=433"><span class="dt-bo" lang="bo">ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་སྐབས་བརྒྱད་སྟོང་ཐུན</span></a></li>
+<li><span class="pg">495</span><a href="/第三世噶玛巴全集/read?t=I6483&amp;pg=495"><span class="dt-bo" lang="bo">ཆོས་དང་ཆོས་ཉིད་རྣམ་པར་འབྱེད་པའི་བསྟན་བཅོས་ཀྱི་རྣམ་པར་བཤད་པའི་རྒྱན་ཅེས་ཞེས་བྱ་བ</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 7 卷　<span class="dt-bo" lang="bo">པོད་༧།</span>　9 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=5"><span class="dt-bo" lang="bo">དབུ་མ་ཆོས་དབྱིངས་བསྟོད་པའི་རྣམ་པར་བཤད་པ</span></a></li>
+<li><span class="pg">131</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=131"><span class="dt-bo" lang="bo">ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས་ཀྱི་འགྲེལ་པ་གསལ་བ་ཉི་མའི་སྙིང་པོ</span></a></li>
+<li><span class="pg">269</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=269"><span class="dt-bo" lang="bo">རླུང་སེམས་གནད་ཀྱི་ལྡེ་མིག</span></a></li>
+<li><span class="pg">275</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=275"><span class="dt-bo" lang="bo">རྣམ་ཤེས་དང་ཡེ་ཤེས་བསྟན་པའི་བསྟན་བཅོས</span></a></li>
+<li><span class="pg">283</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=283"><span class="dt-bo" lang="bo">དེ་བཞིན་གཤེགས་པའི་སྙིང་པོ་བསྟན་པའི་ས་བཅད</span></a></li>
+<li><span class="pg">289</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=289"><span class="dt-bo" lang="bo">དེ་བཞིན་གཤེགས་པའི་སྙིང་པོ་བསྟན་པའི་བསྟན་བཅོས</span></a></li>
+<li><span class="pg">299</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=299"><span class="dt-bo" lang="bo">དེ་བཞིན་གཤེགས་པའི་སྙིང་པོ་གཏན་ལ་དབབ་པའི་བསྟན་བཅོས་མཆན་ཅན</span></a></li>
+<li><span class="pg">317</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=317"><span class="dt-bo" lang="bo">ཟབ་མོ་ནང་དོན་གྱི་གཞུང</span></a></li>
+<li><span class="pg">371</span><a href="/第三世噶玛巴全集/read?t=I6484&amp;pg=371"><span class="dt-bo" lang="bo">གསང་སྔགས་ཟབ་མོ་ནང་དོན་གྱི་འགྲེལ་པ</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 8 卷　<span class="dt-bo" lang="bo">པོད་༨།</span>　6 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6485&amp;pg=5"><span class="dt-bo" lang="bo">དམ་ཚིག་རྒྱ་མཚོ་མཐའ་ཡས་པ་རྣམ་པར་སྣང་བར་བྱེད་པ་དྲི་མ་མེད་པའི་སྙིང་པོ</span></a></li>
+<li><span class="pg">119</span><a href="/第三世噶玛巴全集/read?t=I6485&amp;pg=119"><span class="dt-bo" lang="bo">མཁའ་འགྲོ་མ་ཀུན་ཏུ་སྤྱོད་པའི་ས་བཅད</span></a></li>
+<li><span class="pg">131</span><a href="/第三世噶玛巴全集/read?t=I6485&amp;pg=131"><span class="dt-bo" lang="bo">མཁའ་འགྲོ་མ་ཀུན་ཏུ་སྤྱོད་པའི་རྒྱུད་ཀྱི་འགྲེལ་པ</span></a></li>
+<li><span class="pg">257</span><a href="/第三世噶玛巴全集/read?t=I6485&amp;pg=257"><span class="dt-bo" lang="bo">དཔལ་བརྟག་པ་གཉིས་པའི་ས་བཅད</span></a></li>
+<li><span class="pg">281</span><a href="/第三世噶玛巴全集/read?t=I6485&amp;pg=281"><span class="dt-bo" lang="bo">དཔལ་དགྱེས་པ་རྡོ་རྗེའི་རྣམ་པར་བཤད་པ་དྲང་བ་དང་ངེས་པའི་དོན་གསལ་བར་བྱེད་པ་དྲི་མ་མེད་པའི་འོད་ཅེས་བྱ་བ་བརྟག་པ་དང་པོའི་འགྲེལ་བ</span></a></li>
+<li><span class="pg">497</span><a href="/第三世噶玛巴全集/read?t=I6485&amp;pg=497"><span class="dt-bo" lang="bo">དཔལ་དགྱེས་པ་རྡོ་རྗེའི་རྣམ་པར་བཤད་པ་དྲང་བ་དང་ངེས་པའི་དོན་གསལ་བར་བྱེད་པ་དྲི་མ་མེད་པའི་འོད་ཅེས་བྱ་བ་བརྟག་པ་གཉིས་པའི་འགྲེལ་བ</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 9 卷　<span class="dt-bo" lang="bo">པོད་༩།</span>　28 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=5"><span class="dt-bo" lang="bo">རྣལ་འབྱོར་གསུམ་གྱི་སྙིང་པོ་གསལ་བའི་འགྲེལ་པ</span></a></li>
+<li><span class="pg">127</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=127"><span class="dt-bo" lang="bo">དཔལ་གསང་བ་འདུས་པའི་སྒྲུབ་ཐབས་ཕྱི་ནང་གཞན་གསུམ་གསལ་བ</span></a></li>
+<li><span class="pg">159</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=159"><span class="dt-bo" lang="bo">གསང་བ་འདུས་པའི་དབང་གི་ཆོ་ག</span></a></li>
+<li><span class="pg">207</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=207"><span class="dt-bo" lang="bo">ཤྲཱི་མ་ཧཱ་མ་ཡའི་མངོན་རྟོགས་དང་གཏོར་མའི་ཆོ་ག</span></a></li>
+<li><span class="pg">219</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=219"><span class="dt-bo" lang="bo">དཔལ་པདྨ་རྒྱལ་པོའི་རྒྱུད་ཀྱི་བསྡུས་དོན</span></a></li>
+<li class="sub"><span class="pg">224</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=224"><span class="dt-bo" lang="bo">པདྨ་ཟབ་པའི་རྒྱུད་ཀྱི་བསྡུས་དོན</span></a></li>
+<li class="sub"><span class="pg">227</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=227"><span class="dt-bo" lang="bo">པདྨ་ཟབ་པའི་རྒྱུད་ཀྱི་མངོན་རྟོགས</span></a></li>
+<li class="sub"><span class="pg">231</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=231"><span class="dt-bo" lang="bo">ཐུགས་རྗེ་ཆེན་པོ་པདྨ་ཟབ་པའི་བསྐྱེད་རྫོགས་ཀྱི་མན་ངག</span></a></li>
+<li class="sub"><span class="pg">234</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=234"><span class="dt-bo" lang="bo">ཐུགས་རྗེ་ཆེན་པོའི་བཟླས་པའི་མན་ངག</span></a></li>
+<li class="sub"><span class="pg">237</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=237"><span class="dt-bo" lang="bo">པདྨ་སྣང་བའི་དབང་གི་ཆོ་ག་གསལ་བར་བྱེད་པ</span></a></li>
+<li><span class="pg">283</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=283"><span class="dt-bo" lang="bo">རྒྱལ་བ་རྒྱ་མཚོའི་མངོན་རྟོགས</span></a></li>
+<li class="sub"><span class="pg">289</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=289"><span class="dt-bo" lang="bo">བཅོམ་ལྡན་འདས་པདྨ་ཟབ་པའི་མངོན་རྟོགས་ཚིག་ལྷུག་མ</span></a></li>
+<li class="sub"><span class="pg">309</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=309"><span class="dt-bo" lang="bo">རྒྱལ་བ་རྒྱ་མཚོའི་དབང་ཆོག་དྲི་མ་མེད་པའི་དོན་བསྡུས</span></a></li>
+<li class="sub"><span class="pg">334</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=334"><span class="dt-bo" lang="bo">རྒྱལ་བ་རྒྱ་མཚོའི་དབང་ཆོག</span></a></li>
+<li class="sub"><span class="pg">358</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=358"><span class="dt-bo" lang="bo">རྒྱལ་བ་རྒྱ་མཚོའི་དབང་བསྐུར་དང་ཚོགས་མཆོད་ཀྱི་ལག་ལེན</span></a></li>
+<li><span class="pg">367</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=367"><span class="dt-bo" lang="bo">སྤྱན་རས་གཟིགས་ཀྱི་སྒོ་ནས་སྒྲིབ་པ་སྦྱོང་བ</span></a></li>
+<li><span class="pg">383</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=383"><span class="dt-bo" lang="bo">དཔལ་མཁའ་འགྲོ་རྒྱ་མཚོའི་སྙིང་པོའི་མངོན་པར་རྟོགས་པ</span></a></li>
+<li><span class="pg">401</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=401"><span class="dt-bo" lang="bo">མཁའ་འགྲོ་རྒྱ་མཚོའི་དཀྱིལ་འཁོར་ཆེན་པོའི་དབང་གི་ཆོ་ག</span></a></li>
+<li><span class="pg">483</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=483"><span class="dt-bo" lang="bo">ཤེས་རབ་སྣང་བའི་སྒྲུབ་ཐབས་ཕག་མོ་དཀར་མོའི་མེ་མཆོད</span></a></li>
+<li class="sub"><span class="pg">493</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=493"><span class="dt-bo" lang="bo">དཔལ་དྲིལ་བུ་པས་མཛད་པའི་གཞུང་གསུམ་གྱི་ས་བཅད</span></a></li>
+<li class="sub"><span class="pg">497</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=497"><span class="dt-bo" lang="bo">དྲིལ་བུ་པའི་དབང་གི་འཚམས་སྦྱོར</span></a></li>
+<li class="sub"><span class="pg">516</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=516"><span class="dt-bo" lang="bo">དྲིལ་བུ་པའི་ལུས་ཀྱི་དཀྱིལ་འཁོར་གྱི་ཡིག་སྣ</span></a></li>
+<li class="sub"><span class="pg">528</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=528"><span class="dt-bo" lang="bo">ལུས་ཀྱི་དཀྱིལ་འཁོར་གྱི་འཐད་པ་ལུང་སྦྱོར</span></a></li>
+<li class="sub"><span class="pg">537</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=537"><span class="dt-bo" lang="bo">དཀྱིལ་འཁོར་ཀྱི་དེ་ཁོ་ན་ཉིད་སྣང་བ་དྷ་རི་ཀ་པའི་བཞེད་པ</span></a></li>
+<li class="sub"><span class="pg">542</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=542"><span class="dt-bo" lang="bo">དཔལ་བདེ་མཆོག་འཁོར་ལོའི་སྙིང་པོ་བཟླས་ཐབས</span></a></li>
+<li><span class="pg">547</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=547"><span class="dt-bo" lang="bo">དཔལ་ལུ་ཧི་པས་མཛད་པའི་བསྒྲུབ་ཐབས་ཀྱི་བསྡུས་དོན</span></a></li>
+<li class="sub"><span class="pg">551</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=551"><span class="dt-bo" lang="bo">དཔལ་འཁོར་ལོ་སྡོམ་པའི་མངོན་རྟོགས་ལུ་ཧི་པའི་བཞེད་པ</span></a></li>
+<li class="sub"><span class="pg">564</span><a href="/第三世噶玛巴全集/read?t=I6486&amp;pg=564"><span class="dt-bo" lang="bo">དཔལ་འཁོར་ལོ་སྡོམ་པ་ལྷ་དྲུག་ཅུ་རྩ་གཉིས་ཀྱི་མངོན་རྟོགས་ནག་པོ་པའི་བཞེད་པ་བཅས་ལ</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 10 卷　<span class="dt-bo" lang="bo">པོད་༡༠།</span>　30 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=5"><span class="dt-bo" lang="bo">དཔལ་ནག་པོ་པས་མཛད་པའི་དཀྱིལ་འཁོར་ཆོ་གའི་ལག་ལེན་རབ་ཏུ་གསལ་བྱེད</span></a></li>
+<li class="sub"><span class="pg">57</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=57"><span class="dt-bo" lang="bo">འཁོར་ལོ་སྡོམ་པའི་མངོན་རྟོགས་ལྷ་བཅུ་གསུམ་མ</span></a></li>
+<li class="sub"><span class="pg">67</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=67"><span class="dt-bo" lang="bo">འཁོར་ལོ་སྡོམ་པའི་མཆོད་ཕྲེང</span></a></li>
+<li class="sub"><span class="pg">83</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=83"><span class="dt-bo" lang="bo">བདེ་མཆོག་ལྷ་བཅུ་གསུམ་མའི་དབང་ཆོག</span></a></li>
+<li><span class="pg">107</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=107"><span class="dt-bo" lang="bo">རྗེ་བཙུན་རྡོ་རྗེ་རྣལ་འབྱོརམའི་བསྐང་བ་དང་བཤགས་པ</span></a></li>
+<li><span class="pg">115</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=115"><span class="dt-bo" lang="bo">དགྱེས་པ་རྡོ་རྗེའི་མངོན་རྟོགས་ཚིག་བཅད་མ</span></a></li>
+<li class="sub"><span class="pg">129</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=129"><span class="dt-bo" lang="bo">དགྱེས་པ་རྡོ་རྗེ་ལྷ་དགུའི་མངོན་རྟོགས་ཚིག་ལྷུག་མ</span></a></li>
+<li class="sub"><span class="pg">146</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=146"><span class="dt-bo" lang="bo">དགྱེས་པ་རྡོ་རྗེའི་ལུས་དཀྱིལ</span></a></li>
+<li class="sub"><span class="pg">150</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=150"><span class="dt-bo" lang="bo">ཡིག་བརྒྱ་ཁྲོ་བཅུ་བསྡུས་པ</span></a></li>
+<li class="sub"><span class="pg">156</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=156"><span class="dt-bo" lang="bo">དགྱེས་པ་རྡོ་རྗེའི་མཆོད་ཁྲིགས</span></a></li>
+<li class="sub"><span class="pg">173</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=173"><span class="dt-bo" lang="bo">དགྱེས་པ་རྡོ་རྗེའི་དབང་ཆོག</span></a></li>
+<li class="sub"><span class="pg">214</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=214"><span class="dt-bo" lang="bo">བདག་མེད་མའི་བསྐྱེད་རྫོགས་སོགས</span></a></li>
+<li><span class="pg">221</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=221"><span class="dt-bo" lang="bo">དཔལ་དུས་ཀྱི་འཁོར་ལོའི་བསྡུས་དོན་དྲི་མ་མེད་པའི་དོན་གྱི་ཚུལ་གསལ་བར་བྱེད་པའི་རྒྱན</span></a></li>
+<li><span class="pg">285</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=285"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་མངོན་པར་རྟོགས་པ་རྣམ་དག་སྣང་བ</span></a></li>
+<li><span class="pg">321</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=321"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་སྒྲུབ་ཐབས་བསྡུས་པ་ལུས་ཀྱི་དཀྱིལ་འཁོར་ཀྵས་བསྐྱེད་པ</span></a></li>
+<li><span class="pg">331</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=331"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་མངོན་རྟོགས་ཚིག་བཅད་མ</span></a></li>
+<li><span class="pg">347</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=347"><span class="dt-bo" lang="bo">རྡོ་རྗེ་ཤུགས་ཀྱིས་སྒྲུབ་ཐབས</span></a></li>
+<li><span class="pg">359</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=359"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་གཏོར་མ</span></a></li>
+<li><span class="pg">367</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=367"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་དབང་གི་ཆོ་ག་གསལ་བར་བྱེད་པ</span></a></li>
+<li><span class="pg">443</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=443"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་མངོན་རྟོགས་ཀྱི་ཡན་ལག་སྦྱིན་བསྲེག་གི་ལག་ལེན་ཡེ་ཤེས་འོད་ཀྱི་དྲ་བ</span></a></li>
+<li><span class="pg">459</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=459"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་མཆོད་པའི་ཆོ་ག</span></a></li>
+<li><span class="pg">473</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=473"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོ་ནས་བཏུས་པའི་སྤོས་སྦྱོར་རེའུ་མིག</span></a></li>
+<li class="sub"><span class="pg">477</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=477"><span class="dt-bo" lang="bo">དཔལ་ལྷ་མོ་མེ་ལྕེ་འབར་བའི་གླིང་གཞིའི་རྒྱུད་ཀྱི་བསྡུས་དོན</span></a></li>
+<li class="sub"><span class="pg">491</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=491"><span class="dt-bo" lang="bo">ལྷ་མོའི་ཕྱག་རྒྱ</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">ལྷ་མོའི་འཆམས</span></li>
+<li><span class="pg">505</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=505"><span class="dt-bo" lang="bo">རབ་ཏུ་གནས་པ་བུམ་པ་གཉིས་པ</span></a></li>
+<li><span class="pg">533</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=533"><span class="dt-bo" lang="bo">ཡུལ་ཉེར་བཞིའི་ངོས་འཛིན</span></a></li>
+<li><span class="pg">541</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=541"><span class="dt-bo" lang="bo">ཟབ་ལམ་ནཱ་རོ་ཆོས་དྲུག་གི་གསལ་བྱེད་སྤྱི་ཆིངས་ཁྲིད་ཡིག་དང་བཅས་པ</span></a></li>
+<li><span class="pg">599</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=599"><span class="dt-bo" lang="bo">འཁོར་ལོ་ལྔ་མ</span></a></li>
+<li class="sub"><span class="pg">615</span><a href="/第三世噶玛巴全集/read?t=I6487&amp;pg=615"><span class="dt-bo" lang="bo">མན་ངག་གི་རིམ་ཆོས</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 11 卷　<span class="dt-bo" lang="bo">པོད་༡༡།</span>　40 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=5"><span class="dt-bo" lang="bo">སྐུ་གསུམ་ངོ་སྤྲོད</span></a></li>
+<li><span class="pg">25</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=25"><span class="dt-bo" lang="bo">གནས་ལུགས་གསལ་བྱེད་ཡེ་ཤེས་སྒྲོན་མེ</span></a></li>
+<li><span class="pg">49</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=49"><span class="dt-bo" lang="bo">སྤྱིར་སྒོམ་ཆོས་རྗེ་རང་བྱུང་རིན་པོ་ཆེའི་ཟིན་ཐུན</span></a></li>
+<li><span class="pg">57</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=57"><span class="dt-bo" lang="bo">ཕྱག་རྒྱ་ཆེན་པོ་ལྷན་ཅིག་སྐྱེས་སྦྱོར་གྱི་ཁྲིད་ཡིག</span></a></li>
+<li><span class="pg">77</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=77"><span class="dt-bo" lang="bo">རྣལ་འབྱོར་གསུམ་གྱི་སྙིང་པོ་གསལ་བ</span></a></li>
+<li><span class="pg">83</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=83"><span class="dt-bo" lang="bo">རྣལ་འབྱོར་གསུམ་གྱི་ཁྲིད་ཡིག</span></a></li>
+<li><span class="pg">103</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=103"><span class="dt-bo" lang="bo">རྗེ་མི་ལ་བཞད་པ་རྡོ་རྗེའི་གསང་བའི་མགུར་གྱི་རྡོ་རྗེའི་ཚིགས་རྐང་སྦས་དོན་ལྟ་བའི་མིག་འབྱེད</span></a></li>
+<li><span class="pg">133</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=133"><span class="dt-bo" lang="bo">རོ་སྙོམ་སྒང་འདྲི</span></a></li>
+<li><span class="pg">163</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=163"><span class="dt-bo" lang="bo">ཕྱག་རྒྱ་ཆེན་པོ་གངྒཱ་མའི་གཞུང་གི་ས་བཅད</span></a></li>
+<li><span class="pg">165</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=165"><span class="dt-bo" lang="bo">ཕྱག་རྒྱ་ཆེན་པོ་གངྒཱ་མའི་འགྲེལ་པ</span></a></li>
+<li><span class="pg">181</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=181"><span class="dt-bo" lang="bo">རྒྱལ་པོ་དོ་ཧའི་ས་བཅད</span></a></li>
+<li class="sub"><span class="pg">184</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=184"><span class="dt-bo" lang="bo">བཙུན་མོ་དོ་ཧའི་ས་བཅད</span></a></li>
+<li class="sub"><span class="pg">189</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=189"><span class="dt-bo" lang="bo">དོ་ཧ་མཛོད་ཀྱི་བསྡུས་དོན</span></a></li>
+<li><span class="pg">197</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=197"><span class="dt-bo" lang="bo">དོ་ཧ་མཛོད་ཀྱི་གླུ་ཡི་དོན་གསལ་བར་བྱེད་པའི་ཚིག་གི་རྒྱན་དྲི་མ་མེད་པའི་སྒྲོན་མེ</span></a></li>
+<li><span class="pg">269</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=269"><span class="dt-bo" lang="bo">གཅོད་ཀྱི་བཀའ་ཚོམས་ཆེན་མོའི་ས་བཅད</span></a></li>
+<li class="sub"><span class="pg">274</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=274"><span class="dt-bo" lang="bo">གཅོད་ཀྱི་ཊིཀྐ</span></a></li>
+<li><span class="pg">303</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=303"><span class="dt-bo" lang="bo">གཅོད་ཀྱི་ཁྲིད་ཡིག</span></a></li>
+<li><span class="pg">317</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=317"><span class="dt-bo" lang="bo">མ་ཎིའི་བསྟན་བཅོས</span></a></li>
+<li class="sub"><span class="pg">342</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=342"><span class="dt-bo" lang="bo">ཡི་གེ་དྲུག་པའི་བསྔགས་པ</span></a></li>
+<li><span class="pg">345</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=345"><span class="dt-bo" lang="bo">རྫོགས་པ་ཆེན་པོའི་སྙིང་ཐིག་སྤྲོས་བཅས་ཀྱི་དབང་ལྕེ་བཙུན་གྱིས་མཛད་པ</span></a></li>
+<li class="sub"><span class="pg">359</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=359"><span class="dt-bo" lang="bo">རྫོགས་པ་ཆེན་པོའི་དབང་གསུམ་པ</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">དབང་བཞིའི་དུས་དང་མཚན་མ་བསྟན་པའི་ཕྲ་ཐིག</span></li>
+<li><span class="pg">399</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=399"><span class="dt-bo" lang="bo">ཉམས་ལེན་ལག་ཁྲིད་མའི་ཁྲིད་ངོ་མཚར་ཅན</span></a></li>
+<li><span class="pg">445</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=445"><span class="dt-bo" lang="bo">སྨན་གྱི་བསྟན་བཅོས་ སྨན་མིང་རྒྱ་མཚོ</span></a></li>
+<li><span class="pg">627</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=627"><span class="dt-bo" lang="bo">རླུང་དང་རིག་པའི་བཅུད་ལེན</span></a></li>
+<li><span class="pg">631</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=631"><span class="dt-bo" lang="bo">ཆུ་འཐུང་བའི་གདམས་པ</span></a></li>
+<li><span class="pg">639</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=639"><span class="dt-bo" lang="bo">ར་མོ་ཤག་གིས་བཅུད་ལེན</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">དབང་ལག་གི་བཅུད་ལེན</span></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">འོད་ལྡན་སྔོའི་བཅུད་ལེན</span></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">ཡ་མ་སྤྱི་འཇོམས་མན་ངག་དྲུག་པ</span></li>
+<li><span class="pg">515</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=515"><span class="dt-bo" lang="bo">དུས་ཀྱི་འཁོར་ལོའི་མན་ངག་སྣང་བ</span></a></li>
+<li><span class="pg">583</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=583"><span class="dt-bo" lang="bo">ལྔ་བསྡུས་དང་གཟའ་ལྔའི་རྩིས</span></a></li>
+<li class="sub"><span class="pg">595</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=595"><span class="dt-bo" lang="bo">དྷྲུ་བ་འཕོ་བའི་རྩིས</span></a></li>
+<li class="sub"><span class="pg">602</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=602"><span class="dt-bo" lang="bo">ཕྱི་ནང་གི་རྩིས</span></a></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">ཉི་ཁྱིམ་འཕོ་བ</span></li>
+<li class="sub"><span class="pg">—</span><span class="dt-bo" lang="bo">དྷྲུ་བ་སྒྲ་གཅན་འཕོ་བ་དང་གཟའ་ལྔ་བསྡུས་པ</span></li>
+<li class="sub"><span class="pg">608</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=608"><span class="dt-bo" lang="bo">རྒྱུ་སྐར་དུས་ཀྱི་ཕོ་ཉ་སོགས</span></a></li>
+<li><span class="pg">621</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=621"><span class="dt-bo" lang="bo">ངེས་དོན་ཕྱག་རྒྱ་ཆེན་པོའི་སྨོན་ལམ</span></a></li>
+<li><span class="pg">—</span><span class="dt-bo" lang="bo">དགེ་བསྙེན་རྡོ་རྗེ་ཆེན་པོའི་གཏོར་འབུ</span></li>
+<li><span class="pg">647</span><a href="/第三世噶玛巴全集/read?t=I6488&amp;pg=647"><span class="dt-bo" lang="bo">དམ་ཅན་སྐྱེས་བུའི་ལས་བྱང་དང་མངོན་རྟོགས</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 12 卷　<span class="dt-bo" lang="bo">པོད་༡༢།</span>　1 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6489&amp;pg=5"><span class="dt-bo" lang="bo">དྭགས་རམ་པ་ཆོས་རྒྱལ་བསྟན་པས་མཛད་པ། དཔལ་རྡོ་རྗེའི་ཚིག་ཟབ་མོ་ནང་གི་དོན་གྱི་འགྲེལ་བཤད་སེམས་གྱི་རྣམ་པར་ཐར་པ་གསལ་བར་བྱེད་པའི་རྒྱན</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 13 卷　<span class="dt-bo" lang="bo">པོད་༡༣།</span>　1 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6490&amp;pg=5"><span class="dt-bo" lang="bo">ངོ་ཁྲོ་རབ་འབྱམས་པས་མཛད་པ་ཟབ་མོ་ནང་གི་དོན་རྣམ་པར་བཤད་པའི་བསྟན་བཅོས་ཀྱི་ཚིག་དོན་གསལ་བར་བྱེད་པའི་ལེགས་བཤད་ནོར་བུ་རིན་པོ་ཆེའི་ཕྲེང་བ</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 14 卷　<span class="dt-bo" lang="bo">པོད་༡༤།</span>　1 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6491&amp;pg=5"><span class="dt-bo" lang="bo">ཀརྨ་ཕྲིན་ལས་པས་མཛད་པ་ཟབ་མོ་ནང་དོན་གྱི་རྣམ་བཤད་སྙིང་པོ་གསལ་བར་བྱེད་པའི་ཉིན་བྱེད་འོད་ཕྲེང</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 15 卷　<span class="dt-bo" lang="bo">པོད་༡༥།</span>　4 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6492&amp;pg=5"><span class="dt-bo" lang="bo">ཞྭ་དམར་དཀོན་མཆོག་ཡན་ལག་གིས་མཛད་པ་ཟབ་མོ་ནང་དོན་གྱི་མཆན་བུ་མངོན་སུམ་ལམ་བྱེད</span></a></li>
+<li><span class="pg">107</span><a href="/第三世噶玛巴全集/read?t=I6492&amp;pg=107"><span class="dt-bo" lang="bo">ཟབ་མོ་ནང་དོན་གྱི་རྣམ་བཤད་མཐོང་བས་ཁོང་དུ་ཆུད་པ</span></a></li>
+<li><span class="pg">217</span><a href="/第三世噶玛巴全集/read?t=I6492&amp;pg=217"><span class="dt-bo" lang="bo">བསྟན་བཅོས་ཟབ་མོ་ནང་དོན་གྱི་གཏོང་ཐུན་རབ་གསལ་ཉི་མའི་སྙིང་པོ</span></a></li>
+<li><span class="pg">447</span><a href="/第三世噶玛巴全集/read?t=I6492&amp;pg=447"><span class="dt-bo" lang="bo">ཁྲིམས་ཁང་ལོ་ཙཱ་བས་མཛད་པ་ཟབ་མོ་ནང་གི་ཡང་སྙིང་གསང་བ་གསུམ་གྱི་གནད་རྣམ་པར་ཕྱེ་བ་ཞེས་བྱ་བའི་ཟིན་བྲིས</span></a></li>
+</ol>
+</details>
+
+<details class="dt-toc notranslate" translate="no">
+<summary>第 16 卷　<span class="dt-bo" lang="bo">པོད་༡༦།</span>　3 篇</summary>
+<ol>
+<li><span class="pg">5</span><a href="/第三世噶玛巴全集/read?t=I6493&amp;pg=5"><span class="dt-bo" lang="bo">བྱ་བྲལ་བ་རིན་ཆེན་བཟང་པོས་མཛད་པ་ཟབ་མོ་ནང་གི་དོན་གྱི་རྣམ་པར་བཤད་པའི་ཟིན་བྲིས་ལོ་ཆེན་ཞལ་ལུང</span></a></li>
+<li><span class="pg">205</span><a href="/第三世噶玛巴全集/read?t=I6493&amp;pg=205"><span class="dt-bo" lang="bo">ཀོང་སྤྲུལ་ཡོན་ཏན་རྒྱ་མཚོས་མཛད་པ་རྣལ་འབྱོར་བླ་ན་མེད་པའི་རྒྱུད་སྡེ་རྒྱ་མཚོའི་སྙིང་པོ་བསྡུས་པ་ཟབ་མོ་ནང་གི་དོན་ཉུང་ངུའི་ཚིག་གིས་རྣམ་པར་འགྲེལ་བ་ཟབ་དོན་སྣང་བྱེད</span></a></li>
+<li><span class="pg">531</span><a href="/第三世噶玛巴全集/read?t=I6493&amp;pg=531"><span class="dt-bo" lang="bo">ཀརྨ་པ་མཁའ་ཁྱབ་རྡོ་རྗེས་མཛད་པ་ཟབ་མོ་ནང་གི་དོན་གསལ་བར་སྟོན་པའི་གཞུང་བདེ་བླག་ཏུ་རྟོགས་པར་བྱེད་པའི་མཆན་འགྲེལ་རྡོ་རྗེ་སེམས་དཔའི་ཞལ་ལུང་ནོར་བུ་རྣམ་པར་སྣང་བ་དྲི་མ་མེད་པའི་འོད་ལྡེ་བ</span></a></li>
+</ol>
+</details>
+
 <details class="dt-collection-source">
   <summary>文献来源</summary>
   <span class="dt-source-links"><a href="https://library.bdrc.io/show/bdr:MW30541" target="_blank" rel="noopener noreferrer">BDRC W30541</a><a href="https://github.com/OpenPecha-Data/I2CFCCE35" target="_blank" rel="noopener noreferrer">OpenPecha I2CFCCE35（补页）</a></span>

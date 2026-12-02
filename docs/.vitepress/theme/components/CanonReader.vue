@@ -69,7 +69,25 @@ const readerMeta = computed(() => entry.value ? {
 
 function readQuery() {
   const q = new URLSearchParams(location.search)
-  return { t: q.get('t') || '', p: Math.max(1, parseInt(q.get('p') || '1', 10) || 1) }
+  // pg=页号：从文集首页的篇目跳进来，打开该页所在的分段并滚到那一页
+  const pg = parseInt(q.get('pg') || '', 10)
+  return { t: q.get('t') || '', p: Math.max(1, parseInt(q.get('p') || '1', 10) || 1), pg: pg > 0 ? pg : 0, hasP: q.has('p') }
+}
+/** 段首标签形如“པོད་༥། 113”，取末尾的页号 */
+const labelPage = (label: string) => parseInt((label.match(/(\d+)\s*$/) || [])[1] || '', 10) || 0
+function partOfPage(e: Entry, pg: number) {
+  let found = 1
+  e.parts.forEach((pt, i) => { const n = labelPage(pt[1]); if (n && n <= pg) found = i + 1 })
+  return found
+}
+function scrollToPage(pg: number) {
+  const body = document.querySelector('.dt-reader-body')
+  if (!body) return
+  const el = [...body.querySelectorAll<HTMLElement>('p[data-f]')].find(x => labelPage(x.dataset.f || '') >= pg)
+  if (!el) return
+  window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 90) })
+  el.classList.add('dt-target')
+  setTimeout(() => el.classList.remove('dt-target'), 2600)
 }
 
 async function load(push = false, t?: string, p?: number) {
@@ -82,6 +100,8 @@ async function load(push = false, t?: string, p?: number) {
     const cat = await catalog()
     const e = cat.find((x) => x.t === t)
     if (!e) throw new Error('entry-not-found')
+    const jump = !push && q.pg && q.t === t ? q.pg : 0
+    if (jump && !q.hasP) p = partOfPage(e, jump)
     p = Math.min(p, e.parts.length)
     const r = await fetch(withBase(`/canon/${props.coll}/${encodeURIComponent(t)}/${p}.json`))
     if (!r.ok) throw new Error(`body HTTP ${r.status}`)
@@ -98,6 +118,7 @@ async function load(push = false, t?: string, p?: number) {
     document.title = `${e.title} · ${name.value.zh}`
     await nextTick()
     setTimeout(markQuery, 60)
+    if (jump) setTimeout(() => scrollToPage(jump), 80)
     window.dispatchEvent(new CustomEvent('dt-reader', {
       detail: readerMeta.value
     }))
