@@ -951,3 +951,13 @@ html.dark .VPFooter .container::before { animation-name: dt-buddha-glow-dark; }
 
 /* 阅读页小字注释（PKTC 录入本的 yig chung 等）：比正文小两号、颜色略淡 */
 .dt-bo-p .dt-yc { font-size: 0.8em; color: var(--vp-c-text-2); }
+
+/* 阅读页：标题下的中文名，及正文中每篇开头的藏汉篇名（空元素 + CSS 显示，不进入选中的文字） */
+.dt-reader-zh { margin: 0 0 10px !important; font-size: 15px; line-height: 1.7; color: var(--vp-c-text-2); }
+.dt-art { margin: 30px 0 12px; padding: 10px 0 0; border-top: 1px solid var(--dt-gold-line, rgba(201,162,39,.35)); user-select: none; -webkit-user-select: none; }
+.dt-art:first-child { margin-top: 4px; }
+.dt-art::before { content: attr(data-bo); display: block; font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base); font-size: 19px; line-height: 1.9; font-weight: 500; color: var(--vp-c-text-1); }
+.dt-art::after { content: attr(data-zh); display: block; font-size: 15px; line-height: 1.6; color: var(--dt-gold, #b8892b); }
+.dt-art-carry { margin-top: 0; border-top: 0; padding-top: 0; }
+.dt-art-carry::before { font-size: 15px; color: var(--vp-c-text-3); }
+.dt-art-carry::after { font-size: 13.5px; color: var(--vp-c-text-3); }

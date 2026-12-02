@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "docs:dev": "node scripts/collections_prepare.mjs && node scripts/jiaxing_prepare.mjs && vitepress dev docs",
-    "docs:build": "node docs/.vitepress/canon-prebuild.mjs && vitepress build docs && pagefind && node scripts/canon_finalize.mjs",
+    "docs:dev": "node scripts/collections_prepare.mjs && node scripts/jiaxing_prepare.mjs && node scripts/reader_toc.mjs && vitepress dev docs",
+    "docs:build": "node docs/.vitepress/canon-prebuild.mjs && node scripts/reader_toc.mjs && vitepress build docs && pagefind && node scripts/canon_finalize.mjs",
     "docs:preview": "vitepress preview docs",
     "collections:prepare": "node scripts/collections_prepare.mjs",
     "canon:data": "node scripts/collections_prepare.mjs && node scripts/jiaxing_prepare.mjs && node scripts/canon_r2.mjs --root docs/public/canon --manifest docs/public/canon-version.json"

@@ -28,7 +28,7 @@ const NAME = {
 const props = defineProps<{ coll: keyof typeof NAME }>()
 const name = computed(() => NAME[props.coll])
 
-interface Entry { t: string; toh: string; title: string; sec: string; parts: [string, string][]; edition?: string }
+interface Entry { t: string; toh: string; title: string; sec: string; parts: [string, string][]; edition?: string; zh?: string; bo?: string }
 const entry = ref<Entry | null>(null)
 const paras = ref<[string, string][]>([])
 const part = ref(1)
@@ -42,6 +42,45 @@ const catalog = () => (catalogP ||= fetch(withBase(`/canon/${props.coll}/catalog
   if (!Array.isArray(data)) throw new Error('Invalid catalog')
   return data as Entry[]
 }).catch(err => { catalogP = null; throw err }))
+
+// 各篇藏汉篇名（scripts/reader_toc.mjs 由文集首页篇目生成）：{ 卷号: [[页号或记录号, 藏文, 中文], ...] }
+type TocMark = [number | string, string, string]
+let tocP: Promise<Record<string, TocMark[]>> | null = null
+const tocData = () => (tocP ||= fetch(withBase(`/canon-toc/${props.coll}.json`))
+  .then(r => r.ok ? r.json() : {}).catch(() => ({})))
+/** 本段各篇开头所在的段落序号 → 篇名 */
+const heads = ref<Record<number, [string, string][]>>({})
+/** 本段第一段所在的那一篇（本段从某篇中间开始时显示） */
+const carry = ref<[string, string] | null>(null)
+const DIGIT = '༠༡༢༣༤༥༦༧༨༩'
+const volNo = (title: string) => {
+  const m = title.match(/པོད་([༠-༩]+)/)
+  return m ? Number([...m[1]].map(c => DIGIT.indexOf(c)).join('')) : 0
+}
+const zhTitle = computed(() => {
+  const e = entry.value
+  if (!e) return ''
+  if (e.zh) return e.zh
+  const n = name.value.volume ? volNo(e.title) : 0
+  return n ? `${name.value.zh} · 第 ${n} 卷` : ''
+})
+async function placeHeads(e: Entry, p: number) {
+  const marks = (await tocData())[e.t] || []
+  const h: Record<number, [string, string][]> = {}
+  let before: TocMark | null = null
+  const first = paras.value[0]?.[0] || ''
+  for (const m of marks) {
+    const [key, bo, zh] = m
+    const byPage = typeof key === 'number'
+    const inPart = byPage ? partOfPage(e, key) === p : partOfRec(e, key) === p
+    const idx = inPart ? paras.value.findIndex(([l]) => byPage ? labelPage(l) >= key : labelRec(l) >= key) : -1
+    if (idx >= 0) (h[idx] ||= []).push([bo, zh])
+    const pre = byPage ? key <= labelPage(first) : key <= labelRec(first)
+    if (pre && !(idx === 0)) before = m
+  }
+  heads.value = h
+  carry.value = !h[0] && before ? [before[1], before[2]] : null
+}
 
 const secSlug = (s: string) => s.replace(/[།༎\s]/g, '')
 const total = computed(() => entry.value?.parts.length || 0)
@@ -136,6 +175,9 @@ async function load(push = false, t?: string, p?: number) {
     ])
     const url = `${location.pathname}?t=${encodeURIComponent(t)}&p=${p}`
     if (push) history.pushState(null, '', url)   // 翻到别的分段时不再带搜索词
+    heads.value = {}
+    carry.value = null
+    placeHeads(e, p).catch(() => {})
     document.title = `${e.title} · ${name.value.zh}`
     await nextTick()
     setTimeout(markQuery, 60)
@@ -218,7 +260,8 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
     <p v-if="error" class="dt-reader-err">{{ error }} <button class="dt-tool" type="button" @click="load(false)">重试</button></p>
 
     <template v-else-if="entry">
-      <h1 class="dt-reader-title dt-bo">{{ entry.title }}</h1>
+      <h1 class="dt-reader-title dt-bo">{{ entry.bo || entry.title }}</h1>
+      <p v-if="zhTitle" class="dt-reader-zh">{{ zhTitle }}</p>
       <div class="dt-reader-meta">
         <span v-if="entry.edition">{{ entry.edition }}</span>
         <span v-if="entry.toh">Toh {{ entry.toh }}</span>
@@ -233,7 +276,12 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
 
       <div class="dt-reader-body" :class="{ dim: loading }" :data-reader-path="readerMeta?.path" :data-reader-title="readerMeta?.title" :data-reader-cat="readerMeta?.cat" :data-reader-src="readerMeta?.src">
         <!-- 函与叶码用 CSS ::before 显示，不进入选中的文字，翻译和收藏只取经文本身 -->
-        <p v-for="(pa, i) in paras" :key="part + '-' + i" class="dt-bo-p" lang="bo" :data-f="pa[0]" :data-display-f="displayRef(pa[0])" :title="pa[0]" v-html="bodyHtml(pa[1])"></p>
+        <!-- 篇名用空元素加 CSS 显示，不进入正文文字，划线收藏、翻译只取经文本身 -->
+        <div v-if="carry" class="dt-art dt-art-carry" :data-bo="carry[0]" :data-zh="'（接上）' + carry[1]"></div>
+        <template v-for="(pa, i) in paras" :key="part + '-' + i">
+          <div v-for="(hd, j) in heads[i] || []" :key="'h' + j" class="dt-art" :data-bo="hd[0]" :data-zh="hd[1]"></div>
+          <p class="dt-bo-p" lang="bo" :data-f="pa[0]" :data-display-f="displayRef(pa[0])" :title="pa[0]" v-html="bodyHtml(pa[1])"></p>
+        </template>
       </div>
 
       <nav v-if="total > 1" class="dt-reader-nav">

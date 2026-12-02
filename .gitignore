@@ -21,3 +21,4 @@ docs/public/canon/qianlong/supplement.json
 # 待发布文件夹只是本地临时存档，不进仓库（说明.txt 除外）
 待发布/*
 !待发布/说明.txt
+docs/public/canon-toc/
