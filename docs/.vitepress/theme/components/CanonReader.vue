@@ -45,7 +45,7 @@ const catalog = () => (catalogP ||= fetch(withBase(`/canon/${props.coll}/catalog
 
 // 各篇藏汉篇名（scripts/reader_toc.mjs 由文集首页篇目生成）：{ 卷号: [[页号或记录号, 藏文, 中文], ...] }
 type TocMark = [number | string, string, string]
-let tocP: Promise<Record<string, TocMark[]>> | null = null
+let tocP: Promise<Record<string, any>> | null = null
 const tocData = () => (tocP ||= fetch(withBase(`/canon-toc/${props.coll}.json`))
   .then(r => r.ok ? r.json() : {}).catch(() => ({})))
 /** 本段各篇开头所在的段落序号 → 篇名 */
@@ -57,15 +57,20 @@ const volNo = (title: string) => {
   const m = title.match(/པོད་([༠-༩]+)/)
   return m ? Number([...m[1]].map(c => DIGIT.indexOf(c)).join('')) : 0
 }
+/** 一篇一条目的文集：本条目的中文篇名 */
+const workZh = ref('')
 const zhTitle = computed(() => {
   const e = entry.value
   if (!e) return ''
   if (e.zh) return e.zh
+  if (workZh.value) return workZh.value
   const n = name.value.volume ? volNo(e.title) : 0
   return n ? `${name.value.zh} · 第 ${n} 卷` : ''
 })
 async function placeHeads(e: Entry, p: number) {
-  const marks = (await tocData())[e.t] || []
+  const data = await tocData()
+  workZh.value = data.$titles?.[e.t]?.[1] || ''
+  const marks: TocMark[] = Array.isArray(data[e.t]) ? data[e.t] : []
   const h: Record<number, [string, string][]> = {}
   let before: TocMark | null = null
   const first = paras.value[0]?.[0] || ''

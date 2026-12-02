@@ -20,15 +20,17 @@ for (const dir of readdirSync(docs)) {
   if (!coll) continue
   const md = readFileSync(index, 'utf8')
   const toc = {}
-  const li = /<li[^>]*>.*?<a href="[^"]*?read\?t=([\w-]+)&amp;(pg|rec)=([\w-]+)">(.*?)<\/a><\/li>/g
+  // 一篇一条目的文集（珍宝教授藏、钦哲全集等）：链接只有 t=（或 p=），整条目就是这一篇，篇名记在 $titles
+  const li = /<li[^>]*>.*?<a href="[^"]*?read\?t=([\w-]+)(?:&amp;(pg|rec|p)=([\w-]+))?">(.*?)<\/a><\/li>/g
   for (const m of md.matchAll(li)) {
     const [, t, kind, key, inner] = m
     const bo = unesc((inner.match(/<span class="dt-bo"[^>]*>(.*?)<\/span>/) || [])[1] || '')
     const zh = unesc((inner.match(/<span class="zh">(.*?)<\/span>/) || [])[1] || '')
-    if (!bo && !zh) continue
-    ;(toc[t] ||= []).push([kind === 'pg' ? Number(key) : key, bo, zh])
+    if (!bo || !zh) continue
+    if (kind === 'pg' || kind === 'rec') (toc[t] ||= []).push([kind === 'pg' ? Number(key) : key, bo, zh])
+    else (toc.$titles ||= {})[t] = [bo, zh]
   }
-  const n = Object.values(toc).reduce((a, v) => a + v.length, 0)
+  const n = Object.entries(toc).reduce((a, [k, v]) => a + (k === '$titles' ? Object.keys(v).length : v.length), 0)
   if (!n) continue
   writeFileSync(join(out, `${coll}.json`), JSON.stringify(toc))
   total += n
