@@ -30,6 +30,38 @@ PAGE = re.compile(
 FOREIGN = re.compile(r"[^\u0f00-\u0fff\s]+")
 DIGITS = str.maketrans("0123456789", "༠༡༢༣༤༥༦༧༨༩")
 
+# 部分 TEI 录入本（多罗那他全集第11、12卷，龙钦巴全集第17、18卷各一篇）沿用了 Sambhota 旧字体
+# Dedris-a 的字码：辅音与叠字仍是 ASCII 字符（如 :)3 = འཇམ、2ཞུ$? = བཞུགས），元音与点号已是 Unicode。
+# 对照表取自 buda-base/py-tiblegenc 的 Dedris-a 字体表。整篇记录命中足够多的旧字码特征才转换，
+# 并跳过页码标记、图片占位符等真正的西文。
+DEDRIS = json.loads(MANIFEST.with_name("sources").joinpath("dedris-a.json").read_text(encoding="utf-8"))
+DEDRIS_SIGN = re.compile(r"[\x21-\x7e][ཱ-྄་]|[ཱ-྄][\x21-\x7e]")
+DEDRIS_KEEP = re.compile(r"-*\s*PAGE\b\s*(?:\\#\s*\"[^\"]*\"\s*)?-*\s*\d*\s*-*(?:\s*-*\s*(?:PAGE\b)?\s*\d+\s*-+)*|EMBED\s+\S+|\\[A-Za-z]+|[A-Za-z]{4,}[\w.]*")
+
+
+def is_dedris(text):
+    return len(DEDRIS_SIGN.findall(text)) >= 20
+
+
+def from_dedris(text):
+    out, last = [], 0
+    for match in DEDRIS_KEEP.finditer(text):
+        out.append("".join(DEDRIS.get(c, c) for c in text[last:match.start()]))
+        out.append(match.group(0))
+        last = match.end()
+    out.append("".join(DEDRIS.get(c, c) for c in text[last:]))
+    return "".join(out)
+
+
+def unswap_tsheg(text):
+    """另一种录入错误：点号 ་ 被录成 པ，而 པ 被录成 ༌（策勒全集第5、6卷，贝诺法王全集第4卷）。
+
+    只在点号极少、པ 异常多的段落里对调，正常段落不动。
+    """
+    if text.count("པ") > 8 and text.count("་") * 3 < text.count("པ"):
+        return text.translate({ord("པ"): "་", ord("༌"): "པ"})
+    return text
+
 
 def clean_ocr(text):
     """Remove foreign OCR artefacts without changing any original Tibetan character.
@@ -201,9 +233,12 @@ def build_tei_record_collection(collection, archive_path, output):
                     raise ValueError(f"Unexpected TEI license: {filename}")
                 record = Path(filename).stem
                 paras = []
-                for page in root.findall(".//t:body//t:p", ns):
+                pages = root.findall(".//t:body//t:p", ns)
+                legacy = is_dedris("".join("".join(page.itertext()) for page in pages))
+                for page in pages:
                     all_pages += 1
                     body = "".join(page.itertext()).strip()
+                    body = unswap_tsheg(from_dedris(body) if legacy else body)
                     if body:
                         paras.append([f"{section} {record} · {page.get('n', '')}", body])
                 if not paras and record in collection.get("empty_records", []):
@@ -269,9 +304,12 @@ def build_tei_collection(collection, archive_path, output):
                     raise ValueError(f"Unexpected TEI license: {filename}")
                 records += 1
                 record = Path(filename).stem
-                for page in root.findall(".//t:body//t:p", ns):
+                pages = root.findall(".//t:body//t:p", ns)
+                legacy = is_dedris("".join("".join(page.itertext()) for page in pages))
+                for page in pages:
                     all_pages += 1
                     body = "".join(page.itertext()).strip()
+                    body = unswap_tsheg(from_dedris(body) if legacy else body)
                     if collection.get("strip_tei_control_markers"):
                         # Verified DharmaDownload record-opening control tokens only.
                         body = re.sub(r"^(?:#\$|\$\$)\s*", "", body)
