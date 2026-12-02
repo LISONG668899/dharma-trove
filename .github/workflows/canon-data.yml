@@ -90,6 +90,6 @@ jobs:
             echo "数据没有变化，无需提交。"
           else
             git commit -m "古籍数据同步 R2：$(node -e "process.stdout.write(require('./docs/public/canon-version.json').version.slice(0,12))")"
-            git pull --rebase --autostash origin main
+            git pull --rebase --autostash -X theirs origin main
             git push origin HEAD:main
           fi
