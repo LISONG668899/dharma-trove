@@ -72,7 +72,25 @@ function readQuery() {
   const q = new URLSearchParams(location.search)
   // pg=页号：从文集首页的篇目跳进来，打开该页所在的分段并滚到那一页
   const pg = parseInt(q.get('pg') || '', 10)
-  return { t: q.get('t') || '', p: Math.max(1, parseInt(q.get('p') || '1', 10) || 1), pg: pg > 0 ? pg : 0, hasP: q.has('p') }
+  // rec=记录号：TEI 文集（如龙钦巴大师全集）一篇一条记录，页码各篇重起，按记录号跳
+  const rec = q.get('rec') || ''
+  return { t: q.get('t') || '', p: Math.max(1, parseInt(q.get('p') || '1', 10) || 1), pg: pg > 0 ? pg : 0, rec: /^[\w-]+$/.test(rec) ? rec : '', hasP: q.has('p') }
+}
+/** 段首标签形如“པོད་༡། UT1KG4884-001-0003 · 5”，取记录号 */
+const labelRec = (label: string) => (label.match(/\b(UT[\w]+-\d+-\d+)\b/) || [])[1] || ''
+function partOfRec(e: Entry, rec: string) {
+  let found = 1
+  e.parts.forEach((pt, i) => { const r = labelRec(pt[1]); if (r && r <= rec) found = i + 1 })
+  return found
+}
+function scrollToRec(rec: string) {
+  const body = document.querySelector('.dt-reader-body')
+  if (!body) return
+  const el = [...body.querySelectorAll<HTMLElement>('p[data-f]')].find(x => labelRec(x.dataset.f || '') >= rec)
+  if (!el) return
+  window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 90) })
+  el.classList.add('dt-target')
+  setTimeout(() => el.classList.remove('dt-target'), 2600)
 }
 /** 段首标签形如“པོད་༥། 113”，取末尾的页号 */
 const labelPage = (label: string) => parseInt((label.match(/(\d+)\s*$/) || [])[1] || '', 10) || 0
@@ -103,6 +121,8 @@ async function load(push = false, t?: string, p?: number) {
     if (!e) throw new Error('entry-not-found')
     const jump = !push && q.pg && q.t === t ? q.pg : 0
     if (jump && !q.hasP) p = partOfPage(e, jump)
+    const jumpRec = !push && q.rec && q.t === t ? q.rec : ''
+    if (jumpRec && !q.hasP) p = partOfRec(e, jumpRec)
     p = Math.min(p, e.parts.length)
     const r = await fetch(withBase(`/canon/${props.coll}/${encodeURIComponent(t)}/${p}.json`))
     if (!r.ok) throw new Error(`body HTTP ${r.status}`)
@@ -120,6 +140,7 @@ async function load(push = false, t?: string, p?: number) {
     await nextTick()
     setTimeout(markQuery, 60)
     if (jump) setTimeout(() => scrollToPage(jump), 80)
+    if (jumpRec) setTimeout(() => scrollToRec(jumpRec), 80)
     window.dispatchEvent(new CustomEvent('dt-reader', {
       detail: readerMeta.value
     }))
