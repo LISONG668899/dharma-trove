@@ -350,7 +350,9 @@ def build(src, key):
     os.makedirs(data_dir, exist_ok=True)
     os.makedirs(page_dir, exist_ok=True)
 
-    # 空文件（如丹珠尔资料里的 213_དཀར་ཆག.txt 是 0 字节）不列入目录
+    # 空文件（如丹珠尔资料里的 213_དཀར་ཆག.txt 是 0 字节）不列入目录。
+    # 丹珠尔第 213 函（目录）已于 2026-12-02 另从 Esukhia 全文补进 docs/public/canon/tengyur/x213；
+    # 若用完整的 Esukhia 资料重新生成，这一函会自动生成为 x213。
     files = sorted(f for f in glob.glob(os.path.join(src, '*.txt')) if os.path.getsize(f) > 0)
     texts = {}          # 经号 → {id, sec, paras:[(函字, 叶面, 文字, 是否分品起点)]}
     order = []
