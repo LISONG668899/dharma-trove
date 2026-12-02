@@ -32,6 +32,9 @@ TXT 里的记号怎么处理：
 只重取经名、重排目录页（不用 TXT，用网站里已有的正文 JSON）：
     python scripts/canon_build.py  retitle  kangyur
     python scripts/canon_build.py  retitle  tengyur
+
+只并入中文经名（scripts/sources/<kangyur|tengyur>-zh.json）、重排目录页：
+    python scripts/canon_build.py  zh  kangyur
 """
 import json, os, re, sys, glob, shutil
 
@@ -296,8 +299,11 @@ def write_pages(key, catalog, vols):
                         continue
                     cont = pi > 1
                     toh = f'<span class="dt-toh">Toh {e["toh"]}</span>' if e['toh'] else ''
-                    L.append(f'<li><a href="/{c["zh"]}/read?t={e["t"]}&p={pi}"><span class="dt-bo">{e["title"]}</span></a>'
-                             f'{toh}<span class="dt-folio-ref">{start}{"（续）" if cont else ""}</span></li>')
+                    href = f'/{c["zh"]}/read?t={e["t"]}&p={pi}'
+                    zh = f'<a class="dt-zh" href="{href}">{e["zh"]}</a>' if e.get('zh') else ''
+                    par = f'<span class="dt-par">{e["par"]}</span>' if e.get('par') else ''
+                    L.append(f'<li><a href="{href}"><span class="dt-bo">{e["title"]}</span></a>'
+                             f'{toh}<span class="dt-folio-ref">{start}{"（续）" if cont else ""}</span>{zh}{par}</li>')
             L.append('</ol>')
             L.append('')
         open(os.path.join(page_dir, f'{slug(sec)}.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
@@ -316,6 +322,21 @@ def vols_from_catalog(catalog):
     return [seen[k] for k in sorted(seen)]
 
 
+def apply_zh(key, catalog):
+    """把 scripts/sources/<key>-zh.json 里的中文经名、对应汉译并入经目（{经号: [中文名, 对应汉译]}）"""
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sources', f'{key}-zh.json')
+    if not os.path.exists(p):
+        return
+    zh = json.load(open(p, encoding='utf-8'))
+    for e in catalog:
+        v = zh.get(e['t'])
+        e.pop('zh', None); e.pop('par', None)
+        if v:
+            e['zh'] = v[0]
+            if len(v) > 1 and v[1]:
+                e['par'] = v[1]
+
+
 def retitle(key):
     repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     data_dir = os.path.join(repo, 'docs', 'public', 'canon', key)
@@ -331,6 +352,7 @@ def retitle(key):
         if t != e['title']:
             n += 1
             e['title'] = t
+    apply_zh(key, catalog)
     with open(os.path.join(data_dir, 'catalog.json'), 'w', encoding='utf-8') as fh:
         json.dump(catalog, fh, ensure_ascii=False, separators=(',', ':'))
     if not os.path.exists(vp):
@@ -423,6 +445,7 @@ def build(src, key):
         sec_t = SEC_OF_TOH.get(key, {}).get(t['toh'], t['sec'])
         catalog.append({'t': tid, 'toh': t['toh'], 'title': title, 'sec': sec_t, 'parts': part_meta})
 
+    apply_zh(key, catalog)
     with open(os.path.join(data_dir, 'catalog.json'), 'w', encoding='utf-8') as fh:
         json.dump(catalog, fh, ensure_ascii=False, separators=(',', ':'))
 
@@ -440,6 +463,19 @@ def build(src, key):
 
 
 if __name__ == '__main__':
+    if len(sys.argv) == 3 and sys.argv[1] == 'zh' and sys.argv[2] in COLL:
+        # 只并入中文经名、重排目录页
+        repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        data_dir = os.path.join(repo, 'docs', 'public', 'canon', sys.argv[2])
+        catalog = json.load(open(os.path.join(data_dir, 'catalog.json'), encoding='utf-8'))
+        vp = os.path.join(data_dir, 'vols.json')
+        vols = [tuple(v) for v in json.load(open(vp, encoding='utf-8'))] if os.path.exists(vp) else vols_from_catalog(catalog)
+        apply_zh(sys.argv[2], catalog)
+        with open(os.path.join(data_dir, 'catalog.json'), 'w', encoding='utf-8') as fh:
+            json.dump(catalog, fh, ensure_ascii=False, separators=(',', ':'))
+        write_pages(sys.argv[2], catalog, vols)
+        print('中文经名已并入，目录页已重排')
+        sys.exit(0)
     if len(sys.argv) == 3 and sys.argv[1] == 'retitle' and sys.argv[2] in COLL:
         retitle(sys.argv[2])
         sys.exit(0)

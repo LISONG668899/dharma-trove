@@ -961,3 +961,8 @@ html.dark .VPFooter .container::before { animation-name: dt-buddha-glow-dark; }
 .dt-art-carry { margin-top: 0; border-top: 0; padding-top: 0; }
 .dt-art-carry::before { font-size: 15px; color: var(--vp-c-text-3); }
 .dt-art-carry::after { font-size: 13.5px; color: var(--vp-c-text-3); }
+
+/* 甘珠尔/丹珠尔目录：中文经名、对应汉译 */
+.vp-doc ol.dt-texts a.dt-zh { display: block; font-size: 15px; line-height: 1.7; color: var(--vp-c-text-2); }
+.vp-doc ol.dt-texts a.dt-zh:hover { color: var(--dt-gold); }
+.dt-texts .dt-par { display: block; font-size: 12.5px; line-height: 1.7; color: var(--vp-c-text-3); }
