@@ -52,7 +52,7 @@ export default defineConfig({
     lightModeSwitchTitle: '切换浅色模式',
 
     footer: {
-      copyright: 'Copyright © 2026 DharmaTrove'
+      copyright: '© 2026 DharmaTrove'
     },
 
     outline: {
