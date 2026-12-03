@@ -41,7 +41,7 @@ export default defineConfig({
 
   themeConfig: {
     // 导航栏左上角 Logo
-    logo: '/logo.png',
+    logo: { light: '/lion-light.png', dark: '/lion-dark.png', alt: '藏汉佛教精华' },
 
     // 首页承担佛典分类导航；全站仅保留必要工具。
     nav: [],

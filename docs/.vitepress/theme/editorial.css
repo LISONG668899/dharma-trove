@@ -8,9 +8,10 @@ html.dark { --dt-editorial-accent: #c1ad84; --dt-nav-hover: rgba(174,189,202,.09
 .VPHome .VPHero .name { width: auto; max-width: none; font-family: "Noto Serif SC","Songti SC",SimSun,serif; font-size: clamp(29px,4vw,42px); font-weight: 600; letter-spacing: .075em; line-height: 1.4; color: var(--dt-editorial-accent) !important; -webkit-text-fill-color: currentColor !important; background: none; text-shadow: none !important; }
 .VPHome .VPHero .text { width: auto; max-width: none; margin-top: 7px; font-size: 13px; letter-spacing: .22em; text-transform: uppercase; font-weight: 400; line-height: 1.6; color: var(--vp-c-text-2); }
 .VPHome .VPHero .tagline { max-width: 540px; margin: 20px auto 0; padding: 0; font-size: 15px; line-height: 1.85; font-weight: 400; color: var(--vp-c-text-2); text-wrap: pretty; }
-/* 名称下方原来的小横线，换成网站的佛陀像：小而淡，作为题名与宗旨之间的分隔 */
-.VPHome .VPHero .tagline::before { content: ""; display: block; width: 46px; height: 46px; margin: 2px auto 22px; background: url("/logo.png") center / contain no-repeat; opacity: .92; }
+/* 名称下方原来的小横线，换成佛陀像：与下面各类目的莲花图标大小相当，作为题名与宗旨之间的分隔 */
+.VPHome .VPHero .tagline::before { content: ""; display: block; width: 76px; height: 76px; margin: 2px auto 22px; background: url("/logo.png") center / contain no-repeat; opacity: .92; }
 html.dark .VPHome .VPHero .tagline::before { opacity: .85; }
+@media (max-width: 640px) { .VPHome .VPHero .tagline::before { width: 64px; height: 64px; } }
 /* 佛陀像慢慢放光：金色光晕由淡渐浓、再渐渐隐去，一呼一吸约 7 秒，很轻，不抢文字 */
 .VPHome .VPHero .tagline::before { animation: dt-buddha-glow 7s ease-in-out infinite; will-change: filter; }
 @keyframes dt-buddha-glow {

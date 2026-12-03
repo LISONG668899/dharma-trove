@@ -914,17 +914,13 @@ html.dark .VPHome .VPFeatures .item .VPFeature .box::before {
 .VPHome .VPFeatures .item:nth-child(6n) .VPFeature .box::before,
 .VPHome .VPFeatures .item:nth-child(6n) .VPFeature .box::after { animation-delay: -6s; }
 
-/* 左上角与页脚的佛陀像：与首页题名下的佛像同一节奏 */
-.VPNavBarTitle .logo,
-.VPFooter .container::before { animation: dt-buddha-glow 7s ease-in-out infinite; will-change: filter; }
-html.dark .VPNavBarTitle .logo,
-html.dark .VPFooter .container::before { animation-name: dt-buddha-glow-dark; }
+/* 左上角与页脚：狮子剑标志，浅色模式用赭红版，深色模式用金色版 */
+html.dark .VPFooter .container::before { background-image: url('/lion-dark.png'); }
 
 @media (prefers-reduced-motion: reduce) {
   .VPHome .VPFeatures .item .VPFeature .box::before,
   .VPHome .VPFeatures .item .VPFeature .box::after,
-  .VPNavBarTitle .logo,
-  .VPFooter .container::before { animation: none; }
+  .VPHome .VPHero .tagline::before { animation: none; }
 }
 
 /* ---------- 文集首页的各卷篇目（第三世噶玛巴全集等）---------- */
