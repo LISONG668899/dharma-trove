@@ -82,9 +82,9 @@ body:has(.dt-selbtns, [role="dialog"], .dt-trans-panel, .dt-tr-panel) .dt-reader
 
 /* ===== 顶栏、页脚固定（手机、平板、电脑一致） =====
    顶栏：电脑上 VitePress 本来就固定；手机、平板改为吸顶，“本页目录”一栏紧贴其下。
-   页脚：固定在屏幕最下方，压成一行（小狮子 + 站名 + 版权），只占约 44px，
-   正文底部留出同样高度，浮动按钮与提示条都抬到页脚之上。 */
-:root { --dt-foot-h: 44px; }
+   页脚：固定在屏幕最下方，保留原来的排版（狮子在上，站名、版权两行居中），
+   只把狮子缩小、上下留白收紧；正文底部留出同样高度，浮动按钮与提示条都抬到页脚之上。 */
+:root { --dt-foot-h: 99px; }
 @media (max-width: 959px) {
   .VPNav { position: sticky !important; top: 0; }
   .VPLocalNav { top: var(--vp-nav-height) !important; }
@@ -93,21 +93,10 @@ body:has(.dt-selbtns, [role="dialog"], .dt-trans-panel, .dt-tr-panel) .dt-reader
   position: fixed !important;
   left: 0; right: 0; bottom: 0;
   z-index: 30;
-  height: calc(var(--dt-foot-h) + env(safe-area-inset-bottom, 0px));
-  padding: 0 16px env(safe-area-inset-bottom, 0px) !important;
-  box-sizing: border-box;
-  display: flex; align-items: center; justify-content: center;
+  padding: 8px 24px calc(8px + env(safe-area-inset-bottom, 0px)) !important;
 }
-.VPFooter .container {
-  display: flex; align-items: center; justify-content: center; gap: 8px;
-  max-width: none !important; padding: 0 !important; margin: 0;
-  white-space: nowrap; overflow: hidden;
-}
-.VPFooter .container::before { width: 24px !important; height: 24px !important; margin: 0 !important; flex: none; }
-.VPFooter .message, .VPFooter .copyright { margin: 0; font-size: 12px; line-height: 1; letter-spacing: .03em; }
-.VPFooter .copyright::before { content: '·'; margin-right: 8px; opacity: .6; }
+.VPFooter .container::before { width: 28px !important; height: 28px !important; margin: 0 auto 6px !important; }
 .Layout { padding-bottom: calc(var(--dt-foot-h) + env(safe-area-inset-bottom, 0px)); }
 .dt-reader-top { bottom: calc(var(--dt-foot-h) + 14px + env(safe-area-inset-bottom,0px)) !important; }
 @media (min-width: 960px) { .dt-reader-top { bottom: calc(var(--dt-foot-h) + 20px) !important; } }
 .dt-toast { bottom: calc(var(--dt-foot-h) + 16px + env(safe-area-inset-bottom, 0px)) !important; }
-@media (max-width: 359px) { .VPFooter .copyright { display: none; } }
