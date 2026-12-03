@@ -52,7 +52,8 @@ html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
 .VPNavBar :is(.dt-nav-action,.script-toggle,.dt-navsave,.DocSearch-Button):focus-visible, .dt-reader-top:focus-visible { outline: 2px solid var(--dt-editorial-accent); outline-offset: 2px; }
 .VPNavBar .dt-badge { top: 3px; right: 3px; background: var(--dt-editorial-accent); color: var(--vp-c-bg); }
 @media (max-width: 767px) {
-  .VPNavBar .wrapper { padding-inline: 10px; }
+  /* 手机上狮子标志与正文、首页宗旨的左边缘对齐（正文左右留白 24px，标志图两侧约有 2px 空白） */
+  .VPNavBar .wrapper { padding-left: 22px; padding-right: 10px; }
   .VPNavBar .content-body { gap: 0; }
   .VPNavBar .dt-about span, .VPNavBar .dt-navsave-txt, .VPNavBar .DocSearch-Button-Placeholder { display: none !important; }
   .VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { padding: 0 8px; }
