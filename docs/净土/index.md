@@ -35,4 +35,9 @@ title: 净土
   <li><a href="/净土/道绰《安乐集》第二大门（上）">道绰《安乐集》第二大门（上）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/道绰《安乐集》第二大门（下）">道绰《安乐集》第二大门（下）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/道绰《安乐集》第三大门">道绰《安乐集》第三大门</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第四大门">道绰《安乐集》第四大门</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第五大门">道绰《安乐集》第五大门</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第六、七大门">道绰《安乐集》第六、七大门</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第八、九大门">道绰《安乐集》第八、九大门</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第十至十二大门">道绰《安乐集》第十至十二大门</a><span class="dt-article-date">2026-12-04</span></li>
 </ul>
