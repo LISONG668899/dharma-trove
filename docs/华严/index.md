@@ -170,6 +170,7 @@ title: 华严
   <li><a href="/华严/《新华严经论》卷第三十八（入法界品：十地善知识，婆珊婆演底至寂静音海夜神）">《新华严经论》卷第三十八（入法界品：十地善知识，婆珊婆演底至寂静音海夜神）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/华严/《新华严经论》卷第三十九（入法界品：十地善知识终，守护一切城夜神至瞿波）">《新华严经论》卷第三十九（入法界品：十地善知识终，守护一切城夜神至瞿波）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/华严/《新华严经论》卷第四十（入法界品：十一地善知识，摩耶夫人至慈氏、普贤，全论终）">《新华严经论》卷第四十（入法界品：十一地善知识，摩耶夫人至慈氏、普贤，全论终）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/华严/李通玄《大方广佛华严经中卷卷大意略叙》">李通玄《大方广佛华严经中卷卷大意略叙》</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/华严/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/华严/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
   <li><a href="/华严/湛然《金刚錍》">湛然《金刚錍》</a><span class="dt-article-date">2026-10-18</span></li>
