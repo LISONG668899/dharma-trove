@@ -80,6 +80,11 @@ title: 华严
   <li><a href="/华严/《大方广佛华严经》卷第六十八（入法界品第三十九之九）">《大方广佛华严经》卷第六十八（入法界品第三十九之九）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《大方广佛华严经》卷第六十九（入法界品第三十九之十）">《大方广佛华严经》卷第六十九（入法界品第三十九之十）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《大方广佛华严经》卷第七十（入法界品第三十九之十一）">《大方广佛华严经》卷第七十（入法界品第三十九之十一）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《大方广佛华严经》卷第七十一（入法界品第三十九之十二）">《大方广佛华严经》卷第七十一（入法界品第三十九之十二）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《大方广佛华严经》卷第七十二（入法界品第三十九之十三）">《大方广佛华严经》卷第七十二（入法界品第三十九之十三）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《大方广佛华严经》卷第七十三（入法界品第三十九之十四）">《大方广佛华严经》卷第七十三（入法界品第三十九之十四）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《大方广佛华严经》卷第七十四（入法界品第三十九之十五）">《大方广佛华严经》卷第七十四（入法界品第三十九之十五）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《大方广佛华严经》卷第七十五（入法界品第三十九之十六）">《大方广佛华严经》卷第七十五（入法界品第三十九之十六）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《入法界体性经》">《入法界体性经》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/华严/马鸣《大乘起信论》">马鸣《大乘起信论》</a><span class="dt-article-date">2026-11-11</span></li>
   <li><a href="/华严/龙树《释摩诃衍论》卷第一（归敬与造论本趣）">龙树《释摩诃衍论》卷第一（归敬与造论本趣）</a><span class="dt-article-date">2026-11-11</span></li>
