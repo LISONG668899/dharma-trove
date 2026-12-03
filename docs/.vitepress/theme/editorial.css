@@ -82,11 +82,11 @@ body:has(.dt-selbtns, [role="dialog"], .dt-trans-panel, .dt-tr-panel) .dt-reader
 
 /* ===== 顶栏、页脚固定（手机、平板、电脑一致） =====
    顶栏：电脑上 VitePress 本来就固定；手机、平板改为吸顶，“本页目录”一栏紧贴其下。
-   页脚：固定在屏幕最下方，保留原来的排版（狮子在上，站名、版权两行居中），
+   页脚：固定在屏幕最下方，保留原来的排版（狮子在上，一行版权居中），
    狮子与左上角标志同大、上下留白收紧；正文底部留出同样高度，浮动按钮与提示条都抬到页脚之上。 */
-:root { --dt-foot-h: 111px; --dt-foot-lion: 40px; }
-@media (max-width: 767px) { :root { --dt-foot-h: 107px; --dt-foot-lion: 36px; } }
-@media (min-width: 960px) { :root { --dt-foot-h: 115px; --dt-foot-lion: 44px; } }
+:root { --dt-foot-h: 87px; --dt-foot-lion: 40px; }
+@media (max-width: 767px) { :root { --dt-foot-h: 83px; --dt-foot-lion: 36px; } }
+@media (min-width: 960px) { :root { --dt-foot-h: 91px; --dt-foot-lion: 44px; } }
 /* 浅色模式顶栏下加一条与页脚同色的淡金细线（深色模式本来就有分隔线） */
 html:not(.dark) .VPNav::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(166, 124, 46, 0.22); pointer-events: none; z-index: 2; }
 html:not(.dark) .VPNavBar .divider { display: none; }

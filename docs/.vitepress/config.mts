@@ -52,8 +52,7 @@ export default defineConfig({
     lightModeSwitchTitle: '切换浅色模式',
 
     footer: {
-      message: '藏汉佛教精华 · DharmaTrove',
-      copyright: 'Copyright © 2026'
+      copyright: 'Copyright © 2026 DharmaTrove'
     },
 
     outline: {
