@@ -91,6 +91,7 @@ title: 华严
   <li><a href="/华严/《大方广佛华严经》卷第七十九（入法界品第三十九之二十）">《大方广佛华严经》卷第七十九（入法界品第三十九之二十）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《大方广佛华严经》卷第八十（入法界品第三十九之二十一）">《大方广佛华严经》卷第八十（入法界品第三十九之二十一）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《大方广佛华严经·入不思议解脱境界普贤行愿品》（四十华严卷第四十）">《大方广佛华严经·入不思议解脱境界普贤行愿品》（四十华严卷第四十）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《大方广佛华严经》译后语">《大方广佛华严经》译后语</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《入法界体性经》">《入法界体性经》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/华严/马鸣《大乘起信论》">马鸣《大乘起信论》</a><span class="dt-article-date">2026-11-11</span></li>
   <li><a href="/华严/龙树《释摩诃衍论》卷第一（归敬与造论本趣）">龙树《释摩诃衍论》卷第一（归敬与造论本趣）</a><span class="dt-article-date">2026-11-11</span></li>
