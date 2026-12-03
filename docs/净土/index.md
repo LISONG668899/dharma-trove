@@ -30,4 +30,9 @@ title: 净土
   <li><a href="/净土/天如惟则《净土或问》">天如惟则《净土或问》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/净土/窥基《西方要决释疑通规》">窥基《西方要决释疑通规》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/净土/智者大师《五方便念佛门》">智者大师《五方便念佛门》</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/净土/道绰《安乐集》第一大门（上）">道绰《安乐集》第一大门（上）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第一大门（下）">道绰《安乐集》第一大门（下）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第二大门（上）">道绰《安乐集》第二大门（上）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第二大门（下）">道绰《安乐集》第二大门（下）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/道绰《安乐集》第三大门">道绰《安乐集》第三大门</a><span class="dt-article-date">2026-12-04</span></li>
 </ul>
