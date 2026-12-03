@@ -40,4 +40,6 @@ title: 净土
   <li><a href="/净土/道绰《安乐集》第六、七大门">道绰《安乐集》第六、七大门</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/道绰《安乐集》第八、九大门">道绰《安乐集》第八、九大门</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/道绰《安乐集》第十至十二大门">道绰《安乐集》第十至十二大门</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/天亲《往生论》（上）愿生偈">天亲《往生论》（上）愿生偈</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/天亲《往生论》（下）解义分">天亲《往生论》（下）解义分</a><span class="dt-article-date">2026-12-04</span></li>
 </ul>
