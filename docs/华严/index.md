@@ -130,6 +130,11 @@ title: 华严
   <li><a href="/华严/知讷《华严论节要》卷一（十门分别：依教分宗、依宗教别、教义差别）">知讷《华严论节要》卷一（十门分别：依教分宗、依宗教别、教义差别）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/华严/知讷《华严论节要》卷二（十门分别续：成佛同别至会教始终，随文解释节要）">知讷《华严论节要》卷二（十门分别续：成佛同别至会教始终，随文解释节要）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/华严/知讷《华严论节要》卷三（第四会至入法界品，附李通玄行状）">知讷《华严论节要》卷三（第四会至入法界品，附李通玄行状）</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/华严/《新华严经论》卷第一（十门分别之一：依教分宗）">《新华严经论》卷第一（十门分别之一：依教分宗）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《新华严经论》卷第二（十门分别之一：依教分宗下）">《新华严经论》卷第二（十门分别之一：依教分宗下）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《新华严经论》卷第三（十门分别之二、三：依宗教别、教义差别）">《新华严经论》卷第三（十门分别之二、三：依宗教别、教义差别）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《新华严经论》卷第四（十门分别之三：教义差别中）">《新华严经论》卷第四（十门分别之三：教义差别中）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/华严/《新华严经论》卷第五（十门分别之三：教义差别下）">《新华严经论》卷第五（十门分别之三：教义差别下）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/华严/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
   <li><a href="/华严/湛然《金刚錍》">湛然《金刚錍》</a><span class="dt-article-date">2026-10-18</span></li>
