@@ -67,10 +67,13 @@ html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
 .vp-doc .dt-article-list li { margin: 0; padding: 0; border-bottom: 1px solid var(--vp-c-divider); }
 .vp-doc .dt-article-list a { display: block; padding: 13px 0; line-height: 1.75; text-decoration: none; }
 .vp-doc .dt-article-list .dt-article-date { display: none; }
-.dt-reader-top { position: fixed; z-index: 25; right: calc(16px + env(safe-area-inset-right,0px)); bottom: calc(20px + env(safe-area-inset-bottom,0px)); display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--vp-c-divider); border-radius: 50%; background: var(--vp-c-bg-elv); color: var(--dt-editorial-accent); box-shadow: 0 2px 12px rgba(0,0,0,.12); cursor: pointer; }
+.dt-reader-top { position: fixed; z-index: 25; right: calc(16px + env(safe-area-inset-right,0px)); bottom: calc(20px + env(safe-area-inset-bottom,0px)); display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid color-mix(in srgb, var(--vp-c-divider) 60%, transparent); border-radius: 50%; background: color-mix(in srgb, var(--vp-c-bg-elv) 55%, transparent); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: color-mix(in srgb, var(--dt-editorial-accent) 75%, transparent); box-shadow: 0 1px 6px rgba(0,0,0,.06); cursor: pointer; transition: background .2s, color .2s; }
+.dt-reader-top:hover { background: color-mix(in srgb, var(--vp-c-bg-elv) 85%, transparent); color: var(--dt-editorial-accent); }
 .dt-reader-top svg { width: 22px; height: 22px; }
 body:has(.dt-selbtns, [role="dialog"], .dt-trans-panel, .dt-tr-panel) .dt-reader-top { visibility: hidden; pointer-events: none; }
 @media (min-width: 960px) { .dt-reader-top { right: 30px; bottom: 30px; } }
+.dt-reader-back { right: auto; left: calc(16px + env(safe-area-inset-left,0px)); }
+@media (min-width: 960px) { .dt-reader-back { right: auto; left: 30px; } }
 @media (prefers-reduced-motion: reduce) { .dt-reader-top { transition: none !important; } }
 
 /* Keep the two Chinese canons together on medium-width displays. */

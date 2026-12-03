@@ -301,10 +301,6 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
       <div class="pf-backdrop" @click="emit('close')" />
       <div class="pf-shell">
         <form class="pf-bar" @submit.prevent="onSubmit">
-          <button type="button" class="pf-back" :title="T('关闭', '關閉')" @click="emit('close')">
-            <span class="vpi-arrow-left pf-icon" />
-          </button>
-          <span class="vpi-search pf-icon pf-search-icon" />
           <input
             ref="input"
             v-model="query"
@@ -316,10 +312,12 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
             autocapitalize="off"
             spellcheck="false"
             maxlength="64"
-            :placeholder="T('中文或藏文关键词', '中文或藏文關鍵詞')"
+            :aria-label="T('中文或藏文关键词', '中文或藏文關鍵詞')"
             @input="onInput"
           />
-          <button class="pf-submit" type="submit">{{ buttonLabel }}</button>
+          <button class="pf-submit" type="submit" :title="buttonLabel" :aria-label="buttonLabel">
+            <span class="vpi-search pf-icon" />
+          </button>
           <button
             type="button"
             class="pf-clear"
@@ -327,7 +325,7 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
             :title="T('清除', '清除')"
             @click="reset"
           >
-            <span class="vpi-delete pf-icon" />
+            <svg class="pf-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
           </button>
         </form>
 
@@ -378,11 +376,11 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
 
 <style scoped>
 .pf-box {
-  /* 网站主色：金色 */
-  --pf-gold: #b8891f;
-  --pf-gold-hover: #9c7419;
-  --pf-gold-line: #c9982f;
-  --pf-mark-bg: rgba(212, 160, 23, 0.28);
+  /* 跟随网站的浅色/深色模式：用站内统一的强调色 */
+  --pf-gold: var(--dt-editorial-accent);
+  --pf-gold-hover: var(--dt-editorial-accent);
+  --pf-gold-line: var(--dt-editorial-accent);
+  --pf-mark-bg: var(--dt-nav-hover);
   position: fixed;
   inset: 0;
   z-index: 100;
@@ -402,7 +400,8 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
   flex-direction: column;
   gap: 12px;
   padding: 12px;
-  background: var(--vp-local-search-bg, var(--vp-c-bg));
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
   border-radius: 10px;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
 }
@@ -419,8 +418,9 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
   display: flex;
   align-items: center;
   gap: 4px;
-  padding: 0 4px 0 8px;
+  padding: 0 4px 0 6px;
   border: 1px solid var(--vp-c-divider);
+  background: transparent;
   border-radius: 6px;
   height: 48px;
   flex-shrink: 0;
@@ -431,22 +431,6 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
 .pf-icon {
   display: block;
   font-size: 18px;
-}
-.pf-back {
-  display: none;
-  padding: 8px 4px;
-}
-.pf-search-icon {
-  margin: 0 4px;
-  color: var(--vp-c-text-2);
-}
-@media (max-width: 767px) {
-  .pf-back {
-    display: block;
-  }
-  .pf-search-icon {
-    display: none;
-  }
 }
 .pf-input {
   font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base);
@@ -460,23 +444,25 @@ const buttonLabel = computed(() => T('搜索', '搜尋'))
   -webkit-appearance: none;
   display: none;
 }
+.pf-submit, .pf-clear {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+}
 .pf-submit {
-  flex-shrink: 0;
-  height: 34px;
-  padding: 0 16px;
-  border-radius: 5px;
-  background: var(--pf-gold);
-  color: #fff;
-  font-size: 15px;
-  letter-spacing: 1px;
+  color: var(--dt-editorial-accent);
 }
-.pf-submit:hover {
-  background: var(--pf-gold-hover);
-}
+.pf-submit .pf-icon { font-size: 19px; }
 .pf-clear {
-  flex-shrink: 0;
-  padding: 8px;
   color: var(--vp-c-text-2);
+}
+.pf-x { width: 19px; height: 19px; }
+.pf-submit:hover, .pf-clear:not(:disabled):hover {
+  background: var(--dt-nav-hover);
+  color: var(--dt-editorial-accent);
 }
 .pf-clear:disabled {
   opacity: 0.35;
