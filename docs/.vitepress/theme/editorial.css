@@ -60,7 +60,29 @@ html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
   .VPNavBarTitle .logo { width: 36px !important; height: 36px !important; margin-right: 4px; }
   .VPNavBarTitle .title { font-size: 14px; }
 }
-@media (max-width: 415px) { .VPNavBarTitle .title > span { display: none; } }
+/* 左上角站名：思源宋体 SemiBold（只取站名用到的几个字，约 9KB），颜色取自狮子标志；
+   文字在 #app 内，随繁简切换一起转换 */
+@font-face { font-family: "DT Brand Serif"; src: url('/fonts/DTBrandSerif.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+.VPNavBarTitle .title > span {
+  font-family: "DT Brand Serif", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-weight: 600; font-size: 19px; letter-spacing: .08em; line-height: 1;
+  color: #6b2128; white-space: nowrap;
+}
+html.dark .VPNavBarTitle .title > span { color: #efdfc1; }
+@media (max-width: 959px) { .VPNavBarTitle .title > span { font-size: 18px; letter-spacing: .06em; } }
+@media (max-width: 767px) {
+  .VPNavBarTitle .title > span { font-size: 16px; letter-spacing: .04em; }
+}
+/* 窄屏：五个按钮收成 40px 宽，给站名腾位；站名字号随屏宽在 14–16px 之间自适应 */
+@media (max-width: 419px) {
+  .VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { min-width: 40px; padding: 0 6px; }
+  .VPNavBar .VPNavBarSearch { padding: 0 !important; margin: 0 !important; }
+  .VPNavBar .DocSearch-Button { width: 40px !important; min-width: 40px !important; }
+  .VPNavBarTitle { margin-right: 8px; }
+  .VPNavBar .wrapper { padding-right: 4px; }
+  .VPNavBarTitle .title > span { font-size: clamp(14px, calc((100vw - 272px) / 6.3), 16px); letter-spacing: .03em; }
+}
+@media (max-width: 349px) { .VPNavBarTitle .title > span { display: none; } }
 .VPLocalNav.empty { display: none !important; }
 .VPLocalNav .container { justify-content: flex-start; }
 .vp-doc ul.dt-article-list { list-style: none; padding: 0; margin: 20px 0 0; --dt-list-rule: var(--vp-c-divider); border-top: 1px solid var(--dt-list-rule); }
