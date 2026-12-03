@@ -241,6 +241,7 @@ html:not(.dark) body,
 html:not(.dark) .VPNavBar:not(.home) .content-body,
 html:not(.dark) .VPNavBar.has-sidebar .content,
 html:not(.dark) .VPNavBar.home.top .content-body,
+html:not(.dark) .VPNavBar.home:not(.top),
 html:not(.dark) .VPLocalNav,
 html:not(.dark) .VPNavScreen,
 html:not(.dark) .VPFooter {

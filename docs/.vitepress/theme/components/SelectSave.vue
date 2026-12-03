@@ -96,7 +96,7 @@ function placeButton(range: Range, width: number, mobile: boolean) {
     const topDock = navBottom() + 10
     const safeTop = topDock + BTN_H + 70      // 选区上方要留给系统菜单的高度
     const top = first.top < safeTop
-      ? window.innerHeight - BTN_H - 18 - (window.visualViewport ? window.innerHeight - window.visualViewport.height : 0)
+      ? window.innerHeight - BTN_H - 18 - (document.querySelector<HTMLElement>('.VPFooter')?.offsetHeight || 0) - (window.visualViewport ? window.innerHeight - window.visualViewport.height : 0)
       : topDock
     return { top: Math.max(8, top), left: window.innerWidth / 2, dock: true }
   }
