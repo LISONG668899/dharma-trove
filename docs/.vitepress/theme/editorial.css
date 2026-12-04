@@ -124,6 +124,9 @@ body:has(.dt-selbtns, [role="dialog"], .dt-trans-panel, .dt-tr-panel) .dt-reader
 @media (min-width: 960px) { .dt-reader-top { right: 30px; bottom: 30px; } }
 .dt-reader-back { right: auto; left: calc(16px + env(safe-area-inset-left,0px)); }
 @media (min-width: 960px) { .dt-reader-back { right: auto; left: 30px; } }
+/* 主页按钮紧挨返回按钮右侧 */
+.dt-reader-home { right: auto; left: calc(16px + 44px + 10px + env(safe-area-inset-left,0px)); text-decoration: none; }
+@media (min-width: 960px) { .dt-reader-home { left: calc(30px + 44px + 12px); } }
 @media (prefers-reduced-motion: reduce) { .dt-reader-top { transition: none !important; } }
 
 /* Keep the two Chinese canons together on medium-width displays. */

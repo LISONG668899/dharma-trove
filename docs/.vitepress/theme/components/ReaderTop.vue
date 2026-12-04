@@ -1,5 +1,6 @@
 <script setup lang="ts">
 // 右下角“返回顶部”（滚动到一屏以下才出现）；左下角“返回上一页”（首页以外常驻）。
+// 左下角返回旁边再放一个“主页”（首页以外常驻）。
 // 返回放左、回顶放右：与浏览器工具栏“后退在左”的习惯一致，回顶按钮仍在右手拇指最顺手的位置。
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { useRoute, useRouter, withBase } from 'vitepress'
@@ -43,6 +44,11 @@ onUnmounted(() => { window.removeEventListener('scroll', update); window.removeE
     <button v-if="!isHome" class="dt-reader-top dt-reader-back" :title="T('返回','返回')" :aria-label="T('返回上一页','返回上一頁')" @click="goBack">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H6m6-6-6 6 6 6"/></svg>
     </button>
+  </Transition>
+  <Transition name="dt-fade">
+    <a v-if="!isHome" class="dt-reader-top dt-reader-home" :href="withBase('/')" :title="T('主页','主頁')" :aria-label="T('回到主页','回到主頁')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5"/><path d="M6 9v10.5h4.5v-5h3v5H18V9"/></svg>
+    </a>
   </Transition>
   <Transition name="dt-fade">
     <button v-if="visible" class="dt-reader-top" :title="T('返回顶部','返回頂部')" :aria-label="T('返回顶部','返回頂部')" @click="goTop">
