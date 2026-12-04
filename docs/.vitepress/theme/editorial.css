@@ -47,7 +47,9 @@ html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
   .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { position: relative; isolation: isolate; --dt-sep: color-mix(in srgb, var(--dt-home-book, #b58a3b) 85%, transparent); }
   html.dark .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { --dt-sep: color-mix(in srgb, var(--dt-home-book, #aebfcb) 60%, transparent); }
   .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo)::before {
-    content: ''; position: absolute; left: 10%; width: 180%; aspect-ratio: 1320 / 195; bottom: calc(100% + 20px); pointer-events: none;
+    /* 与下一行“甘珠尔、丹珠尔”藏文同宽：字号同藏文标题，两行藏文合起来占 一格宽 + 一行藏文宽（约 6.67em） */
+    font-size: clamp(13px, 4vw, 18px);
+    content: ''; position: absolute; left: calc((100% - 6.67em) / 2); width: calc(100% + 6.67em); aspect-ratio: 1320 / 195; bottom: calc(100% + 20px); pointer-events: none;
     /* 一道柔光由左向右缓缓走过八座塔，塔身依次微微亮起 */
     background: linear-gradient(90deg, var(--dt-sep) 0%, var(--dt-sep) 38%, var(--dt-sep-lit) 50%, var(--dt-sep) 62%, var(--dt-sep) 100%) 0% 0 / 300% 100% no-repeat;
     -webkit-mask: url('/stupas.png') center / contain no-repeat; mask: url('/stupas.png') center / contain no-repeat;
