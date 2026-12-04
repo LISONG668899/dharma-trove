@@ -30,6 +30,11 @@ title: 综合
   <li><a href="/综合/智者大师《摩诃止观》卷第二上">智者大师《摩诃止观》卷第二上（修大行：常坐、常行、半行半坐、非行非坐）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》卷第二下">智者大师《摩诃止观》卷第二下（随自意三昧续、感大果、裂大网、归大处）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》卷第三上">智者大师《摩诃止观》卷第三上（释名，显体相之教相、眼智、境界）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第三下">智者大师《摩诃止观》卷第三下（显体相之境界续与得失、摄法、偏圆）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第四上">智者大师《摩诃止观》卷第四上（方便：具五缘之持戒清净、衣食具足）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第四下">智者大师《摩诃止观》卷第四下（具五缘续、呵五欲、弃五盖、调五事、行五法）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第五上">智者大师《摩诃止观》卷第五上（正修止观：十境总说、观不思议境（一念三千）、起慈悲心、巧安止观）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第五下">智者大师《摩诃止观》卷第五下（破法遍：无生门与从假入空破见惑）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
