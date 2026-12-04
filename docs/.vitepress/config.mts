@@ -1,7 +1,19 @@
 import { defineConfig } from 'vitepress'
 import { fileURLToPath, URL } from 'node:url'
 
+// 文章正文页（八个类目下的单篇文章、各藏经的阅读页）不显示页脚，让出屏幕给正文；
+// 首页、类目目录页、关于我们、我的收藏等其他页面照常显示
+const ARTICLE_CATS = ['唯识', '中观', '华严', '禅宗', '净土', '大手印', '大圆满', '综合']
+function isArticlePage(rel: string) {
+  if (rel.endsWith('/read.md')) return true
+  const seg = rel.split('/')
+  return seg.length > 1 && ARTICLE_CATS.includes(seg[0]) && !rel.endsWith('index.md')
+}
+
 export default defineConfig({
+  transformPageData(pageData) {
+    if (isArticlePage(pageData.relativePath)) pageData.frontmatter.footer = false
+  },
   title: '藏汉佛教精华',
   description: 'DharmaTrove — 藏汉佛教典籍精华',
   lang: 'zh-CN',
