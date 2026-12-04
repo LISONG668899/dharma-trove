@@ -22,7 +22,7 @@ export default {
     // layout-bottom：划线收藏（选中文字后出现的按钮、已收藏段落的金色下划线），只在单篇文章里起作用
     // 页脚 Logo 用 custom.css 里的 ::before 方案，不需要在这里注入
     return h(DefaultTheme.Layout, null, {
-      'nav-bar-content-before': () => h(NavUtility, { kind: 'about' }),
+      'nav-bar-content-before': () => [h(NavUtility, { kind: 'home' }), h(NavUtility, { kind: 'about' })],
       'nav-bar-content-after': () => [h(NavUtility, { kind: 'appearance' }), h(ConvertToggle), h(SavedNavButton)],
       'layout-bottom': () => [h(SelectSave), h(ReaderTop)]
     })

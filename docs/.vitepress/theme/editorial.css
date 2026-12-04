@@ -55,7 +55,7 @@ html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
   /* 手机上狮子标志与正文、首页宗旨的左边缘对齐（正文左右留白 24px，标志图两侧约有 2px 空白） */
   .VPNavBar .wrapper { padding-left: 22px; padding-right: 10px; }
   .VPNavBar .content-body { gap: 0; }
-  .VPNavBar .dt-about span, .VPNavBar .dt-navsave-txt, .VPNavBar .DocSearch-Button-Placeholder { display: none !important; }
+  .VPNavBar .dt-about span, .VPNavBar .dt-home span, .VPNavBar .dt-navsave-txt, .VPNavBar .DocSearch-Button-Placeholder { display: none !important; }
   .VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { padding: 0 8px; }
   .VPNavBarTitle .logo { width: 36px !important; height: 36px !important; margin-right: 4px; }
   .VPNavBarTitle .title { font-size: 14px; }
@@ -73,16 +73,21 @@ html.dark .VPNavBarTitle .title > span { color: #efdfc1; }
 @media (max-width: 767px) {
   .VPNavBarTitle .title > span { font-size: 16px; letter-spacing: .04em; }
 }
-/* 窄屏：五个按钮收成 40px 宽，给站名腾位；站名字号随屏宽在 14–16px 之间自适应 */
+/* 窄屏：六个按钮收成 36px（更窄的屏 34px）宽，给站名腾位；站名字号随屏宽自适应 */
 @media (max-width: 419px) {
-  .VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { min-width: 40px; padding: 0 6px; }
+  .VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { min-width: 36px; width: 36px; padding: 0 !important; }
   .VPNavBar .VPNavBarSearch { padding: 0 !important; margin: 0 !important; }
-  .VPNavBar .DocSearch-Button { width: 40px !important; min-width: 40px !important; }
+  .VPNavBar .DocSearch-Button { width: 36px !important; min-width: 36px !important; }
   .VPNavBarTitle { margin-right: 8px; }
   .VPNavBar .wrapper { padding-right: 4px; }
-  .VPNavBarTitle .title > span { font-size: clamp(14px, calc((100vw - 272px) / 6.3), 16px); letter-spacing: .03em; }
+  .VPNavBarTitle .title > span { font-size: clamp(13px, calc((100vw - 290px) / 6.2), 16px); letter-spacing: .03em; }
 }
-@media (max-width: 349px) { .VPNavBarTitle .title > span { display: none; } }
+@media (max-width: 374px) {
+  .VPNavBar .dt-nav-action, .VPNavBar .script-toggle, .VPNavBar .dt-navsave, .VPNavBar .DocSearch-Button { min-width: 34px; width: 34px; }
+  .VPNavBar .DocSearch-Button { width: 34px !important; min-width: 34px !important; }
+  .VPNavBarTitle .title > span { font-size: clamp(13px, calc((100vw - 278px) / 6.2), 16px); }
+}
+@media (max-width: 354px) { .VPNavBarTitle .title > span { display: none; } }
 .VPLocalNav.empty { display: none !important; }
 .VPLocalNav .container { justify-content: flex-start; }
 .vp-doc ul.dt-article-list { list-style: none; padding: 0; margin: 20px 0 0; --dt-list-rule: var(--vp-c-divider); border-top: 1px solid var(--dt-list-rule); }
@@ -124,9 +129,6 @@ body:has(.dt-selbtns, [role="dialog"], .dt-trans-panel, .dt-tr-panel) .dt-reader
 @media (min-width: 960px) { .dt-reader-top { right: 30px; bottom: 30px; } }
 .dt-reader-back { right: auto; left: calc(16px + env(safe-area-inset-left,0px)); }
 @media (min-width: 960px) { .dt-reader-back { right: auto; left: 30px; } }
-/* 主页按钮紧挨返回按钮右侧 */
-.dt-reader-home { right: auto; left: calc(16px + 44px + 10px + env(safe-area-inset-left,0px)); text-decoration: none; }
-@media (min-width: 960px) { .dt-reader-home { left: calc(30px + 44px + 12px); } }
 @media (prefers-reduced-motion: reduce) { .dt-reader-top { transition: none !important; } }
 
 /* Keep the two Chinese canons together on medium-width displays. */
