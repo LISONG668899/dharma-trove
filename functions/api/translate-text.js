@@ -16,7 +16,7 @@
 // ============================================================
 
 import { readCanonAsset } from '../../lib/canon-r2.js'
-import { isTibetanCanonAsset } from '../../lib/tibetan-collections.js'
+import { isTibetanCanonAsset, TIBETAN_COLLECTIONS } from '../../lib/tibetan-collections.js'
 
 const MITRA_URL = 'https://dharmamitra.org/api-search/cat-translate/v1/translate'
 const MITRA_TIMEOUT_MS = 95000   // 长句可能要 60 秒；对方网关 100 秒截断
@@ -140,21 +140,29 @@ export async function onRequestPost({ request, env }) {
   } else {
     pageText = decode(raw)
   }
-  // 阅读页每篇开头的藏文篇名不在分段文件里，而在 /canon-toc/<文集代号>.json（构建时生成），也一并核对
-  if (useSrc && !squash(pageText).includes(squash(text))) {
-    const coll = src.split('/')[2]
-    try {
-      const tocRes = await env.ASSETS.fetch(new Request(new URL(`/canon-toc/${coll}.json`, request.url)))
-      if (tocRes.ok) {
-        const toc = await tocRes.json()
-        const titles = []
-        for (const [k, v] of Object.entries(toc || {})) {
-          if (k === '$titles') { for (const x of Object.values(v || {})) if (Array.isArray(x)) titles.push(String(x[0] || '')) }
-          else if (Array.isArray(v)) { for (const m of v) if (Array.isArray(m)) titles.push(String(m[1] || '')) }
+  // 藏文篇名不在分段文件里，也不在“各卷篇目”等由浏览器现取目录渲染的页面里，
+  // 而在 /canon-toc/<文集代号>.json（构建时生成），也一并核对
+  if (!squash(pageText).includes(squash(text))) {
+    let coll = useSrc ? src.split('/')[2] : ''
+    if (!coll) {
+      let seg = ''
+      try { seg = decodeURIComponent(p.split('/')[1] || '') } catch {}
+      coll = Object.keys(TIBETAN_COLLECTIONS).find((k) => TIBETAN_COLLECTIONS[k] === seg) || ''
+    }
+    if (coll) {
+      try {
+        const tocRes = await env.ASSETS.fetch(new Request(new URL(`/canon-toc/${coll}.json`, request.url)))
+        if (tocRes.ok) {
+          const toc = await tocRes.json()
+          const titles = []
+          for (const [k, v] of Object.entries(toc || {})) {
+            if (k === '$titles') { for (const x of Object.values(v || {})) if (Array.isArray(x)) titles.push(String(x[0] || '')) }
+            else if (Array.isArray(v)) { for (const m of v) if (Array.isArray(m)) titles.push(String(m[1] || '')) }
+          }
+          pageText += '\n' + titles.join('\n')
         }
-        pageText += '\n' + titles.join('\n')
-      }
-    } catch { /* 篇名表读不到时只按正文核对 */ }
+      } catch { /* 篇名表读不到时只按正文核对 */ }
+    }
   }
   if (!squash(pageText).includes(squash(text))) { await rec('not-on-page'); return json({ ok: false, error: 'not-on-page' }, 403) }
 

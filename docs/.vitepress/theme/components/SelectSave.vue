@@ -523,7 +523,6 @@ watch(passages, repaintSoon, { deep: true })
             <span aria-hidden="true">×</span>{{ T('关闭', '關閉') }}
           </button>
         </header>
-        <p class="dt-trsrc dt-bo notranslate" translate="no">{{ card.source }}</p>
         <p v-if="card.loading" class="dt-trwait">{{ T('正在翻译……（长句可能要几十秒，请稍候）', '正在翻譯……（長句可能要幾十秒，請稍候）') }}</p>
         <p v-else-if="card.error" class="dt-trerr">{{ card.error }}
           <button v-if="card.source.length <= 1500" class="dt-tool dt-retry" type="button" @click="retryCard">{{ T('再试一次', '再試一次') }}</button>
