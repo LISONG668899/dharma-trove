@@ -9,11 +9,35 @@ title: 综合
   写法：<li><a href="/综合/文件名">文章标题</a><span class="dt-article-date">2026-08-26</span></li>
 -->
 
+## 根本乘
+
 <ul class="dt-article-list">
-  <li><a href="/综合/央掘魔罗经卷第一">《央掘魔罗经》卷第一（央掘魔罗归佛出家）</a><span class="dt-article-date">2026-11-09</span></li>
-  <li><a href="/综合/央掘魔罗经卷第二">《央掘魔罗经》卷第二（诸天献供与大声闻问答）</a><span class="dt-article-date">2026-11-09</span></li>
-  <li><a href="/综合/央掘魔罗经卷第三">《央掘魔罗经》卷第三（央掘魔罗证果与十方诸佛同说一身）</a><span class="dt-article-date">2026-11-09</span></li>
-  <li><a href="/综合/央掘魔罗经卷第四">《央掘魔罗经》卷第四（如来藏、断肉与护法流通）</a><span class="dt-article-date">2026-11-09</span></li>
+  <li><a href="/综合/《佛说大安般守意经》卷上（安般六事与四念处）">《佛说大安般守意经》卷上（安般六事与四念处）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《佛说大安般守意经》卷下（安般六事与三十七道品）">《佛说大安般守意经》卷下（安般六事与三十七道品）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《禅法要解》卷上（不净观、四禅与四无量心）">《禅法要解》卷上（不净观、四禅与四无量心）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《禅法要解》卷下（四无色定、四谛与五神通）">《禅法要解》卷下（四无色定、四谛与五神通）</a><span class="dt-article-date">2026-11-29</span></li>
+</ul>
+
+## 天台教观
+
+<ul class="dt-article-list">
+  <li><a href="/综合/大乘止观法门卷第一">南岳慧思《大乘止观法门》卷第一（缘起问答与止观依止）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/大乘止观法门卷第二">南岳慧思《大乘止观法门》卷第二（如来藏体相与染净二用）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/大乘止观法门卷第三">南岳慧思《大乘止观法门》卷第三（止观境界与三性止观）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/大乘止观法门卷第四">南岳慧思《大乘止观法门》卷第四（止观作用与历事止观）</a><span class="dt-article-date">2026-10-31</span></li>
+</ul>
+
+## 禅修典籍
+
+<ul class="dt-article-list">
+  <li><a href="/综合/修证圆通">玄妙老和尚《修证圆通》</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/《达摩多罗禅经》卷上（安般念的退、住、升进与决定）">《达摩多罗禅经》卷上（安般念的退、住、升进与决定）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《达摩多罗禅经》卷下（不净观、观界、四无量、观阴、观入与十二因缘）">《达摩多罗禅经》卷下（不净观、观界、四无量、观阴、观入与十二因缘）</a><span class="dt-article-date">2026-11-29</span></li>
+</ul>
+
+## 大宝积经
+
+<ul class="dt-article-list">
   <li><a href="/综合/《大宝积经》卷第一（经序、三律仪会）">《大宝积经》卷第一（经序、三律仪会）</a><span class="dt-article-date">2026-11-26</span></li>
   <li><a href="/综合/《大宝积经》卷第二（三律仪会）">《大宝积经》卷第二（三律仪会）</a><span class="dt-article-date">2026-11-26</span></li>
   <li><a href="/综合/《大宝积经》卷第三（三律仪会）">《大宝积经》卷第三（三律仪会）</a><span class="dt-article-date">2026-11-26</span></li>
@@ -134,6 +158,11 @@ title: 综合
   <li><a href="/综合/《大宝积经》卷第一百一十八（宝髻菩萨会之二）">《大宝积经》卷第一百一十八（宝髻菩萨会之二）</a><span class="dt-article-date">2026-11-27</span></li>
   <li><a href="/综合/《大宝积经》卷第一百一十九（胜鬘夫人会）">《大宝积经》卷第一百一十九（胜鬘夫人会）</a><span class="dt-article-date">2026-11-27</span></li>
   <li><a href="/综合/《大宝积经》卷第一百二十（广博仙人会）">《大宝积经》卷第一百二十（广博仙人会）</a><span class="dt-article-date">2026-11-27</span></li>
+</ul>
+
+## 大般涅槃经
+
+<ul class="dt-article-list">
   <li><a href="/综合/《大般涅槃经》卷第一（序品）">《大般涅槃经》卷第一（序品）</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/《大般涅槃经》卷第二（纯陀品、哀叹品）">《大般涅槃经》卷第二（纯陀品、哀叹品）</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/《大般涅槃经》卷第三（长寿品、金刚身品、名字功德品）">《大般涅槃经》卷第三（长寿品、金刚身品、名字功德品）</a><span class="dt-article-date">2026-11-25</span></li>
@@ -172,6 +201,15 @@ title: 综合
   <li><a href="/综合/《大般涅槃经》卷第三十六（憍陈如品）">《大般涅槃经》卷第三十六（憍陈如品）</a><span class="dt-article-date">2026-11-26</span></li>
   <li><a href="/综合/《大般涅槃经后分》卷上（憍陈如品余、遗教品、应尽还源品）">《大般涅槃经后分》卷上（憍陈如品余、遗教品、应尽还源品）</a><span class="dt-article-date">2026-11-26</span></li>
   <li><a href="/综合/《大般涅槃经后分》卷下（机感荼毗品、圣躯廓润品）">《大般涅槃经后分》卷下（机感荼毗品、圣躯廓润品）</a><span class="dt-article-date">2026-11-26</span></li>
+</ul>
+
+## 其他大乘经典
+
+<ul class="dt-article-list">
+  <li><a href="/综合/央掘魔罗经卷第一">《央掘魔罗经》卷第一（央掘魔罗归佛出家）</a><span class="dt-article-date">2026-11-09</span></li>
+  <li><a href="/综合/央掘魔罗经卷第二">《央掘魔罗经》卷第二（诸天献供与大声闻问答）</a><span class="dt-article-date">2026-11-09</span></li>
+  <li><a href="/综合/央掘魔罗经卷第三">《央掘魔罗经》卷第三（央掘魔罗证果与十方诸佛同说一身）</a><span class="dt-article-date">2026-11-09</span></li>
+  <li><a href="/综合/央掘魔罗经卷第四">《央掘魔罗经》卷第四（如来藏、断肉与护法流通）</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/综合/首楞严三昧经卷上">《首楞严三昧经》卷上（坚意请问与三昧百种行相）</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/综合/首楞严三昧经卷下">《首楞严三昧经》卷下（魔界即佛界、授记与流通）</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/综合/大乘入楞伽经卷第一">《大乘入楞伽经》卷第一（罗婆那王劝请品、集一切法品之一）</a><span class="dt-article-date">2026-10-31</span></li>
@@ -183,6 +221,19 @@ title: 综合
   <li><a href="/综合/大乘入楞伽经卷第七">《大乘入楞伽经》卷第七（偈颂品之余）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/圆觉经（上）">《圆觉经》上篇（文殊至清净慧六章）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/圆觉经（下）">《圆觉经》下篇（威德自在至贤善首六章）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/《大乘离文字普光明藏经》">《大乘离文字普光明藏经》</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《大乘密严经》卷上（密严道场品、入密严微妙身生品）">《大乘密严经》卷上（密严道场品、入密严微妙身生品）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《大乘密严经》卷中（入密严微妙身生品续、胎藏生品、自作境界品、辩观行品、趣入阿赖耶品）">《大乘密严经》卷中（入密严微妙身生品续、胎藏生品、自作境界品、辩观行品、趣入阿赖耶品）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《大乘密严经》卷下（我识境界品、阿赖耶即密严品）">《大乘密严经》卷下（我识境界品、阿赖耶即密严品）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《大方广如来藏经》">《大方广如来藏经》</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）">《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷中（香山供佛、六度方便与乐音问法）">《佛说伅真陀罗所问如来三昧经》卷中（香山供佛、六度方便与乐音问法）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷下（菩提授记、菩萨行与付嘱流通）">《佛说伅真陀罗所问如来三昧经》卷下（菩提授记、菩萨行与付嘱流通）</a><span class="dt-article-date">2026-11-29</span></li>
+</ul>
+
+## 印度论典
+
+<ul class="dt-article-list">
   <li><a href="/综合/弥勒菩萨《宝性论》">弥勒菩萨《宝性论》</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/综合/释摩诃衍论卷第一">龙树菩萨《释摩诃衍论》卷第一（归敬颂与因缘分）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/释摩诃衍论卷第二">龙树菩萨《释摩诃衍论》卷第二（一心二门与心真如门）</a><span class="dt-article-date">2026-10-31</span></li>
@@ -211,17 +262,22 @@ title: 综合
   <li><a href="/综合/佛地经论白话（卷七）">亲光菩萨等《佛地经论》卷第七（世尊说颂与依教奉行）</a><span class="dt-article-date">2026-10-13</span></li>
   <li><a href="/综合/无边功德赞">三宝尊《无边功德赞》</a><span class="dt-article-date">2026-10-25</span></li>
   <li><a href="/综合/般若心经·密咒义释">吉祥狮子尊者《般若心经·密咒义释》</a><span class="dt-article-date">2026-09-16</span></li>
-  <li><a href="/综合/大乘止观法门卷第一">南岳慧思《大乘止观法门》卷第一（缘起问答与止观依止）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/综合/大乘止观法门卷第二">南岳慧思《大乘止观法门》卷第二（如来藏体相与染净二用）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/综合/大乘止观法门卷第三">南岳慧思《大乘止观法门》卷第三（止观境界与三性止观）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/综合/大乘止观法门卷第四">南岳慧思《大乘止观法门》卷第四（止观作用与历事止观）</a><span class="dt-article-date">2026-10-31</span></li>
+</ul>
+
+## 汉传与海东注疏
+
+<ul class="dt-article-list">
   <li><a href="/综合/元晓《涅槃宗要》上">元晓《涅槃宗要》上篇（大意、因缘、教宗、涅槃门）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/综合/元晓《涅槃宗要》下">元晓《涅槃宗要》下篇（佛性门、教体、教迹）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/综合/窥基大乘法苑义林章六合释">窥基《大乘法苑义林章·六合释》</a><span class="dt-article-date">2026-11-05</span></li>
   <li><a href="/综合/略明般若末后一颂赞述·译注">义净《略明般若末后一颂赞述》</a><span class="dt-article-date">2026-10-26</span></li>
   <li><a href="/综合/金刚般若波罗蜜经破空论（上）">蕅益智旭《金刚般若波罗蜜经破空论》上篇（“如是我闻”至“乐阿兰那行”）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/金刚般若波罗蜜经破空论（下）">蕅益智旭《金刚般若波罗蜜经破空论》下篇（“若善男子善女人”至经末）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/综合/修证圆通">玄妙老和尚《修证圆通》</a><span class="dt-article-date">2026-10-31</span></li>
+</ul>
+
+## 藏传教论与修持
+
+<ul class="dt-article-list">
   <li><a href="/综合/密咒道次第宝明灯">莲花生大士《密咒道次第宝明灯》</a><span class="dt-article-date">2026-09-10</span></li>
   <li><a href="/综合/解脱勇士心髓宝">阿底峡尊者《解脱勇士心髓宝》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/大乘修心七要根本颂">格西恰卡瓦《大乘修心七要根本颂》</a><span class="dt-article-date">2026-08-29</span></li>
@@ -260,21 +316,12 @@ title: 综合
   <li><a href="/综合/对却英旺姆之教诫">堪布阿琼《对却英旺姆之教诫》</a><span class="dt-article-date">2026-09-24</span></li>
   <li><a href="/综合/开启正法之门">蒋扬钦哲·确吉罗卓《开启正法之门》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/遣除真诚寻道者之苦——成办止观瑜伽之上师教言">顶果钦哲仁波切《遣除真诚寻道者之苦·成办止观瑜伽之上师教言》</a><span class="dt-article-date">2026-09-21</span></li>
+</ul>
+
+## 研读与论述
+
+<ul class="dt-article-list">
   <li><a href="/综合/摄真性颂末品导读">《摄真性颂》末品导读</a><span class="dt-article-date">2026-08-29</span></li>
   <li><a href="/综合/唯识与中观千年的文献错位">唯识与中观：千年的文献错位</a><span class="dt-article-date">2026-10-21</span></li>
   <li><a href="/综合/菩萨戒中的八十种支分恶作">菩萨戒中的八十种支分恶作</a><span class="dt-article-date">2026-11-19</span></li>
-  <li><a href="/综合/《大乘离文字普光明藏经》">《大乘离文字普光明藏经》</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《达摩多罗禅经》卷上（安般念的退、住、升进与决定）">《达摩多罗禅经》卷上（安般念的退、住、升进与决定）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《达摩多罗禅经》卷下（不净观、观界、四无量、观阴、观入与十二因缘）">《达摩多罗禅经》卷下（不净观、观界、四无量、观阴、观入与十二因缘）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《佛说大安般守意经》卷上（安般六事与四念处）">《佛说大安般守意经》卷上（安般六事与四念处）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《佛说大安般守意经》卷下（安般六事与三十七道品）">《佛说大安般守意经》卷下（安般六事与三十七道品）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《大乘密严经》卷上（密严道场品、入密严微妙身生品）">《大乘密严经》卷上（密严道场品、入密严微妙身生品）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《大乘密严经》卷中（入密严微妙身生品续、胎藏生品、自作境界品、辩观行品、趣入阿赖耶品）">《大乘密严经》卷中（入密严微妙身生品续、胎藏生品、自作境界品、辩观行品、趣入阿赖耶品）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《大乘密严经》卷下（我识境界品、阿赖耶即密严品）">《大乘密严经》卷下（我识境界品、阿赖耶即密严品）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《禅法要解》卷上（不净观、四禅与四无量心）">《禅法要解》卷上（不净观、四禅与四无量心）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《禅法要解》卷下（四无色定、四谛与五神通）">《禅法要解》卷下（四无色定、四谛与五神通）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《大方广如来藏经》">《大方广如来藏经》</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）">《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷中（香山供佛、六度方便与乐音问法）">《佛说伅真陀罗所问如来三昧经》卷中（香山供佛、六度方便与乐音问法）</a><span class="dt-article-date">2026-11-29</span></li>
-  <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷下（菩提授记、菩萨行与付嘱流通）">《佛说伅真陀罗所问如来三昧经》卷下（菩提授记、菩萨行与付嘱流通）</a><span class="dt-article-date">2026-11-29</span></li>
 </ul>
