@@ -28,6 +28,7 @@ title: 综合
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
+  <li><a href="/综合/湛然《金刚錍》">湛然《金刚錍》</a><span class="dt-article-date">2026-10-18</span></li>
   <li><a href="/综合/知礼《十不二门指要钞》">知礼《十不二门指要钞》</a><span class="dt-article-date">2026-10-18</span></li>
 </ul>
 
@@ -254,7 +255,6 @@ title: 综合
   <li><a href="/综合/元晓《金刚三昧经论》卷上（总述四门、序品、无相法品）">元晓《金刚三昧经论》卷上（总述四门、序品、无相法品）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/综合/元晓《金刚三昧经论》卷中（无生行品、本觉利品、入实际品）">元晓《金刚三昧经论》卷中（无生行品、本觉利品、入实际品）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/综合/元晓《金刚三昧经论》卷下（真性空品、如来藏品、总持品）">元晓《金刚三昧经论》卷下（真性空品、如来藏品、总持品）</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/综合/湛然《金刚錍》">湛然《金刚錍》</a><span class="dt-article-date">2026-10-18</span></li>
   <li><a href="/综合/元晓《涅槃宗要》上">元晓《涅槃宗要》上篇（大意、因缘、教宗、涅槃门）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/综合/元晓《涅槃宗要》下">元晓《涅槃宗要》下篇（佛性门、教体、教迹）</a><span class="dt-article-date">2026-11-14</span></li>
 </ul>
