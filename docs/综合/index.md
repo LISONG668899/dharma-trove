@@ -25,6 +25,11 @@ title: 综合
   <li><a href="/综合/大乘止观法门卷第二">南岳慧思《大乘止观法门》卷第二（如来藏体相与染净二用）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/大乘止观法门卷第三">南岳慧思《大乘止观法门》卷第三（止观境界与三性止观）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/大乘止观法门卷第四">南岳慧思《大乘止观法门》卷第四（止观作用与历事止观）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第一上">智者大师《摩诃止观》卷第一上（灌顶缘起、十章总标、发大心）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第一下">智者大师《摩诃止观》卷第一下（发大心续、四弘誓愿、六即）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第二上">智者大师《摩诃止观》卷第二上（修大行：常坐、常行、半行半坐、非行非坐）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第二下">智者大师《摩诃止观》卷第二下（随自意三昧续、感大果、裂大网、归大处）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第三上">智者大师《摩诃止观》卷第三上（释名，显体相之教相、眼智、境界）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
