@@ -112,9 +112,10 @@ title: 中观
   <li><a href="/中观/龙树《大智度论》卷第一百">龙树《大智度论》卷第一百（昙无竭品、嘱累品）</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/中观/十二门论">龙树《十二门论》</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/中观/因缘心论">龙树《因缘心论》</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/中观/十八空论">龙树《十八空论》</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/中观/大乘掌珍论上卷">清辩《大乘掌珍论》上卷</a><span class="dt-article-date">2026-09-22</span></li>
   <li><a href="/中观/大乘掌珍论下卷">清辩《大乘掌珍论》下卷</a><span class="dt-article-date">2026-09-22</span></li>
+  <li><a href="/中观/大乘掌珍论（上卷）白话销文">清辩菩萨《大乘掌珍论》卷上（有为法空）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/中观/大乘掌珍论（下卷）白话销文">清辩菩萨《大乘掌珍论》卷下（无为法空）</a><span class="dt-article-date">2026-10-13</span></li>
   <li><a href="/中观/僧肇《肇论》一">僧肇《肇论》一　宗本义与物不迁论</a><span class="dt-article-date">2026-11-11</span></li>
   <li><a href="/中观/僧肇《肇论》二">僧肇《肇论》二　不真空论</a><span class="dt-article-date">2026-11-11</span></li>
   <li><a href="/中观/僧肇《肇论》三">僧肇《肇论》三　般若无知论</a><span class="dt-article-date">2026-11-11</span></li>

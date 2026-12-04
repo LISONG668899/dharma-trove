@@ -12,7 +12,6 @@ title: 禅宗
 ## 隋唐禅门
 
 <ul class="dt-article-list">
-  <li><a href="/禅宗/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/禅宗/五祖弘忍《最上乘论》">五祖弘忍《最上乘论》</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/禅宗/六祖坛经（敦煌本）">六祖坛经（敦煌本）</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/禅宗/《南阳和上顿教解脱禅门直了性坛语》">荷泽神会《南阳和上顿教解脱禅门直了性坛语》</a><span class="dt-article-date">2026-11-10</span></li>

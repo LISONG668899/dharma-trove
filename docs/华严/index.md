@@ -92,18 +92,6 @@ title: 华严
   <li><a href="/华严/《大方广佛华严经》卷第八十（入法界品第三十九之二十一）">《大方广佛华严经》卷第八十（入法界品第三十九之二十一）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《大方广佛华严经·入不思议解脱境界普贤行愿品》（四十华严卷第四十）">《大方广佛华严经·入不思议解脱境界普贤行愿品》（四十华严卷第四十）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/华严/《大方广佛华严经》译后语">《大方广佛华严经》译后语</a><span class="dt-article-date">2026-12-03</span></li>
-  <li><a href="/华严/《入法界体性经》">《入法界体性经》</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/华严/马鸣《大乘起信论》">马鸣《大乘起信论》</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第一（归敬与造论本趣）">龙树《释摩诃衍论》卷第一（归敬与造论本趣）</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第二（一心二门与心真如门）">龙树《释摩诃衍论》卷第二（一心二门与心真如门）</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第三（觉义：本觉与始觉）">龙树《释摩诃衍论》卷第三（觉义：本觉与始觉）</a><span class="dt-article-date">2026-11-12</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第四（不觉义：六种无明）">龙树《释摩诃衍论》卷第四（不觉义：六种无明）</a><span class="dt-article-date">2026-11-12</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第五（生灭粗细与四种熏习）">龙树《释摩诃衍论》卷第五（生灭粗细与四种熏习）</a><span class="dt-article-date">2026-11-12</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第六（体大、相大、用大）">龙树《释摩诃衍论》卷第六（体大、相大、用大）</a><span class="dt-article-date">2026-11-12</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第七（分别发趣道相：三种发心）">龙树《释摩诃衍论》卷第七（分别发趣道相：三种发心）</a><span class="dt-article-date">2026-11-12</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第八（信心与修行五门）">龙树《释摩诃衍论》卷第八（信心与修行五门）</a><span class="dt-article-date">2026-11-12</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第九（魔事与对治）">龙树《释摩诃衍论》卷第九（魔事与对治）</a><span class="dt-article-date">2026-11-12</span></li>
-  <li><a href="/华严/龙树《释摩诃衍论》卷第十（止观俱行、念佛往生与劝修）">龙树《释摩诃衍论》卷第十（止观俱行、念佛往生与劝修）</a><span class="dt-article-date">2026-11-12</span></li>
   <li><a href="/华严/杜顺《华严五教止观》">杜顺《华严五教止观》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/华严/法藏《华严发菩提心章》">法藏《华严发菩提心章》</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/华严/法藏《华严经义海百门》">法藏《华严经义海百门》</a><span class="dt-article-date">2026-08-29</span></li>
@@ -122,10 +110,6 @@ title: 华严
   <li><a href="/华严/法藏大师华严论释精华（十二）十玄门总贯：从无自性缘起到事事无碍">法藏大师华严论释精华（十二）十玄门总贯：从无自性缘起到事事无碍</a><span class="dt-article-date">2026-10-21</span></li>
   <li><a href="/华严/澄观《华严法界玄镜》">澄观《华严法界玄镜》</a><span class="dt-article-date">2026-08-29</span></li>
   <li><a href="/华严/元晓《大乘六情忏悔》">元晓《大乘六情忏悔》</a><span class="dt-article-date">2026-11-13</span></li>
-  <li><a href="/华严/元晓《大乘起信论别记》">元晓《大乘起信论别记》</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/华严/元晓《金刚三昧经论》卷上（总述四门、序品、无相法品）">元晓《金刚三昧经论》卷上（总述四门、序品、无相法品）</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/华严/元晓《金刚三昧经论》卷中（无生行品、本觉利品、入实际品）">元晓《金刚三昧经论》卷中（无生行品、本觉利品、入实际品）</a><span class="dt-article-date">2026-11-14</span></li>
-  <li><a href="/华严/元晓《金刚三昧经论》卷下（真性空品、如来藏品、总持品）">元晓《金刚三昧经论》卷下（真性空品、如来藏品、总持品）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/华严/知讷《圆顿成佛论》">知讷《圆顿成佛论》</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/华严/知讷《华严论节要》卷一（十门分别：依教分宗、依宗教别、教义差别）">知讷《华严论节要》卷一（十门分别：依教分宗、依宗教别、教义差别）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/华严/知讷《华严论节要》卷二（十门分别续：成佛同别至会教始终，随文解释节要）">知讷《华严论节要》卷二（十门分别续：成佛同别至会教始终，随文解释节要）</a><span class="dt-article-date">2026-11-14</span></li>
@@ -171,8 +155,4 @@ title: 华严
   <li><a href="/华严/《新华严经论》卷第三十九（入法界品：十地善知识终，守护一切城夜神至瞿波）">《新华严经论》卷第三十九（入法界品：十地善知识终，守护一切城夜神至瞿波）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/华严/《新华严经论》卷第四十（入法界品：十一地善知识，摩耶夫人至慈氏、普贤，全论终）">《新华严经论》卷第四十（入法界品：十一地善知识，摩耶夫人至慈氏、普贤，全论终）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/华严/李通玄《大方广佛华严经中卷卷大意略叙》">李通玄《大方广佛华严经中卷卷大意略叙》</a><span class="dt-article-date">2026-12-04</span></li>
-  <li><a href="/华严/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
-  <li><a href="/华严/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
-  <li><a href="/华严/湛然《金刚錍》">湛然《金刚錍》</a><span class="dt-article-date">2026-10-18</span></li>
-  <li><a href="/华严/知礼《十不二门指要钞》">知礼《十不二门指要钞》</a><span class="dt-article-date">2026-10-18</span></li>
 </ul>

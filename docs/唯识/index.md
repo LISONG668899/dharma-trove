@@ -378,6 +378,7 @@ title: 唯识
   <li><a href="/唯识/卷24下-03　制戒十利与七灭诤">遁伦《瑜伽论记》卷24下-03　制戒十利与七灭诤</a><span class="dt-article-date">2026-11-06</span></li>
   <li><a href="/唯识/卷24下-04　遍知诸门与本母事">遁伦《瑜伽论记》卷24下-04　遍知诸门与本母事</a><span class="dt-article-date">2026-11-08</span></li>
   <li><a href="/唯识/中边分别论">天亲菩萨《中边分别论》</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/唯识/十八空论">龙树《十八空论》</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/唯识/无著《摄大乘论》　导论">无著《摄大乘论》导论</a><span class="dt-article-date">2026-11-23</span></li>
   <li><a href="/唯识/无著《摄大乘论》01　总标纲要分">无著《摄大乘论》01　总标纲要分</a><span class="dt-article-date">2026-11-23</span></li>
   <li><a href="/唯识/无著《摄大乘论》02　所知依分之一　阿赖耶识的教证与名义">无著《摄大乘论》02　所知依分之一　阿赖耶识的教证与名义</a><span class="dt-article-date">2026-11-23</span></li>
@@ -433,6 +434,17 @@ title: 唯识
   <li><a href="/唯识/成唯识论卷10下　究竟位与三身">玄奘《成唯识论》卷10下　究竟位与三身</a><span class="dt-article-date">2026-11-23</span></li>
   <li><a href="/唯识/成唯识论卷末　译后语">玄奘《成唯识论》译后语</a><span class="dt-article-date">2026-11-23</span></li>
   <li><a href="/唯识/八识规矩颂逐句疏解">玄奘《八识规矩颂》逐句疏解</a><span class="dt-article-date">2026-11-18</span></li>
+  <li><a href="/唯识/显扬圣教论颂·白话销文">无著菩萨《显扬圣教论颂》</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/转识论">天亲菩萨《转识论》</a><span class="dt-article-date">2026-09-22</span></li>
+  <li><a href="/唯识/掌中论">陈那菩萨《掌中论》</a><span class="dt-article-date">2026-09-16</span></li>
+  <li><a href="/唯识/佛地经论白话（卷一）">亲光菩萨等《佛地经论》卷第一（归敬颂、经题与教起因缘）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/佛地经论白话（卷二）">亲光菩萨等《佛地经论》卷第二（佛二十一种功德与眷属圆满）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/佛地经论白话（卷三）">亲光菩萨等《佛地经论》卷第三（佛地五法与转识成智）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/佛地经论白话（卷四）">亲光菩萨等《佛地经论》卷第四（清净法界与大圆镜智）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/佛地经论白话（卷五）">亲光菩萨等《佛地经论》卷第五（大圆镜智、平等性智、妙观察智）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/佛地经论白话（卷六）">亲光菩萨等《佛地经论》卷第六（成所作智与受用和合一味）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/佛地经论白话（卷七）">亲光菩萨等《佛地经论》卷第七（世尊说颂与依教奉行）</a><span class="dt-article-date">2026-10-13</span></li>
+  <li><a href="/唯识/窥基大乘法苑义林章六合释">窥基《大乘法苑义林章·六合释》</a><span class="dt-article-date">2026-11-05</span></li>
   <li><a href="/唯识/窥基《大乘法苑义林章》（一）总料简章·教益有殊">窥基《大乘法苑义林章》01　总料简章　教益有殊</a><span class="dt-article-date">2026-11-20</span></li>
   <li><a href="/唯识/窥基《大乘法苑义林章》（二）总料简章·时利差别">窥基《大乘法苑义林章》02　总料简章　时利差别</a><span class="dt-article-date">2026-11-20</span></li>
   <li><a href="/唯识/窥基《大乘法苑义林章》（三）总料简章·诠宗各异">窥基《大乘法苑义林章》03　总料简章　诠宗各异</a><span class="dt-article-date">2026-11-20</span></li>

@@ -25,6 +25,10 @@ title: 综合
   <li><a href="/综合/大乘止观法门卷第二">南岳慧思《大乘止观法门》卷第二（如来藏体相与染净二用）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/大乘止观法门卷第三">南岳慧思《大乘止观法门》卷第三（止观境界与三性止观）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/大乘止观法门卷第四">南岳慧思《大乘止观法门》卷第四（止观作用与历事止观）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
+  <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
+  <li><a href="/综合/知礼《十不二门指要钞》">知礼《十不二门指要钞》</a><span class="dt-article-date">2026-10-18</span></li>
 </ul>
 
 ## 禅修典籍
@@ -235,6 +239,7 @@ title: 综合
 <ul class="dt-article-list">
   <li><a href="/综合/弥勒菩萨《宝性论》">弥勒菩萨《宝性论》</a><span class="dt-article-date">2026-11-19</span></li>
   <li><a href="/综合/宝性论修习次第">绒顿·谢加衮日《宝性论修习次第》</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/马鸣《大乘起信论》">马鸣《大乘起信论》</a><span class="dt-article-date">2026-11-11</span></li>
   <li><a href="/综合/释摩诃衍论卷第一">龙树菩萨《释摩诃衍论》卷第一（归敬颂与因缘分）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/释摩诃衍论卷第二">龙树菩萨《释摩诃衍论》卷第二（一心二门与心真如门）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/释摩诃衍论卷第三">龙树菩萨《释摩诃衍论》卷第三（觉义：本觉与始觉）</a><span class="dt-article-date">2026-10-31</span></li>
@@ -245,6 +250,11 @@ title: 综合
   <li><a href="/综合/释摩诃衍论卷第八">龙树菩萨《释摩诃衍论》卷第八（信心品类与修止）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/释摩诃衍论卷第九">龙树菩萨《释摩诃衍论》卷第九（魔事与真如三昧）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/释摩诃衍论卷第十">龙树菩萨《释摩诃衍论》卷第十（止观俱行与劝修回向）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/元晓《大乘起信论别记》">元晓《大乘起信论别记》</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/综合/元晓《金刚三昧经论》卷上（总述四门、序品、无相法品）">元晓《金刚三昧经论》卷上（总述四门、序品、无相法品）</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/综合/元晓《金刚三昧经论》卷中（无生行品、本觉利品、入实际品）">元晓《金刚三昧经论》卷中（无生行品、本觉利品、入实际品）</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/综合/元晓《金刚三昧经论》卷下（真性空品、如来藏品、总持品）">元晓《金刚三昧经论》卷下（真性空品、如来藏品、总持品）</a><span class="dt-article-date">2026-11-14</span></li>
+  <li><a href="/综合/湛然《金刚錍》">湛然《金刚錍》</a><span class="dt-article-date">2026-10-18</span></li>
   <li><a href="/综合/元晓《涅槃宗要》上">元晓《涅槃宗要》上篇（大意、因缘、教宗、涅槃门）</a><span class="dt-article-date">2026-11-14</span></li>
   <li><a href="/综合/元晓《涅槃宗要》下">元晓《涅槃宗要》下篇（佛性门、教体、教迹）</a><span class="dt-article-date">2026-11-14</span></li>
 </ul>
@@ -260,37 +270,28 @@ title: 综合
   <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）">《佛说伅真陀罗所问如来三昧经》卷上（菩萨四事、琴音说法与宝如来三昧）</a><span class="dt-article-date">2026-11-29</span></li>
   <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷中（香山供佛、六度方便与乐音问法）">《佛说伅真陀罗所问如来三昧经》卷中（香山供佛、六度方便与乐音问法）</a><span class="dt-article-date">2026-11-29</span></li>
   <li><a href="/综合/《佛说伅真陀罗所问如来三昧经》卷下（菩提授记、菩萨行与付嘱流通）">《佛说伅真陀罗所问如来三昧经》卷下（菩提授记、菩萨行与付嘱流通）</a><span class="dt-article-date">2026-11-29</span></li>
+  <li><a href="/综合/《入法界体性经》">《入法界体性经》</a><span class="dt-article-date">2026-11-25</span></li>
+</ul>
+
+## 般若经论
+
+<ul class="dt-article-list">
+  <li><a href="/综合/略明般若末后一颂赞述·译注">义净《略明般若末后一颂赞述》</a><span class="dt-article-date">2026-10-26</span></li>
+  <li><a href="/综合/金刚般若波罗蜜经破空论（上）">蕅益智旭《金刚般若波罗蜜经破空论》上篇（“如是我闻”至“乐阿兰那行”）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/金刚般若波罗蜜经破空论（下）">蕅益智旭《金刚般若波罗蜜经破空论》下篇（“若善男子善女人”至经末）</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/综合/麦彭仁波切《般若摄颂释·如实无倒趋入佛母密意之善说》">麦彭仁波切《般若摄颂释·如实无倒趋入佛母密意之善说》</a><span class="dt-article-date">2026-11-22</span></li>
+  <li><a href="/综合/麦彭仁波切《般若摄颂释·经论配合方式·无能胜口传》">麦彭仁波切《般若摄颂释·经论配合方式·无能胜口传》</a><span class="dt-article-date">2026-11-22</span></li>
+  <li><a href="/综合/麦彭仁波切《般若摄颂释·经论配合方式·无能胜教言》">麦彭仁波切《般若摄颂释·经论配合方式·无能胜教言》</a><span class="dt-article-date">2026-11-22</span></li>
 </ul>
 
 ## 印度论典
 
 <ul class="dt-article-list">
-  <li><a href="/综合/显扬圣教论颂·白话销文">无著菩萨《显扬圣教论颂》</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/转识论">天亲菩萨《转识论》</a><span class="dt-article-date">2026-09-22</span></li>
   <li><a href="/综合/大丈夫论上">提婆罗菩萨《大丈夫论》上篇（施胜品至财物施品）</a><span class="dt-article-date">2026-09-22</span></li>
   <li><a href="/综合/大丈夫论中">提婆罗菩萨《大丈夫论》中篇（舍一切品至饶益他品）</a><span class="dt-article-date">2026-09-22</span></li>
   <li><a href="/综合/大丈夫论下">提婆罗菩萨《大丈夫论》下篇（胜施他苦品至胜发愿品）</a><span class="dt-article-date">2026-09-22</span></li>
-  <li><a href="/综合/掌中论">陈那菩萨《掌中论》</a><span class="dt-article-date">2026-09-16</span></li>
-  <li><a href="/综合/大乘掌珍论（上卷）白话销文">清辩菩萨《大乘掌珍论》卷上（有为法空）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/大乘掌珍论（下卷）白话销文">清辩菩萨《大乘掌珍论》卷下（无为法空）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/佛地经论白话（卷一）">亲光菩萨等《佛地经论》卷第一（归敬颂、经题与教起因缘）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/佛地经论白话（卷二）">亲光菩萨等《佛地经论》卷第二（佛二十一种功德与眷属圆满）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/佛地经论白话（卷三）">亲光菩萨等《佛地经论》卷第三（佛地五法与转识成智）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/佛地经论白话（卷四）">亲光菩萨等《佛地经论》卷第四（清净法界与大圆镜智）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/佛地经论白话（卷五）">亲光菩萨等《佛地经论》卷第五（大圆镜智、平等性智、妙观察智）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/佛地经论白话（卷六）">亲光菩萨等《佛地经论》卷第六（成所作智与受用和合一味）</a><span class="dt-article-date">2026-10-13</span></li>
-  <li><a href="/综合/佛地经论白话（卷七）">亲光菩萨等《佛地经论》卷第七（世尊说颂与依教奉行）</a><span class="dt-article-date">2026-10-13</span></li>
   <li><a href="/综合/无边功德赞">三宝尊《无边功德赞》</a><span class="dt-article-date">2026-10-25</span></li>
   <li><a href="/综合/般若心经·密咒义释">吉祥狮子尊者《般若心经·密咒义释》</a><span class="dt-article-date">2026-09-16</span></li>
-</ul>
-
-## 汉传与海东注疏
-
-<ul class="dt-article-list">
-  <li><a href="/综合/窥基大乘法苑义林章六合释">窥基《大乘法苑义林章·六合释》</a><span class="dt-article-date">2026-11-05</span></li>
-  <li><a href="/综合/略明般若末后一颂赞述·译注">义净《略明般若末后一颂赞述》</a><span class="dt-article-date">2026-10-26</span></li>
-  <li><a href="/综合/金刚般若波罗蜜经破空论（上）">蕅益智旭《金刚般若波罗蜜经破空论》上篇（“如是我闻”至“乐阿兰那行”）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/综合/金刚般若波罗蜜经破空论（下）">蕅益智旭《金刚般若波罗蜜经破空论》下篇（“若善男子善女人”至经末）</a><span class="dt-article-date">2026-10-31</span></li>
 </ul>
 
 ## 藏传教论与修持
