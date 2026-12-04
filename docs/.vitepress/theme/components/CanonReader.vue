@@ -281,10 +281,17 @@ onBeforeUnmount(() => window.removeEventListener('popstate', onPop))
 
       <div class="dt-reader-body" :class="{ dim: loading }" :data-reader-path="readerMeta?.path" :data-reader-title="readerMeta?.title" :data-reader-cat="readerMeta?.cat" :data-reader-src="readerMeta?.src">
         <!-- 函与叶码用 CSS ::before 显示，不进入选中的文字，翻译和收藏只取经文本身 -->
-        <!-- 篇名用空元素加 CSS 显示，不进入正文文字，划线收藏、翻译只取经文本身 -->
-        <div v-if="carry" class="dt-art dt-art-carry" :data-bo="carry[0]" :data-zh="'（接上）' + carry[1]"></div>
+        <!-- 篇名是真正的文字（2026-12-04）：读者可以选中、复制、机器翻译、划线收藏；
+             藏文、中文各占一段，选区不会和正文连成一句 -->
+        <div v-if="carry" class="dt-art dt-art-carry">
+          <p class="dt-art-bo" lang="bo">{{ carry[0] }}</p>
+          <p class="dt-art-zh">（接上）{{ carry[1] }}</p>
+        </div>
         <template v-for="(pa, i) in paras" :key="part + '-' + i">
-          <div v-for="(hd, j) in heads[i] || []" :key="'h' + j" class="dt-art" :data-bo="hd[0]" :data-zh="hd[1]"></div>
+          <div v-for="(hd, j) in heads[i] || []" :key="'h' + j" class="dt-art">
+            <p class="dt-art-bo" lang="bo">{{ hd[0] }}</p>
+            <p class="dt-art-zh">{{ hd[1] }}</p>
+          </div>
           <p class="dt-bo-p" lang="bo" :data-f="pa[0]" :data-display-f="displayRef(pa[0])" :title="pa[0]" v-html="bodyHtml(pa[1])"></p>
         </template>
       </div>

@@ -22,7 +22,9 @@ const cat = computed(() => rel.value.split('/')[0])
 const CANON = Object.values(TIBETAN_COLLECTIONS)
 // All Tibetan collections, including subsequently added ones, are selectable.
 const isArticle = computed(() => {
-  if (CANON.includes(cat.value) || ['乾隆大藏经', '嘉兴藏'].includes(cat.value)) return rel.value.endsWith('/read.md')
+  // 藏文文集：阅读页之外，目录页（首页各卷篇目、各部经目）上的藏文篇名也能选中、翻译、收藏
+  if (CANON.includes(cat.value)) return true
+  if (['乾隆大藏经', '嘉兴藏'].includes(cat.value)) return rel.value.endsWith('/read.md')
   return CATS.includes(cat.value) && !rel.value.endsWith('index.md')
 })
 // 阅读页（/甘珠尔/read?t=..&p=..）由 CanonReader 告诉我们当前是哪部经、哪一段
@@ -184,7 +186,7 @@ function onPointerUp() {
   setTimeout(scheduleCheck, touchMode ? 260 : 0)
 }
 function onKeyUp(e: KeyboardEvent) {
-  if (e.key === 'Escape') resetSelection()
+  if (e.key === 'Escape') { if (card.value) closeCard(); resetSelection() }
   else scheduleCheck()
 }
 function onClick() {
@@ -203,7 +205,7 @@ function onClick() {
 
 /* ---------- 藏文选段机器翻译 ---------- */
 const card = ref<{ source: string; text: string; loading: boolean; error: string; occ: number } | null>(null)
-const copied = ref(false)
+const copied = ref<'' | 'tr' | 'both'>('')
 const ERR: Record<string, [string, string]> = {
   'too-long': ['选得太长了，请少选一些（1500 字符以内）', '選得太長了，請少選一些（1500 字元以內）'],
   'upstream': ['翻译服务（MITRA）这会儿忙或没有回应，请稍后再试', '翻譯服務（MITRA）這會兒忙或沒有回應，請稍後再試'],
@@ -221,7 +223,7 @@ async function translate() {
     resetSelection()
   if (!text) return
   card.value = { source: text, text: '', loading: true, error: '', occ }
-  copied.value = false
+  copied.value = ''
   // The original text in the result is the automatically expanded unit.
   // Clearing the OS selection avoids its native menu covering the translation.
   window.getSelection()?.removeAllRanges()
@@ -295,10 +297,21 @@ function saveCard() {
   paint()
 }
 
-async function copyCard() {
+// “复制译文”只复制中文译文；“连原文复制”才把藏文原文一起带上
+async function copyCard(withSource = false) {
   const c = card.value
   if (!c?.text) return
-  try { await navigator.clipboard.writeText(c.source + '\n' + c.text); copied.value = true } catch {}
+  const out = withSource ? c.source + '\n' + c.text : c.text
+  try { await navigator.clipboard.writeText(out) } catch {
+    // 老浏览器或非安全环境：退回到隐藏文本框复制
+    const ta = document.createElement('textarea')
+    ta.value = out; ta.style.position = 'fixed'; ta.style.opacity = '0'
+    document.body.appendChild(ta); ta.select()
+    try { document.execCommand('copy') } catch {}
+    ta.remove()
+  }
+  copied.value = withSource ? 'both' : 'tr'
+  setTimeout(() => { if (copied.value) copied.value = '' }, 2000)
 }
 
 function closeCard() {
@@ -323,7 +336,7 @@ function flatten() {
   let n: Node | null
   while ((n = w.nextNode())) {
     const t = n as Text
-    if (t.parentElement?.closest('.header-anchor')) continue
+    if (t.parentElement?.closest('.header-anchor, .dt-art')) continue
     const d = t.data
     for (let i = 0; i < d.length; i++) {
       if (/\s/.test(d[i])) continue
@@ -396,7 +409,50 @@ function jumpIfAsked() {
   }, 300)
 }
 
+function onDragStartLink(e: DragEvent) {
+  if (!isArticle.value) return
+  const a = (e.target as Element | null)?.closest?.('.vp-doc a')
+  if (a) a.setAttribute('draggable', 'false')
+}
+// 在链接上拖选篇名后松开鼠标，浏览器还会发出一次“点击”，VitePress 会据此跳页。
+// 这一次点击之前先把链接地址暂时摘下，点击过后再放回：选中的文字留在原处，可以翻译、复制。
+let pressedLink: Element | null = null
+function holdLinkIfSelecting(e: PointerEvent) {
+  const down = pressedLink
+  pressedLink = null
+  if (!isArticle.value || e.pointerType === 'touch') return
+  const sel = window.getSelection()
+  if (!sel || sel.isCollapsed || !sel.toString().trim()) return
+  const links = new Set<Element>()
+  const up = (e.target as Element | null)?.closest?.('.vp-doc a[href], .vp-doc summary')
+  if (up) links.add(up)
+  if (down) links.add(down)
+  for (const a of links) {
+    if (a.tagName === 'SUMMARY') {
+      const stop = (ev: Event) => ev.preventDefault()
+      a.addEventListener('click', stop, { once: true, capture: true })
+      setTimeout(() => a.removeEventListener('click', stop, true), 400)
+      continue
+    }
+    const href = a.getAttribute('href')
+    if (href === null) continue
+    a.removeAttribute('href')
+    setTimeout(() => a.setAttribute('href', href), 300)
+  }
+}
+function notePressedLink(e: PointerEvent) {
+  pressedLink = (e.target as Element | null)?.closest?.('.vp-doc a[href], .vp-doc summary') || null
+}
+function markLinksSelectable() {
+  if (!isArticle.value) return
+  document.querySelectorAll('.vp-doc a').forEach((a) => a.setAttribute('draggable', 'false'))
+}
+
 onMounted(() => {
+  document.addEventListener('dragstart', onDragStartLink, true)
+  document.addEventListener('pointerdown', notePressedLink, true)
+  document.addEventListener('pointerup', holdLinkIfSelecting, true)
+  nextTick(markLinksSelectable)
   watchScript()
   loadPassages()
   window.addEventListener('dt-reader', onReader)
@@ -414,6 +470,9 @@ onMounted(() => {
   jumpIfAsked()
 })
 onBeforeUnmount(() => {
+  document.removeEventListener('dragstart', onDragStartLink, true)
+  document.removeEventListener('pointerdown', notePressedLink, true)
+  document.removeEventListener('pointerup', holdLinkIfSelecting, true)
   window.removeEventListener('dt-reader', onReader)
   document.removeEventListener('selectionchange', scheduleCheck)
   document.removeEventListener('pointerup', onPointerUp)
@@ -426,7 +485,7 @@ onBeforeUnmount(() => {
   window.removeEventListener('scroll', scheduleCheck)
   resetSelection()
 })
-watch(() => route.path, () => { reader.value = null })
+watch(() => route.path, () => { reader.value = null; nextTick(() => setTimeout(markLinksSelectable, 50)) })
 watch(path, () => { resetSelection(); card.value = null; repaintSoon(); setTimeout(jumpIfAsked, 200) }, { flush: 'sync' })
 watch(isTrad, () => setTimeout(paint, 300))   // 简繁切换后文字变了，重新找一次
 watch(passages, repaintSoon, { deep: true })
@@ -453,8 +512,17 @@ watch(passages, repaintSoon, { deep: true })
     </div>
 
     <transition name="dt-fade">
+      <div v-if="card" class="dt-trmask" @click="closeCard"></div>
+    </transition>
+    <transition name="dt-fade">
       <section v-if="card" class="dt-trcard" role="dialog" :aria-label="T('机器翻译', '機器翻譯')">
-        <button class="dt-trclose" type="button" :aria-label="T('关闭', '關閉')" @click="closeCard">×</button>
+        <!-- 顶栏固定在卡片上方，内容再长也不会把“关闭”卷走 -->
+        <header class="dt-trhead">
+          <span class="dt-trtitle">{{ T('机器翻译', '機器翻譯') }}</span>
+          <button class="dt-trclose" type="button" :title="T('关闭（Esc）', '關閉（Esc）')" @click="closeCard">
+            <span aria-hidden="true">×</span>{{ T('关闭', '關閉') }}
+          </button>
+        </header>
         <p class="dt-trsrc dt-bo notranslate" translate="no">{{ card.source }}</p>
         <p v-if="card.loading" class="dt-trwait">{{ T('正在翻译……（长句可能要几十秒，请稍候）', '正在翻譯……（長句可能要幾十秒，請稍候）') }}</p>
         <p v-else-if="card.error" class="dt-trerr">{{ card.error }}
@@ -464,8 +532,9 @@ watch(passages, repaintSoon, { deep: true })
           <p class="dt-trout">{{ card.text }}</p>
           <div class="dt-trops">
             <span class="dt-trnote">{{ T('机器翻译，仅供参考 · Dharmamitra / MITRA', '機器翻譯，僅供參考 · Dharmamitra / MITRA') }}</span>
-            <button class="dt-tool small" type="button" @click="copyCard">{{ copied ? T('已复制', '已複製') : T('复制', '複製') }}</button>
-            <button class="dt-tool small primary" type="button" :disabled="cardSaved" @click="saveCard">
+            <button class="dt-tool small primary" type="button" @click="copyCard(false)">{{ copied === 'tr' ? T('已复制', '已複製') : T('复制译文', '複製譯文') }}</button>
+            <button class="dt-tool small" type="button" @click="copyCard(true)">{{ copied === 'both' ? T('已复制', '已複製') : T('连原文复制', '連原文複製') }}</button>
+            <button class="dt-tool small" type="button" :disabled="cardSaved" @click="saveCard">
               {{ cardSaved ? T('已收藏', '已收藏') : T('收藏原文与译文', '收藏原文與譯文') }}
             </button>
           </div>

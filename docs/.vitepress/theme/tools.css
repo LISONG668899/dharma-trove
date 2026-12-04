@@ -376,19 +376,43 @@ html.dark .dt-canon-btn .dt-bo { color: #a8d3ed; }
   background: var(--vp-c-bg);
   box-shadow: 0 10px 32px rgba(0, 0, 0, 0.18);
 }
-.dt-trclose {
-  position: absolute;
-  top: 6px;
-  right: 10px;
-  border: none;
-  background: none;
-  font-size: 22px;
-  line-height: 1;
-  color: var(--vp-c-text-3);
-  cursor: pointer;
+/* 2026-12-04 顶栏：标题在左、“× 关闭”在右，吸在卡片顶部，内容再长也看得见 */
+.dt-trcard { padding-top: 0; }
+.dt-trhead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 -18px 10px;
+  padding: 10px 12px 8px 18px;
+  border-bottom: 1px solid var(--dt-gold-line);
+  background: inherit;
 }
+.dt-trtitle { font-size: 13px; letter-spacing: .08em; color: var(--vp-c-text-3); }
+.dt-trclose {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px 4px 10px;
+  border: 1px solid var(--dt-gold-line);
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+  transition: border-color .2s, background-color .2s;
+}
+.dt-trclose span { font-size: 18px; line-height: 1; }
+.dt-trclose:hover { border-color: var(--dt-gold); background: var(--dt-gold-soft); }
+html.dark .dt-trhead { background: #142c43; }
+/* 卡片后面的浅色遮罩：点卡片外任何地方也能关闭 */
+.dt-trmask { position: fixed; inset: 0; z-index: 64; background: rgba(0, 0, 0, 0.18); }
 /* 2026-12-01 窗口里的藏文原文缩小两号（18px→15px），中文译文字号不变 */
-.dt-trsrc { margin: 0 24px 10px 0; font-size: 15px; line-height: 1.95; color: var(--vp-c-text-2); }
+.dt-trsrc { margin: 0 0 10px 0; font-size: 15px; line-height: 1.95; color: var(--vp-c-text-2); }
 .dt-trout { margin: 0 0 10px; padding-left: 12px; border-left: 3px solid var(--dt-gold-strong); font-size: 16px; line-height: 1.85; color: var(--vp-c-text-1); white-space: pre-wrap; }
 .dt-trwait, .dt-trerr { margin: 4px 0 6px; font-size: 14px; color: var(--vp-c-text-2); }
 .dt-trerr { color: #b54a3c; }
@@ -401,7 +425,7 @@ html.dark .dt-trcard { background: #142c43; border-color: rgba(168, 211, 237, 0.
 /* 收藏页：藏文段落下面的译文 */
 .vp-doc .dt-passage-tr { margin: -2px 0 6px; padding: 6px 10px; border-radius: 6px; background: var(--dt-gold-soft); font-size: 15px; line-height: 1.8; white-space: pre-wrap; }
 .dt-passage-text.has-bo, .dt-passage-text:lang(bo) { font-family: "Noto Serif Tibetan Web", "Microsoft Himalaya", serif; font-size: 18px; line-height: 2; }
-@media print { .dt-trcard, .dt-selbtns { display: none !important; } }
+@media print { .dt-trcard, .dt-trmask, .dt-selbtns { display: none !important; } }
 
 /* 正文里的藏文用藏文字体（字体只覆盖藏文字符，中文不受影响） */
 .vp-doc { font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base); }
@@ -950,15 +974,33 @@ html.dark .VPFooter .container::before { background-image: url('/lion-dark.png')
 
 /* 阅读页：标题下的中文名，及正文中每篇开头的藏汉篇名（空元素 + CSS 显示，不进入选中的文字） */
 .dt-reader-zh { margin: 0 0 10px !important; font-size: 15px; line-height: 1.7; color: var(--vp-c-text-2); }
-.dt-art { margin: 30px 0 12px; padding: 10px 0 0; border-top: 1px solid var(--dt-gold-line, rgba(201,162,39,.35)); user-select: none; -webkit-user-select: none; }
+.dt-art { margin: 30px 0 12px; padding: 10px 0 0; border-top: 1px solid var(--dt-gold-line, rgba(201,162,39,.35)); }
 .dt-art:first-child { margin-top: 4px; }
-.dt-art::before { content: attr(data-bo); display: block; font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base); font-size: 19px; line-height: 1.9; font-weight: 500; color: var(--vp-c-text-1); }
-.dt-art::after { content: attr(data-zh); display: block; font-size: 15px; line-height: 1.6; color: var(--dt-gold, #b8892b); }
+.vp-doc .dt-art p { margin: 0; }
+.vp-doc p.dt-art-bo { font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base); font-size: 19px; line-height: 1.9; font-weight: 500; color: var(--vp-c-text-1); }
+.vp-doc p.dt-art-zh { font-size: 15px; line-height: 1.6; color: var(--dt-gold, #b8892b); }
 .dt-art-carry { margin-top: 0; border-top: 0; padding-top: 0; }
-.dt-art-carry::before { font-size: 15px; color: var(--vp-c-text-3); }
-.dt-art-carry::after { font-size: 13.5px; color: var(--vp-c-text-3); }
+.vp-doc .dt-art-carry p.dt-art-bo { font-size: 15px; color: var(--vp-c-text-3); }
+.vp-doc .dt-art-carry p.dt-art-zh { font-size: 13.5px; color: var(--vp-c-text-3); }
 
 /* 甘珠尔/丹珠尔目录：中文经名、对应汉译 */
 .vp-doc ol.dt-texts a.dt-zh { display: block; font-size: 15px; line-height: 1.7; color: var(--vp-c-text-2); }
 .vp-doc ol.dt-texts a.dt-zh:hover { color: var(--dt-gold); }
 .dt-texts .dt-par { display: block; font-size: 12.5px; line-height: 1.7; color: var(--vp-c-text-3); }
+
+/* ============================================================
+   2026-12-04 电脑宽屏：正文横向铺满屏幕（左右只留页边），一屏显示更多内容。
+   有“本页目录”的文章，目录仍在右侧；手机和平板排版不变。
+   ============================================================ */
+@media (min-width: 960px) {
+  .VPDoc:not(.has-sidebar) .container { max-width: none !important; }
+  .VPDoc:not(.has-sidebar) .content { max-width: none !important; flex-grow: 1; }
+  .VPDoc.has-aside .content-container { max-width: none !important; }
+  /* 左下“返回”、右下“回到顶部”两个圆钮在页边里，不压正文 */
+  .VPDoc { padding-left: 72px !important; padding-right: 72px !important; }
+}
+@media (min-width: 1280px) {
+  .VPDoc .content { min-width: 0 !important; }
+}
+/* 2026-12-04 藏文文集目录：在篇名上按住鼠标拖动是选文字，不是拖走链接 */
+.vp-doc .dt-toc a, .vp-doc ol.dt-texts a, .vp-doc .dt-reader a { -webkit-user-drag: none; user-drag: none; -webkit-user-select: text; user-select: text; }

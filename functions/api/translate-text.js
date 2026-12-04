@@ -140,6 +140,22 @@ export async function onRequestPost({ request, env }) {
   } else {
     pageText = decode(raw)
   }
+  // 阅读页每篇开头的藏文篇名不在分段文件里，而在 /canon-toc/<文集代号>.json（构建时生成），也一并核对
+  if (useSrc && !squash(pageText).includes(squash(text))) {
+    const coll = src.split('/')[2]
+    try {
+      const tocRes = await env.ASSETS.fetch(new Request(new URL(`/canon-toc/${coll}.json`, request.url)))
+      if (tocRes.ok) {
+        const toc = await tocRes.json()
+        const titles = []
+        for (const [k, v] of Object.entries(toc || {})) {
+          if (k === '$titles') { for (const x of Object.values(v || {})) if (Array.isArray(x)) titles.push(String(x[0] || '')) }
+          else if (Array.isArray(v)) { for (const m of v) if (Array.isArray(m)) titles.push(String(m[1] || '')) }
+        }
+        pageText += '\n' + titles.join('\n')
+      }
+    } catch { /* 篇名表读不到时只按正文核对 */ }
+  }
   if (!squash(pageText).includes(squash(text))) { await rec('not-on-page'); return json({ ok: false, error: 'not-on-page' }, 403) }
 
   // 译过的直接返回
