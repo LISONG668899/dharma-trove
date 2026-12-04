@@ -68,6 +68,13 @@ title: 综合
   <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第九">智者大师《释禅波罗蜜次第法门》卷第九</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第十">智者大师《释禅波罗蜜次第法门》卷第十</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《释禅波罗蜜次第法门》译后语">智者大师《释禅波罗蜜次第法门》译后语</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《方等三昧行法》（上）　遵式序与具六缘、识遮障">智者大师《方等三昧行法》（上）　遵式序与具六缘、识遮障</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《方等三昧行法》（下）　禁法与内律要诀">智者大师《方等三昧行法》（下）　禁法与内律要诀</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《法华三昧忏仪》（上）　遵式序、劝修与入道场前六法">智者大师《法华三昧忏仪》（上）　遵式序、劝修与入道场前六法</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《法华三昧忏仪》（下）　六根忏悔、行道诵经、实相正观与证相">智者大师《法华三昧忏仪》（下）　六根忏悔、行道诵经、实相正观与证相</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《觉意三昧》（上）　辨法相、释名、方便行与四运心相">智者大师《觉意三昧》（上）　辨法相、释名、方便行与四运心相</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《觉意三昧》（下）　入观门与证相门">智者大师《觉意三昧》（下）　入观门与证相门</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《观心论》">智者大师《观心论》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
