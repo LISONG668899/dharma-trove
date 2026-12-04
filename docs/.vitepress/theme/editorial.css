@@ -38,20 +38,18 @@ html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
 @media (min-width: 640px) { .VPHome .VPHero { padding: calc(var(--vp-nav-height) + 43px) 32px 30px; } .VPHome .VPHero .tagline { font-size: 16px; } }
 @media (min-width: 960px) { .VPHome .VPHero { padding: calc(var(--vp-nav-height) + 52px) 48px 34px; } }
 @media (min-width: 768px) { .VPHome .VPFeatures .container .items .item { flex: 0 0 25% !important; width: 25% !important; } .VPHome .VPFeatures .item:has(.dt-bo) .VPFeature .title .dt-bo { font-size: clamp(15px,1.7vw,19px); } }
-/* 手机端：汉文类目与藏文文集之间一道分隔——两侧细线由中间向外淡出，中间一枚小菱形；
-   浅色取主题金色，深色取莲花、书卷用的银蓝色，与图标同一色系，不抢眼 */
+/* 手机端：汉文类目与藏文文集之间，以一排八大佛塔作分隔。
+   佛塔是透明底线稿（/stupas.png），用作 CSS 遮罩，颜色随主题：
+   浅色、深色都取莲花和书卷图标本身的颜色（金色／银蓝），浓淡略减 */
 @media (max-width: 767px) {
   .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo),
-  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) + .item { margin-top: 34px; }
-  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { position: relative; --dt-sep: color-mix(in srgb, var(--dt-editorial-accent) 55%, transparent); }
-  html.dark .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { --dt-sep: color-mix(in srgb, var(--dt-home-book, #aebfcb) 38%, transparent); }
+  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) + .item { margin-top: 84px; }
+  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { position: relative; --dt-sep: color-mix(in srgb, var(--dt-home-book, #b58a3b) 85%, transparent); }
+  html.dark .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { --dt-sep: color-mix(in srgb, var(--dt-home-book, #aebfcb) 60%, transparent); }
   .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo)::before {
-    content: ''; position: absolute; left: 8%; width: 184%; top: -20px; height: 1px; pointer-events: none;
-    background: linear-gradient(90deg, transparent 0%, var(--dt-sep) 38%, transparent 47%, transparent 53%, var(--dt-sep) 62%, transparent 100%);
-  }
-  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo)::after {
-    content: ''; position: absolute; left: 100%; top: -23.5px; width: 6px; height: 6px; margin-left: -3px; pointer-events: none;
-    border: 1px solid var(--dt-sep); transform: rotate(45deg); box-sizing: border-box;
+    content: ''; position: absolute; left: 10%; width: 180%; aspect-ratio: 1320 / 195; bottom: calc(100% + 20px); pointer-events: none;
+    background: var(--dt-sep);
+    -webkit-mask: url('/stupas.png') center / contain no-repeat; mask: url('/stupas.png') center / contain no-repeat;
   }
 }
 @media (min-width: 768px) and (max-width: 959px) { .VPHome .VPFeatures .container .items .item:has(.dt-bo) { flex-basis: 50% !important; width: 50% !important; } }
