@@ -74,14 +74,14 @@ title: 净土
   <li><a href="/净土/了然《般若净土中道实相菩提论》二（香光室、不假禅净双修、华严与弥陀经、驳净土小乘说）">了然《般若净土中道实相菩提论》二（香光室、不假禅净双修、华严与弥陀经、驳净土小乘说）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/净土/了然《般若净土中道实相菩提论》三（会通华严、禅、唯识、天台、律、密，感应今昔）">了然《般若净土中道实相菩提论》三（会通华严、禅、唯识、天台、律、密，感应今昔）</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/净土/了然《般若净土中道实相菩提论》四（补释疑问与附录诸文）">了然《般若净土中道实相菩提论》四（补释疑问与附录诸文）</a><span class="dt-article-date">2026-10-31</span></li>
-  <li><a href="/净土/净土精华录">净土精华录</a><span class="dt-article-date">2026-11-18</span></li>
-  <li><a href="/净土/临终一念">临终一念</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/净土/净土精华录">玄妙、江启明《净土精华录》</a><span class="dt-article-date">2026-11-18</span></li>
+  <li><a href="/净土/临终一念">彻悟、优昙等《临终一念》</a><span class="dt-article-date">2026-10-31</span></li>
 </ul>
 
 ## 藏传：临终与中阴
 
 <ul class="dt-article-list">
-  <li><a href="/净土/中阴简明教授">中阴简明教授</a><span class="dt-article-date">2026-09-19</span></li>
-  <li><a href="/净土/中阴愿文">中阴愿文</a><span class="dt-article-date">2026-09-23</span></li>
-  <li><a href="/净土/中阴愿文注释·明灯">中阴愿文注释·明灯</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/净土/中阴愿文">晋美林巴《中阴愿文·意趣一味大海》</a><span class="dt-article-date">2026-09-23</span></li>
+  <li><a href="/净土/中阴愿文注释·明灯">门色喇嘛《中阴愿文注释·明灯》</a><span class="dt-article-date">2026-10-31</span></li>
+  <li><a href="/净土/中阴简明教授">华智仁波切《中阴简明教授》</a><span class="dt-article-date">2026-09-19</span></li>
 </ul>
