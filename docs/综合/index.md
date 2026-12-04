@@ -382,6 +382,7 @@ title: 综合
   <li><a href="/综合/利益初学者之生圆次第义理明示——简明易解之论">雪谦嘉察·久美贝玛南嘉《利益初学者之生圆次第义理明示·简明易解之论》</a><span class="dt-article-date">2026-08-29</span></li>
   <li><a href="/综合/四宗种子略说">堪布阿琼《四宗种子略说》</a><span class="dt-article-date">2026-09-24</span></li>
   <li><a href="/综合/对却英旺姆之教诫">堪布阿琼《对却英旺姆之教诫》</a><span class="dt-article-date">2026-09-24</span></li>
+  <li><a href="/综合/反体的建立">堪布阿琼《反体的建立》（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/开启正法之门">蒋扬钦哲·确吉罗卓《开启正法之门》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/遣除真诚寻道者之苦——成办止观瑜伽之上师教言">顶果钦哲仁波切《遣除真诚寻道者之苦·成办止观瑜伽之上师教言》</a><span class="dt-article-date">2026-09-21</span></li>
 </ul>
