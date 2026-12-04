@@ -79,6 +79,10 @@ function textOf(range: Range) {
 // · 电脑：鼠标松开后出现在选区第一行正上方、居中；放不下时放到最后一行下方。
 //   谷歌翻译插件的小图标出现在终点下方，不会和它重叠。
 const BTN_H = 40
+// 放到底部时，离屏幕底边留出约 170px（与白莲花网站的底部固定区同高）：
+// 手机谷歌翻译的译文面板从屏幕底部升起，按钮在它上方，不会被挡住。
+// 文章正文页已不显示页脚，所以不能再只按页脚高度留空。
+const BOTTOM_CLEAR = 170
 function navBottom() {
   let y = 0
   for (const sel of ['.VPNav', '.VPLocalNav']) {
@@ -98,7 +102,7 @@ function placeButton(range: Range, width: number, mobile: boolean) {
     const topDock = navBottom() + 10
     const safeTop = topDock + BTN_H + 70      // 选区上方要留给系统菜单的高度
     const top = first.top < safeTop
-      ? window.innerHeight - BTN_H - 18 - (document.querySelector<HTMLElement>('.VPFooter')?.offsetHeight || 0) - (window.visualViewport ? window.innerHeight - window.visualViewport.height : 0)
+      ? window.innerHeight - BTN_H - 14 - BOTTOM_CLEAR - (window.visualViewport ? window.innerHeight - window.visualViewport.height : 0)
       : topDock
     return { top: Math.max(8, top), left: window.innerWidth / 2, dock: true }
   }
