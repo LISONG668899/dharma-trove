@@ -44,13 +44,31 @@ html.dark .VPHome .VPFeatures { --dt-home-book: #aebfcb; }
 @media (max-width: 767px) {
   .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo),
   .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) + .item { margin-top: 84px; }
-  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { position: relative; --dt-sep: color-mix(in srgb, var(--dt-home-book, #b58a3b) 85%, transparent); }
+  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { position: relative; isolation: isolate; --dt-sep: color-mix(in srgb, var(--dt-home-book, #b58a3b) 85%, transparent); }
   html.dark .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { --dt-sep: color-mix(in srgb, var(--dt-home-book, #aebfcb) 60%, transparent); }
   .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo)::before {
     content: ''; position: absolute; left: 10%; width: 180%; aspect-ratio: 1320 / 195; bottom: calc(100% + 20px); pointer-events: none;
-    background: var(--dt-sep);
+    /* 一道柔光由左向右缓缓走过八座塔，塔身依次微微亮起 */
+    background: linear-gradient(90deg, var(--dt-sep) 0%, var(--dt-sep) 38%, var(--dt-sep-lit) 50%, var(--dt-sep) 62%, var(--dt-sep) 100%) 0% 0 / 300% 100% no-repeat;
     -webkit-mask: url('/stupas.png') center / contain no-repeat; mask: url('/stupas.png') center / contain no-repeat;
+    animation: dt-stupa-sweep 9s ease-in-out infinite;
   }
+  /* 塔后的光晕，与莲花、经函同样一呼一吸 */
+  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo)::after {
+    content: ''; position: absolute; z-index: -1; left: 4%; width: 192%; height: 64px; bottom: calc(100% + 8px); pointer-events: none;
+    border-radius: 50%; opacity: 0;
+    background: radial-gradient(ellipse at center, rgba(232, 183, 76, .30) 0%, rgba(240, 200, 110, .12) 45%, rgba(240, 200, 110, 0) 72%);
+    animation: dt-home-halo 9s ease-in-out infinite;
+  }
+  html.dark .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo)::after {
+    background: radial-gradient(ellipse at center, rgba(255, 210, 120, .26) 0%, rgba(255, 215, 130, .10) 45%, rgba(255, 215, 130, 0) 72%);
+  }
+  .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { --dt-sep-lit: #e8b74c; }
+  html.dark .VPHome .VPFeatures .item:not(:has(.dt-bo)) + .item:has(.dt-bo) { --dt-sep-lit: #ffe2a6; }
+}
+@keyframes dt-stupa-sweep { 0% { background-position: 0% 0; } 55%, 100% { background-position: 100% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .VPHome .VPFeatures .item:has(.dt-bo)::before, .VPHome .VPFeatures .item:has(.dt-bo)::after { animation: none; }
 }
 @media (min-width: 768px) and (max-width: 959px) { .VPHome .VPFeatures .container .items .item:has(.dt-bo) { flex-basis: 50% !important; width: 50% !important; } }
 .VPNavBar .appearance, .VPNavBar .extra, .VPNavBar .hamburger { display: none !important; }
