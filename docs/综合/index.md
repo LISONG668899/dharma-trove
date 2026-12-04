@@ -35,6 +35,11 @@ title: 综合
   <li><a href="/综合/智者大师《摩诃止观》卷第四下">智者大师《摩诃止观》卷第四下（具五缘续、呵五欲、弃五盖、调五事、行五法）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》卷第五上">智者大师《摩诃止观》卷第五上（正修止观：十境总说、观不思议境（一念三千）、起慈悲心、巧安止观）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》卷第五下">智者大师《摩诃止观》卷第五下（破法遍：无生门与从假入空破见惑）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第六上">智者大师《摩诃止观》卷第六上（从假入空破思惑、四门料简、从空入假之知病识药）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第六下">智者大师《摩诃止观》卷第六下（从空入假授药与位次、中道止观破法遍、余门横破、横竖一心）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第七上">智者大师《摩诃止观》卷第七上（识通塞、道品调适、三解脱门、助道对治之六度）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第七下">智者大师《摩诃止观》卷第七下（智度助道、六度摄诸法、知次位与五品、安忍、无法爱、历缘对境）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》卷第八上">智者大师《摩诃止观》卷第八上（观烦恼境、不断烦恼入涅槃三十六句、观病患境之病相与治法）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
