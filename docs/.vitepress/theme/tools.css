@@ -616,7 +616,7 @@ html.dark .VPFeature .title .dt-bo { color: inherit; }
   width: auto !important;
   min-width: 0 !important;
   padding: 0 !important;
-  font-family: "Noto Serif Tibetan Mix", var(--vp-font-family-base) !important;
+  font-family: "Noto Serif Tibetan Mix", "CBETA Extended", var(--vp-font-family-base), "CBETA Supplement" !important;
   font-size: inherit !important;
   line-height: 1.9 !important;
   color: var(--vp-c-text-1) !important;
