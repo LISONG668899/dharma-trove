@@ -42,4 +42,9 @@ title: 净土
   <li><a href="/净土/道绰《安乐集》第十至十二大门">道绰《安乐集》第十至十二大门</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/天亲《往生论》（上）愿生偈">天亲《往生论》（上）愿生偈</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/天亲《往生论》（下）解义分">天亲《往生论》（下）解义分</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/善导《观经疏·玄义分》（上）">善导《观经疏·玄义分》（上）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/善导《观经疏·玄义分》（下）">善导《观经疏·玄义分》（下）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/善导《观经疏·散善义》（上）三心释与二河白道">善导《观经疏·散善义》（上）三心释与二河白道</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/善导《观经疏·散善义》（中）上品中下与中辈">善导《观经疏·散善义》（中）上品中下与中辈</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/善导《观经疏·散善义》（下）下辈与流通">善导《观经疏·散善义》（下）下辈与流通</a><span class="dt-article-date">2026-12-04</span></li>
 </ul>
