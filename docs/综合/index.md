@@ -52,6 +52,9 @@ title: 综合
   <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之四　善根发·觉知魔事">智者大师《修习止观坐禅法要》（童蒙止观）之四　善根发·觉知魔事</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之五　治病·证果">智者大师《修习止观坐禅法要》（童蒙止观）之五　治病·证果</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之六　附录·序记四篇">智者大师《修习止观坐禅法要》（童蒙止观）之六　附录·序记四篇</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《六妙法门》之一　释名·历别·次第·便宜·对治">智者大师《六妙法门》之一　释名·历别·次第·便宜·对治</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《六妙法门》之二　相摄·通别·旋转">智者大师《六妙法门》之二　相摄·通别·旋转</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《六妙法门》之三　观心·圆观·证相">智者大师《六妙法门》之三　观心·圆观·证相</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
