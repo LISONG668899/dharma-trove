@@ -47,4 +47,6 @@ title: 净土
   <li><a href="/净土/善导《观经疏·散善义》（上）三心释与二河白道">善导《观经疏·散善义》（上）三心释与二河白道</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/善导《观经疏·散善义》（中）上品中下与中辈">善导《观经疏·散善义》（中）上品中下与中辈</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/净土/善导《观经疏·散善义》（下）下辈与流通">善导《观经疏·散善义》（下）下辈与流通</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/善导《往生礼赞》（上）前序与日没、初夜">善导《往生礼赞》（上）前序与日没、初夜</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/净土/善导《往生礼赞》（下）中夜至日中与忏悔">善导《往生礼赞》（下）中夜至日中与忏悔</a><span class="dt-article-date">2026-12-04</span></li>
 </ul>
