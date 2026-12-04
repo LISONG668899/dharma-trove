@@ -46,6 +46,12 @@ title: 综合
   <li><a href="/综合/智者大师《摩诃止观》卷第十上">智者大师《摩诃止观》卷第十上（观诸见境：邪人邪法、见发因缘、此土三玄与空见过失）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》卷第十下">智者大师《摩诃止观》卷第十下（诸见境：内邪得失、并决真伪、养见为侍、约空见修止观）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》译后语">智者大师《摩诃止观》译后语</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之一　具缘·诃欲">智者大师《修习止观坐禅法要》（童蒙止观）之一　具缘·诃欲</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之二　弃盖·调和">智者大师《修习止观坐禅法要》（童蒙止观）之二　弃盖·调和</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之三　方便行·正修行">智者大师《修习止观坐禅法要》（童蒙止观）之三　方便行·正修行</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之四　善根发·觉知魔事">智者大师《修习止观坐禅法要》（童蒙止观）之四　善根发·觉知魔事</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之五　治病·证果">智者大师《修习止观坐禅法要》（童蒙止观）之五　治病·证果</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《修习止观坐禅法要》（童蒙止观）之六　附录·序记四篇">智者大师《修习止观坐禅法要》（童蒙止观）之六　附录·序记四篇</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
