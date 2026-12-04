@@ -45,6 +45,7 @@ title: 综合
   <li><a href="/综合/智者大师《摩诃止观》卷第九下">智者大师《摩诃止观》卷第九下（禅境续：胜处、慈心、因缘、念佛、神通与禅境止观）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》卷第十上">智者大师《摩诃止观》卷第十上（观诸见境：邪人邪法、见发因缘、此土三玄与空见过失）</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《摩诃止观》卷第十下">智者大师《摩诃止观》卷第十下（诸见境：内邪得失、并决真伪、养见为侍、约空见修止观）</a><span class="dt-article-date">2026-12-04</span></li>
+  <li><a href="/综合/智者大师《摩诃止观》译后语">智者大师《摩诃止观》译后语</a><span class="dt-article-date">2026-12-04</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
