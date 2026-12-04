@@ -14,6 +14,12 @@ title: 禅宗
 <ul class="dt-article-list">
   <li><a href="/禅宗/五祖弘忍《最上乘论》">五祖弘忍《最上乘论》</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/禅宗/六祖坛经（敦煌本）">六祖坛经（敦煌本）</a><span class="dt-article-date">2026-08-27</span></li>
+  <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》（一）　序与慕道、戒憍奢、净修三业">永嘉玄觉《禅宗永嘉集》（一）　序与慕道、戒憍奢、净修三业</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》（二）　奢摩他颂">永嘉玄觉《禅宗永嘉集》（二）　奢摩他颂</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》（三）　毗婆舍那颂、优毕叉颂与观心十门">永嘉玄觉《禅宗永嘉集》（三）　毗婆舍那颂、优毕叉颂与观心十门</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》（四）　三乘渐次、事理不二">永嘉玄觉《禅宗永嘉集》（四）　三乘渐次、事理不二</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》（五）　劝友人书、发愿文">永嘉玄觉《禅宗永嘉集》（五）　劝友人书、发愿文</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》译后语">永嘉玄觉《禅宗永嘉集》译后语</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/禅宗/《南阳和上顿教解脱禅门直了性坛语》">荷泽神会《南阳和上顿教解脱禅门直了性坛语》</a><span class="dt-article-date">2026-11-10</span></li>
   <li><a href="/禅宗/《南阳和尚问答杂征义》">荷泽神会《南阳和尚问答杂征义》</a><span class="dt-article-date">2026-11-10</span></li>
   <li><a href="/禅宗/荷泽神会《菩提达摩南宗定是非论》上篇">荷泽神会《菩提达摩南宗定是非论》上篇　定宗旨与南北顿渐之辨</a><span class="dt-article-date">2026-11-10</span></li>
