@@ -60,6 +60,11 @@ title: 综合
   <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第二">智者大师《释禅波罗蜜次第法门》卷第二</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第三之上">智者大师《释禅波罗蜜次第法门》卷第三之上</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第三之下">智者大师《释禅波罗蜜次第法门》卷第三之下</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第四">智者大师《释禅波罗蜜次第法门》卷第四</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第五">智者大师《释禅波罗蜜次第法门》卷第五</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第六">智者大师《释禅波罗蜜次第法门》卷第六</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第七">智者大师《释禅波罗蜜次第法门》卷第七</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/智者大师《释禅波罗蜜次第法门》卷第八">智者大师《释禅波罗蜜次第法门》卷第八</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/智者大师《禅门口诀》">智者大师《禅门口诀》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/灌顶《天台八教大意》">灌顶《天台八教大意》</a><span class="dt-article-date">2026-11-25</span></li>
   <li><a href="/综合/湛然《止观大意》">湛然《止观大意》</a><span class="dt-article-date">2026-11-11</span></li>
