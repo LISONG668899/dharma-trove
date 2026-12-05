@@ -12,6 +12,13 @@ title: 禅宗
 ## 隋唐禅门
 
 <ul class="dt-article-list">
+  <li><a href="/禅宗/少室六门（一）心经颂">《少室六门》第一门　心经颂</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/少室六门（二）破相论">《少室六门》第二门　破相论（观心论）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/少室六门（三）二种入">《少室六门》第三门　二种入（二入四行论）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/少室六门（四）安心法门">《少室六门》第四门　安心法门</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/少室六门（五）悟性论">《少室六门》第五门　悟性论（附夜坐偈）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/少室六门（六）血脉论">《少室六门》第六门　血脉论</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/菩提达摩《无心论》">菩提达摩《无心论》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/禅宗/五祖弘忍《最上乘论》">五祖弘忍《最上乘论》</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/禅宗/六祖坛经（敦煌本）">六祖坛经（敦煌本）</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》（一）　序与慕道、戒憍奢、净修三业">永嘉玄觉《禅宗永嘉集》（一）　序与慕道、戒憍奢、净修三业</a><span class="dt-article-date">2026-12-05</span></li>
