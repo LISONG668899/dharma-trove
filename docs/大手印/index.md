@@ -156,6 +156,7 @@ title: 大手印
   <li><a href="/大手印/阿底峡尊者法界见歌（三）">《阿底峡尊者法界见歌》（三）</a><span class="dt-article-date">2026-10-22</span></li>
   <li><a href="/大手印/梦与心之证悟">马尔巴译师《梦与心之证悟》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/大手印/冈波巴大师《解脱庄严宝论》">冈波巴大师《解脱庄严宝论》（全本）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/大手印/郭仓巴《九项要诀小歌》">郭仓巴《九项要诀小歌》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/香巴道歌集（一）金刚持">《香巴道歌集》（一）金刚持</a><span class="dt-article-date">2026-11-18</span></li>
   <li><a href="/大手印/香巴道歌集（二）尼古玛">《香巴道歌集》（二）尼古玛</a><span class="dt-article-date">2026-11-18</span></li>
   <li><a href="/大手印/香巴道歌集（三）苏卡悉地">《香巴道歌集》（三）苏卡悉地</a><span class="dt-article-date">2026-11-18</span></li>
