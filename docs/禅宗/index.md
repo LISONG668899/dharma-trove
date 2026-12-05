@@ -19,6 +19,7 @@ title: 禅宗
   <li><a href="/禅宗/少室六门（五）悟性论">《少室六门》第五门　悟性论（附夜坐偈）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/禅宗/少室六门（六）血脉论">《少室六门》第六门　血脉论</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/禅宗/菩提达摩《无心论》">菩提达摩《无心论》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/禅宗/菩提达摩《南天竺国菩提达磨禅师观门》">菩提达摩《南天竺国菩提达磨禅师观门》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/禅宗/五祖弘忍《最上乘论》">五祖弘忍《最上乘论》</a><span class="dt-article-date">2026-11-09</span></li>
   <li><a href="/禅宗/六祖坛经（敦煌本）">六祖坛经（敦煌本）</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/禅宗/永嘉玄觉《禅宗永嘉集》（一）　序与慕道、戒憍奢、净修三业">永嘉玄觉《禅宗永嘉集》（一）　序与慕道、戒憍奢、净修三业</a><span class="dt-article-date">2026-12-05</span></li>
