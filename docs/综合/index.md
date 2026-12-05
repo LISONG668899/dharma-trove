@@ -353,6 +353,17 @@ title: 综合
   <li><a href="/综合/郭仓巴《修慈引导根本》">郭仓巴《修慈引导根本》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/郭仓巴《修慈引导》">郭仓巴《修慈引导》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/郭仓巴《慈悲引导口授》">郭仓巴《慈悲引导口授》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义01">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（一）序分与外道宗义（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义02">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（二）毗婆沙宗与经部宗（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义03">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（三）大乘总说与唯识宗判了不了义（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义04">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（四）唯识宗之基（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义05">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（五）唯识宗的道与果（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义06">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（六）中观宗总说与龙树传记（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义07">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（七）中观自续派（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义08">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（八）中观应成派：所破与法无我（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义09">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（九）中观应成派：补特伽罗无我与缘起正理（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义10">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（十）中观应成派：二谛与不共主张（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/章嘉宗义11">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（十一）中观应成派的道果、密乘略说与结尾（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/基位三身安立明炬论">阿嘉永津《基位三身安立明炬论》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/饶益有情九观察笔记">华智仁波切《饶益有情九观察笔记》</a><span class="dt-article-date">2026-09-16</span></li>
   <li><a href="/综合/内外宗义辨析摄要">华智仁波切《内外宗义辨析摄要》</a><span class="dt-article-date">2026-09-17</span></li>
