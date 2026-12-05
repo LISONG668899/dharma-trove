@@ -156,6 +156,8 @@ title: 大手印
   <li><a href="/大手印/阿底峡尊者法界见歌（三）">《阿底峡尊者法界见歌》（三）</a><span class="dt-article-date">2026-10-22</span></li>
   <li><a href="/大手印/梦与心之证悟">马尔巴译师《梦与心之证悟》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/大手印/冈波巴大师《解脱庄严宝论》">冈波巴大师《解脱庄严宝论》（全本）</a><span class="dt-article-date">2026-12-03</span></li>
+  <li><a href="/大手印/《五支大手印根本金刚道歌》与《五支笔记》">《五支大手印根本金刚道歌》与《五支笔记》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/第三世与第十五世噶玛巴《辨识与智论》根本颂及夹注">第三世与第十五世噶玛巴《辨识与智论》根本颂及夹注</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《九项要诀小歌》">郭仓巴《九项要诀小歌》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《十一根本小歌》">郭仓巴《十一根本小歌》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《修持生起觉受之歌》">郭仓巴《修持生起觉受之歌》</a><span class="dt-article-date">2026-12-05</span></li>
@@ -165,6 +167,7 @@ title: 大手印
   <li><a href="/大手印/郭仓巴《口授问答集·八种引导》">郭仓巴《口授问答集·八种引导》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《誓愿教言与四瑜伽细目》">郭仓巴《誓愿教言与四瑜伽细目》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《四瑜伽深释》">郭仓巴《四瑜伽深释》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/贝玛噶波《理解、觉受与证悟的辨别》">贝玛噶波《理解、觉受与证悟的辨别》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《等味总摄》">郭仓巴《等味总摄》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《八种无二之歌》">郭仓巴《八种无二之歌》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《八支长矛》">郭仓巴《八支长矛》</a><span class="dt-article-date">2026-12-05</span></li>
