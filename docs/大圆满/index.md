@@ -77,6 +77,7 @@ title: 大圆满
   <li><a href="/大圆满/堪布阿琼一句教言">堪布阿琼《一句教言》</a><span class="dt-article-date">2026-09-24</span></li>
   <li><a href="/大圆满/堪布阿琼所说五智">堪布阿琼《五智》</a><span class="dt-article-date">2026-09-24</span></li>
   <li><a href="/大圆满/圆满二资粮前行">堪布阿琼辑《圆满二资粮前行》</a><span class="dt-article-date">2026-09-24</span></li>
+  <li><a href="/大圆满/本来清净自性等">堪布阿琼辑《本来清净自性等》（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大圆满/大圆满不共四种三昧耶">祖古促洛《大圆满不共四种三昧耶》</a><span class="dt-article-date">2026-08-27</span></li>
   <li><a href="/大圆满/本然实相安住本位之歌">蒋扬钦哲·确吉罗卓《本然实相安住本位之歌》</a><span class="dt-article-date">2026-09-13</span></li>
   <li><a href="/大圆满/大圆满教言">蒋扬钦哲·确吉罗卓《大圆满教言》</a><span class="dt-article-date">2026-11-16</span></li>
