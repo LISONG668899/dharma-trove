@@ -364,6 +364,17 @@ title: 综合
   <li><a href="/综合/章嘉宗义09">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（九）中观应成派：补特伽罗无我与缘起正理（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/章嘉宗义10">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（十）中观应成派：二谛与不共主张（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/章嘉宗义11">章嘉若必多吉《宗义建立明释·能仁教法须弥庄严》（十一）中观应成派的道果、密乘略说与结尾（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/根敦群培白史01">根敦群培《白史》（一）序论：名号、风俗、疆域与纪年（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培白史02">根敦群培《白史》（二）古俗、朗日松赞与松赞干布（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培白史03">根敦群培《白史》（三）松赞干布（续）与芒松芒赞（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培法句经01">根敦群培译《法句经》（一）第一品至第十品（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培法句经02">根敦群培译《法句经》（二）第十一品至第十八品（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培法句经03">根敦群培译《法句经》（三）第十九品至第二十六品与译跋（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培喜马拉雅论">根敦群培《喜马拉雅论》——雪狮考（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培印度圣地游记01">根敦群培《印度圣地游记》（上）（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培印度圣地游记02">根敦群培《印度圣地游记》（下）（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培诗文集01">根敦群培诗文集《梵天之子琵琶》（上）（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
+  <li><a href="/综合/根敦群培诗文集02">根敦群培诗文集《梵天之子琵琶》（下）（藏汉对照）</a><span class="dt-article-date">2026-12-06</span></li>
   <li><a href="/综合/基位三身安立明炬论">阿嘉永津《基位三身安立明炬论》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/饶益有情九观察笔记">华智仁波切《饶益有情九观察笔记》</a><span class="dt-article-date">2026-09-16</span></li>
   <li><a href="/综合/内外宗义辨析摄要">华智仁波切《内外宗义辨析摄要》</a><span class="dt-article-date">2026-09-17</span></li>
