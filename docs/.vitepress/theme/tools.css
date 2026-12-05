@@ -1004,3 +1004,24 @@ html.dark .VPFooter .container::before { background-image: url('/lion-dark.png')
 }
 /* 2026-12-04 藏文文集目录：在篇名上按住鼠标拖动是选文字，不是拖走链接 */
 .vp-doc .dt-toc a, .vp-doc ol.dt-texts a, .vp-doc .dt-reader a { -webkit-user-drag: none; user-drag: none; -webkit-user-select: text; user-select: text; }
+
+/* 长短悬殊的编号偈颂：各节左边对齐，统一缩进，节号悬挂在左侧 */
+.vp-doc .dt-verse.dt-verse-even {
+  display: block;
+  margin: 1.1em 0;
+  padding-left: 3.2em;
+  text-align: left;
+}
+.vp-doc .dt-verse-no {
+  display: inline-block;
+  width: 2.4em;
+  margin-left: -2.8em;
+  margin-right: 0.4em;
+  text-align: right;
+  color: var(--vp-c-text-3);
+  font-size: 0.85em;
+}
+@media (max-width: 640px) {
+  .vp-doc .dt-verse.dt-verse-even { padding-left: 2.4em; }
+  .vp-doc .dt-verse-no { width: 1.8em; margin-left: -2.2em; }
+}
