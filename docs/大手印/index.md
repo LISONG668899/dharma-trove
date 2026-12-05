@@ -157,6 +157,14 @@ title: 大手印
   <li><a href="/大手印/梦与心之证悟">马尔巴译师《梦与心之证悟》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/大手印/冈波巴大师《解脱庄严宝论》">冈波巴大师《解脱庄严宝论》（全本）</a><span class="dt-article-date">2026-12-03</span></li>
   <li><a href="/大手印/郭仓巴《九项要诀小歌》">郭仓巴《九项要诀小歌》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《十一根本小歌》">郭仓巴《十一根本小歌》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《修持生起觉受之歌》">郭仓巴《修持生起觉受之歌》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《平等对待世间八法之歌》">郭仓巴《平等对待世间八法之歌》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《七种欢喜》">郭仓巴《七种欢喜》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《四瑜伽深义》">郭仓巴《四瑜伽深义》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《八种无二之歌》">郭仓巴《八种无二之歌》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《八支长矛》">郭仓巴《八支长矛》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《老去之歌》与《青春之歌》">郭仓巴《老去之歌》与《青春之歌》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/香巴道歌集（一）金刚持">《香巴道歌集》（一）金刚持</a><span class="dt-article-date">2026-11-18</span></li>
   <li><a href="/大手印/香巴道歌集（二）尼古玛">《香巴道歌集》（二）尼古玛</a><span class="dt-article-date">2026-11-18</span></li>
   <li><a href="/大手印/香巴道歌集（三）苏卡悉地">《香巴道歌集》（三）苏卡悉地</a><span class="dt-article-date">2026-11-18</span></li>
