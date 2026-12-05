@@ -10,16 +10,16 @@ title: 大手印
 -->
 
 <ul class="dt-article-list">
-  <li><a href="/大手印/月灯三昧经卷第一">《月灯三昧经》卷第一</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第二">《月灯三昧经》卷第二</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第三">《月灯三昧经》卷第三</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第四">《月灯三昧经》卷第四</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第五">《月灯三昧经》卷第五</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第六">《月灯三昧经》卷第六</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第七">《月灯三昧经》卷第七</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第八">《月灯三昧经》卷第八</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第九">《月灯三昧经》卷第九</a><span class="dt-article-date">2026-11-03</span></li>
-  <li><a href="/大手印/月灯三昧经卷第十">《月灯三昧经》卷第十</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第一">《月灯三昧经》卷第一　法会缘起，一法三昧及其异名与四十种内涵，由念佛相好趣入法身</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第二">《月灯三昧经》卷第二　声德如来本生，三轮清净供养，三法忍与诸法如幻，远离有无二边</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第三">《月灯三昧经》卷第三　心性即佛功德体性，月光童子受记，末世恶比丘的过失</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第四">《月灯三昧经》卷第四　成就四法得此三昧，善胜音王佛与化生王子本生</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第五">《月灯三昧经》卷第五　受持此经的功德，如来法身与色身，四种不可思议、陀罗尼与无碍辩</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第六">《月灯三昧经》卷第六　随喜一切福德，六度与宴坐头陀的十种利益，能信第一义空三昧者</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第七">《月灯三昧经》卷第七　见法身即见佛，离想之道，安隐德比丘燃臂供佛本生</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第八">《月灯三昧经》卷第八　四种回向，实意法师与善花月法师本生</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第九">《月灯三昧经》卷第九　业果不失，安住戒聚，名称光法师以空性之誓化刀为花</a><span class="dt-article-date">2026-11-03</span></li>
+  <li><a href="/大手印/月灯三昧经卷第十">《月灯三昧经》卷第十　身口意三种戒，逐条解释卷一诸法，方广之义与付嘱流通，附译后语</a><span class="dt-article-date">2026-11-03</span></li>
   <li><a href="/大手印/佛说月灯三昧经">《佛说月灯三昧经》</a><span class="dt-article-date">2026-11-03</span></li>
   <li><a href="/大手印/萨惹哈道歌二首">萨惹哈《道歌二首》</a><span class="dt-article-date">2026-09-16</span></li>
   <li><a href="/大手印/萨惹哈道歌宝藏行歌">萨惹哈《道歌宝藏行歌》</a><span class="dt-article-date">2026-10-06</span></li>
