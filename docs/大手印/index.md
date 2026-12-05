@@ -162,6 +162,10 @@ title: 大手印
   <li><a href="/大手印/郭仓巴《平等对待世间八法之歌》">郭仓巴《平等对待世间八法之歌》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《七种欢喜》">郭仓巴《七种欢喜》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《四瑜伽深义》">郭仓巴《四瑜伽深义》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《口授问答集·八种引导》">郭仓巴《口授问答集·八种引导》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《誓愿教言与四瑜伽细目》">郭仓巴《誓愿教言与四瑜伽细目》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《四瑜伽深释》">郭仓巴《四瑜伽深释》</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/大手印/郭仓巴《等味总摄》">郭仓巴《等味总摄》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《八种无二之歌》">郭仓巴《八种无二之歌》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《八支长矛》">郭仓巴《八支长矛》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/大手印/郭仓巴《老去之歌》与《青春之歌》">郭仓巴《老去之歌》与《青春之歌》</a><span class="dt-article-date">2026-12-05</span></li>

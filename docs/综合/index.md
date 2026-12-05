@@ -350,6 +350,7 @@ title: 综合
   <li><a href="/综合/密咒道次第宝明灯">莲花生大士《密咒道次第宝明灯》</a><span class="dt-article-date">2026-09-10</span></li>
   <li><a href="/综合/解脱勇士心髓宝">阿底峡尊者《解脱勇士心髓宝》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/大乘修心七要根本颂">格西恰卡瓦《大乘修心七要根本颂》</a><span class="dt-article-date">2026-08-29</span></li>
+  <li><a href="/综合/郭仓巴《修慈引导根本》">郭仓巴《修慈引导根本》</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/基位三身安立明炬论">阿嘉永津《基位三身安立明炬论》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/饶益有情九观察笔记">华智仁波切《饶益有情九观察笔记》</a><span class="dt-article-date">2026-09-16</span></li>
   <li><a href="/综合/内外宗义辨析摄要">华智仁波切《内外宗义辨析摄要》</a><span class="dt-article-date">2026-09-17</span></li>
