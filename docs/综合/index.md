@@ -384,6 +384,7 @@ title: 综合
   <li><a href="/综合/对却英旺姆之教诫">堪布阿琼《对却英旺姆之教诫》</a><span class="dt-article-date">2026-09-24</span></li>
   <li><a href="/综合/反体的建立">堪布阿琼《反体的建立》（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/因类学">堪布阿琼《因类学》（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
+  <li><a href="/综合/心类学">堪布阿琼《心类学》（藏汉对照）</a><span class="dt-article-date">2026-12-05</span></li>
   <li><a href="/综合/开启正法之门">蒋扬钦哲·确吉罗卓《开启正法之门》</a><span class="dt-article-date">2026-10-31</span></li>
   <li><a href="/综合/遣除真诚寻道者之苦——成办止观瑜伽之上师教言">顶果钦哲仁波切《遣除真诚寻道者之苦·成办止观瑜伽之上师教言》</a><span class="dt-article-date">2026-09-21</span></li>
 </ul>
